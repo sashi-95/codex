@@ -1,0 +1,8 @@
+date,job_id,category,item,units,unit,est_usd,actual_usd,mock,notes
+2026-11-28,spec_skincare,api,mock-llm:script,1,call,0.02,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,api,mock-llm:script,1,call,0.02,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,api,mock-llm:script,1,call,0.02,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,api,mock-video:render,15.0,second,7.5,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,api,mock-video:render,15.0,second,7.5,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,api,mock-video:render,15.0,second,7.5,0,True,mock provider - planning estimate only
+2026-11-28,spec_skincare,labor,founder review/edit,0.0,minute,0.0,0,False,imputed at $50.0/h; not cash
