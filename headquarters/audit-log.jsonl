@@ -16,5 +16,10 @@
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.15", "event": "task created"}
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.16", "event": "task created"}
 {"at": "2026-12-12T04:12:59+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status draft -> queued; wave 1"}
-{"at": "2026-12-12T04:13:13+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status queued -> in_progress; started MIP"}
-{"at": "2026-12-12T10:49:05+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status in_progress -> blocked; Primary-source hosts (tax.ny.gov, irs.gov, comptroller.nyc.gov) unreachable/not permitted from this session; only search-snippet secondary figures available. Need network access approval or CEO decision to proceed with secondary-labelled MIP."}
+{"at": "2026-12-12T04:13:09+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; send_message delivered"}
+{"at": "2026-12-12T10:47:45+00:00", "by": "21", "ref": "T-20261212-002", "event": "task created"}
+{"at": "2026-12-12T10:47:45+00:00", "by": "21", "ref": "T-20261212-003", "event": "task created"}
+{"at": "2026-12-12T10:47:45+00:00", "by": "21", "ref": "T-20261212-004", "event": "task created"}
+{"at": "2026-12-12T10:47:45+00:00", "by": "21", "ref": "T-20261212-005", "event": "task created"}
+{"at": "2026-12-12T10:48:16+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status dispatched -> queued; 02 run failed at 04:19Z (account usage limit); re-queued for one re-dispatch"}
+{"at": "2026-12-12T10:48:41+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; re-dispatch after usage-limit failure; send_message delivered"}

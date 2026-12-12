@@ -10,7 +10,7 @@
     "sessions": {"type": "array", "items": {"type": "object", "additionalProperties": false,
       "required": ["department_id", "title", "session_id", "kind", "status", "verified"],
       "properties": {
-        "department_id": {"type": "string", "pattern": "^(0[0-9]|1[0-9]|20)$"},
+        "department_id": {"type": "string", "pattern": "^(0[0-9]|1[0-9]|2[01])$"},
         "title": {"type": "string"},
         "session_id": {"type": ["string", "null"], "pattern": "^session_[A-Za-z0-9]+$"},
         "kind": {"enum": ["visible-cloud-session", "logical-only"]},

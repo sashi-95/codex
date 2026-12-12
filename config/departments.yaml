@@ -232,3 +232,14 @@ departments:
     responsibilities: [Content library, Asset registry, Media storage, Research archive, Licensing records, Content lifecycle management, Content reuse, Knowledge engineering, Long-term content ROI]
     outputs: "Entries in headquarters/registries/content-asset-registry.yaml (asset_id, task_id, department, type, language, platform, path, license, status)."
     kpis: [Assets registered %, Reuse count, License gaps (target 0)]
+
+  - id: "21"
+    slug: editorial-board
+    name: "Daily Editorial Board Meeting"
+    group: Executive Headquarters
+    mission: "Run the daily editorial meeting: gather intelligence, collect independent proposals, evaluate, debate, score and select topics, then hand approved briefs to production."
+    responsibilities: [Daily intelligence gathering, Topic proposals (>=15 per brand), Independent multi-member evaluation, Debate and challenge, 100-point topic scoring, Editorial decisions within policy, Production handoff briefs, Editorial calendar and meeting archive, Performance-based scoring calibration]
+    out_of_scope: "External publication; spend above policy limits; overriding QA/legal/budget controls; dispatching tasks while editorial-board.yaml auto_dispatch is false."
+    skills: [editorial-meeting, breaking-news-meeting, weekly-editorial-planning, topic-backlog, editorial-calendar, approve-topic, reject-topic, production-handoff, resume-operations]
+    outputs: "Meeting archive under headquarters/editorial/meetings/<date>/ (proposals, evaluations, minutes.json, briefing.md); calendar config/editorial-calendar.yaml; handoff tasks via corp.py."
+    kpis: [Selected topics shipped, Predicted vs actual performance error, QA rejection rate after selection, Portfolio mix vs target]

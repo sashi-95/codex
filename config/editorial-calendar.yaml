@@ -1,0 +1,61 @@
+timezone: America/New_York
+schedule:
+  intelligence: 06:00
+  proposals: 06:15
+  board_meeting: 06:30
+  selection: 06:45
+  production_handoff: 07:00
+  executive_review: '18:00'
+entries:
+- meeting_id: EB-20261212
+  topic_id: NYW-20261212-01
+  brand: NYW
+  title: 'The $90 Billion Question: How Much of New York Rides on Wall Street'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-15'
+- meeting_id: EB-20261212
+  topic_id: BZA-20261212-03
+  brand: BZA
+  title: 'Japan Inc.''s Sovereign AI Bet: Steel, Banks and Automakers Fund a Trillion-Parameter
+    Model'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-15'
+- meeting_id: EB-20261212
+  topic_id: BZA-20261212-11
+  brand: BZA
+  title: 'AI Capex Tracker: Who Is Spending What'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-15'
+- meeting_id: EB-20261212
+  topic_id: BZA-20261212-13
+  brand: BZA
+  title: Tokyo Stock Exchange Reform Report Card
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-15'
+scheduled_tasks:
+- id: trig_01VaxmKjh3ga3yrziBaG8jzx
+  name: Daily Editorial Board meeting (06:00 ET block)
+  cron: CRON_TZ=America/New_York 43 5 * * *
+  target_session: session_019DA9RavMHCX8wVbLVmWXCL
+  covers:
+  - intelligence
+  - proposals
+  - board_meeting
+  - selection
+  - production_handoff
+  enabled: true
+  verified: create_trigger outcome CREATED, next_run_at 2026-12-12T10:44Z
+- id: trig_012aztkfntqHnFM3y3pQXd7N
+  name: 18:00 ET executive review package
+  cron: CRON_TZ=America/New_York 43 17 * * *
+  target_session: session_019DA9ReATwYaGF9a5mK98tG
+  covers:
+  - executive_review
+  enabled: true
+  verified: create_trigger outcome CREATED, next_run_at 2026-12-12T22:43Z
+schedule_note: Runs start 17 minutes before the nominal times to avoid on-the-hour
+  scheduler congestion; the 06:00-07:00 phases execute sequentially in one run.

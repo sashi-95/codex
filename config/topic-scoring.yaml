@@ -1,0 +1,22 @@
+# 100-point provisional scoring. Scores are decision support, not decisions.
+version: 1
+dimensions:
+  audience_demand:        {max: 20, owner: growth-director}
+  information_value:      {max: 20, owner: research-director, includes: originality}
+  storytelling:           {max: 15, owner: other-brand-eic}
+  cinematic:              {max: 15, owner: creative-director}
+  asset_value:            {max: 10, owner: other-brand-eic, meaning: "long-term content asset value / evergreen reuse"}
+  monetization:           {max: 10, owner: cfo}
+  differentiation:        {max: 5,  owner: growth-director}
+  feasibility_cost:       {max: 5,  owner: cfo}
+hard_controls:            # cannot be overridden by score
+  - "qa-director verdict 'veto' → rejected"
+  - "any member flags 'legal' or 'copyright' as blocking → escalate, not selected"
+  - "estimated paid spend > governance.spend_limit_usd_per_day → escalate, not selected"
+  - "sensitive topic flag → founder decision required"
+uncertainty: "Each score carries confidence low|medium|high; low-confidence dimensions are listed in minutes."
+calibration:
+  method: "After 28 days of measured performance, compare predicted audience_demand and monetization with actual CTR, retention, watch time, conversions, revenue per topic; adjust owner guidance and, with founder approval, weights."
+  metrics: [ctr, retention, watch_time, subscriber_conversion, revenue_per_topic, production_cost, longevity_days, by_language, by_platform, predicted_vs_actual]
+  data_source: "headquarters/editorial/performance.csv (empty until platform analytics are connected)"
+  guardrail: "Never raise weights for engagement in ways that reduce information_value or QA requirements."

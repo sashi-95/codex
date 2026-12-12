@@ -9,6 +9,7 @@ It also still contains the earlier Next.js dashboard portal (`src/`, `package.js
 - `workspaces/NN-slug/` — each department's charter (`CLAUDE.md`), persistent memory (`STATE.md`), deliverables.
 - `headquarters/` — task queue, reports, registries, approval queue, ledger, audit log, executive reports.
 - `schemas/` — JSON Schemas for tasks, department reports, session registry.
+- `config/editorial-board.yaml`, `topic-scoring.yaml`, `editorial-calendar.yaml`, `production-targets.yaml` — Daily Editorial Board (dept 21); engine `tools/editorial/board.py`; archive `headquarters/editorial/meetings/`.
 - `docs/architecture/`, `docs/sop/`, `docs/runbooks/` — how the multi-session company works.
 
 ## Rules for every session
@@ -17,3 +18,4 @@ It also still contains the earlier Next.js dashboard portal (`src/`, `package.js
 - Never publish externally, post to any platform, or make paid API calls without an approved item in `headquarters/approval-queue.yaml`.
 - Follow `headquarters/executive-command/CONSTITUTION.md`. No claim without a source in the claim ledger.
 - Commit small, then `git pull --no-rebase` and push to the shared operations branch named in `config/session-registry.yaml`.
+- Editorial decisions follow `docs/governance/editorial-decision-policy.md`. AI proposes, debates and produces; the founder governs.

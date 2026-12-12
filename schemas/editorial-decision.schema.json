@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aimh/editorial-decision.schema.json",
+  "title": "Editorial decision on one topic",
+  "type": "object",
+  "required": ["topic_id", "decision", "total_score", "scores", "reasons", "decided_by", "decided_at"],
+  "properties": {
+    "topic_id": {"type": "string"},
+    "decision": {"enum": ["selected", "shortlisted-not-selected", "rejected", "escalated", "founder-approved", "founder-rejected", "backlog"]},
+    "total_score": {"type": "number", "minimum": 0, "maximum": 100},
+    "scores": {"type": "object", "additionalProperties": {"type": "number"}},
+    "low_confidence": {"type": "array", "items": {"type": "string"}},
+    "hard_control_hits": {"type": "array", "items": {"type": "string"}},
+    "reasons": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "disagreements": {"type": "array", "items": {"type": "string"}},
+    "handoff_task_id": {"type": ["string", "null"]},
+    "decided_by": {"enum": ["board", "founder"]},
+    "decided_at": {"type": "string"}
+  }
+}

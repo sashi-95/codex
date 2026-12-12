@@ -1,0 +1,47 @@
+# Daily Editorial Board — participants, protocol, governance. Workspace: department 21.
+board:
+  chair: chief-of-staff
+  members:
+    - {id: chief-of-staff,      title: "Chief of Staff — Meeting Chair",           agent: board-chief-of-staff,   scores: [],                                        role: "Runs the protocol, preserves independent assessments, records disagreements, drafts decisions within policy."}
+    - {id: nyw-eic,             title: "NY WATCH Editor-in-Chief",                  agent: board-nyw-eic,          scores: [storytelling, asset_value],  brand: NYW,  role: "Proposes NY WATCH topics; cross-scores storytelling and asset value for BIZ ATLAS proposals (never its own)."}
+    - {id: bza-eic,             title: "BIZ ATLAS Editor-in-Chief",                 agent: board-bza-eic,          scores: [storytelling, asset_value],  brand: BZA,  role: "Proposes BIZ ATLAS topics; cross-scores storytelling and asset value for NY WATCH proposals (never its own)."}
+    - {id: research-director,   title: "Global Research Director",                  agent: board-research-director, scores: [information_value],                    role: "Information value, originality, source quality."}
+    - {id: creative-director,   title: "Creative Director",                         agent: board-creative-director, scores: [cinematic],                            role: "Cinematic feasibility and potential."}
+    - {id: growth-director,     title: "Growth and Audience Intelligence Director", agent: board-growth-director,  scores: [audience_demand, differentiation],      role: "Audience demand and competitive positioning."}
+    - {id: localization-director, title: "Global Localization Director",            agent: board-localization-director, scores: [],                                  role: "JA/EN market fit flags; adjusts nothing directly but can raise blocking localization risks."}
+    - {id: cfo,                 title: "Chief Financial Officer",                   agent: board-cfo,              scores: [monetization, feasibility_cost],      role: "Budget compliance, unit economics."}
+    - {id: qa-director,         title: "Independent Editorial QA Director",         agent: board-qa-director,      scores: [],                                    role: "Challenges every shortlisted proposal; holds veto on evidence, legal, copyright, sensitivity."}
+  independence_rules:
+    - "Proposers (EICs) never score their own brand's proposals; storytelling and asset value are cross-scored by the other brand's EIC."
+    - "Each evaluator writes its file before seeing any other evaluator's file."
+    - "The chair may not change a member's score; it records disagreements instead."
+
+execution:
+  agent_teams: "not enabled (experimental flag present in this Claude Code build but off); meetings use independent subagents per member"
+  executor: "Department 21 session when it has a container; otherwise the CEO session (00) runs the same protocol with the same subagents"
+  subagent_depth_limit: 1
+
+protocol:
+  phases: [intelligence, proposals, evaluation, debate, scoring, decision, handoff]
+  proposals_per_brand_min: 15
+  shortlist_size: 12
+  long_form_selection_max: 4
+  min_score_to_select: 65
+  debate:
+    required_challengers: [qa-director, creative-director, cfo, growth-director]
+    rebuttal_by: brand EIC of the proposal
+
+governance:
+  founder: "Musashi — CEO and Executive Producer"
+  autonomous_within_policy:
+    - Daily intelligence, proposals, evaluation, scoring, selection
+    - Creating production tasks in the registry (status queued)
+  auto_dispatch: false        # founder must set true to let the board dispatch tasks to departments unattended
+  spend_limit_usd_per_day: 0  # paid APIs / generation; model usage is tracked, not capped here
+  escalate_to_founder:
+    - Sensitive topics (crime victims, minors, health, elections, named private individuals, ongoing litigation)
+    - Any spend > spend_limit_usd_per_day
+    - Unresolved factual disputes after debate
+    - Material legal or copyright risk
+    - QA veto overridden by any member
+  external_publication: "always requires founder approval in headquarters/approval-queue.yaml"

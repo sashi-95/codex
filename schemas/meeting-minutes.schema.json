@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aimh/meeting-minutes.schema.json",
+  "title": "Editorial board meeting minutes",
+  "type": "object",
+  "required": ["meeting_id", "type", "date", "executor", "attendees", "intelligence_summary", "proposal_count", "ranked", "decisions",
+               "disagreements", "risks", "founder_attention", "data_gaps"],
+  "properties": {
+    "meeting_id": {"type": "string", "pattern": "^EB-[0-9]{8}(-[a-z]+)?$"},
+    "type": {"enum": ["daily", "breaking", "weekly"]},
+    "date": {"type": "string"},
+    "executor": {"type": "string"},
+    "attendees": {"type": "array", "items": {"type": "string"}},
+    "intelligence_summary": {"type": "string"},
+    "proposal_count": {"type": "object", "properties": {"NYW": {"type": "integer"}, "BZA": {"type": "integer"}}},
+    "ranked": {"type": "array", "items": {"type": "object", "required": ["rank", "topic_id", "total_score"]}},
+    "decisions": {"type": "array", "items": {"type": "object", "required": ["topic_id", "decision"]}},
+    "disagreements": {"type": "array", "items": {"type": "string"}},
+    "risks": {"type": "array", "items": {"type": "string"}},
+    "founder_attention": {"type": "array", "items": {"type": "string"}},
+    "data_gaps": {"type": "array", "items": {"type": "string"}},
+    "portfolio_mix": {"type": "object"}
+  }
+}
