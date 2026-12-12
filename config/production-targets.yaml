@@ -2,7 +2,7 @@ daily:
   candidate_topics: 30            # 15 per brand
   long_form_max: 4
   languages: [ja, en]
-  derivatives_per_long_form: [youtube-shorts, x-video, x-text, instagram, tiktok, web, newsletter]
+  derivatives_per_long_form: [youtube-shorts, x-video, x-text, instagram, tiktok, web, newsletter, linkedin]
   quotas_are_ceilings: true       # never force selections below min_score_to_select
 portfolio_targets:                # provisional mix of selected topics over a rolling 7 days
   evergreen: 0.40

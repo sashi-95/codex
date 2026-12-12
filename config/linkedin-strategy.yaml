@@ -1,0 +1,29 @@
+# LinkedIn B2B Insight Studio (dept 22) — strategy v1. Founder-owned profile; every post is approved and posted manually by the founder.
+objective: "Earn enterprise conversations by showing original insight on real corporate problems and how to solve them."
+voice: "Founder first person (Musashi): practitioner, specific, calm. No hype, no engagement bait, no 'agree?' hooks."
+article_format:
+  length: {ja: "800-1,500字", en: "350-650 words"}
+  structure:
+    - problem: "One concrete corporate problem a named role owns (e.g. CFO, Head of CX, COO), with why it is costly now"
+    - insight: "The non-obvious finding — from our research (claim-ledger backed) or documented field experience"
+    - solution: "A practical approach in 3-5 steps the reader could start next quarter; tools are examples, not ads"
+    - proof: "Evidence: sourced data, a measured before/after, or a clearly labelled hypothetical"
+    - cta: "Soft, specific invitation (e.g. 'If your team is weighing X, I'm happy to compare notes') — never a hard sell"
+  extras: [1 visual spec (chart or framework diagram), 3-5 relevant hashtags max, source links in first comment]
+pillars:   # where the company has original insight
+  - {id: cx-automation,     theme: "Customer-support operations and AI automation (Zendesk, knowledge bases, deflection)", roles: [Head of CX, Support Ops, CIO]}
+  - {id: power-platform,    theme: "Workflow automation with Microsoft Power Platform and enterprise AI agents", roles: [COO, IT/DX lead, Process owners]}
+  - {id: ai-investment,     theme: "AI capex, ROI and operating-model decisions (from BIZ ATLAS research)", roles: [CEO, CFO, Strategy]}
+  - {id: japan-governance,  theme: "Japan corporate governance, TSE reform, capital efficiency (BIZ ATLAS)", roles: [IR, CFO, Board, investors]}
+  - {id: ny-economy,        theme: "New York economy, tax and real-estate intelligence for business decisions (NY WATCH)", roles: [Executives with US/NY exposure, Japanese companies in NY]}
+cadence: {articles_per_week: 3, languages: "JA and EN versions; post the one matching each week's target segment, or both"}
+opportunity_flow:
+  signals: [comment from a target-role person, profile visit from target account, inbound DM, request for material]
+  handling: "Founder replies personally. 22 logs the signal (no personal data beyond name/company/role the person shared publicly) and opens a task for 18 to qualify."
+  offers_to_route: [Advisory call, Enterprise intelligence report, Automation assessment, Sponsorship of a NY WATCH / BIZ ATLAS series]
+guardrails:
+  - "No automated posting, connection requests, DMs or scraping (LinkedIn terms) — drafts only"
+  - "No client names, confidential details or results without written permission"
+  - "Every figure cites the claim ledger or a public source; hypotheticals are labelled"
+  - "Publication requires an approved item in headquarters/approval-queue.yaml"
+kpis: [target-role followers, impressions from target industries, comments by target roles, inbound conversations, qualified opportunities to 18, meetings booked, attributed pipeline JPY]

@@ -111,3 +111,8 @@ workspaces:
   workspace: workspaces/21-editorial-board
   group: Executive Headquarters
   init_prompt: workspaces/21-editorial-board/INIT_PROMPT.md
+- department_id: '22'
+  title: 22 — LinkedIn B2B Insight Studio
+  workspace: workspaces/22-linkedin-b2b
+  group: Platform Studios
+  init_prompt: workspaces/22-linkedin-b2b/INIT_PROMPT.md

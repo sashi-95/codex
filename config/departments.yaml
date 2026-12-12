@@ -243,3 +243,16 @@ departments:
     skills: [editorial-meeting, breaking-news-meeting, weekly-editorial-planning, topic-backlog, editorial-calendar, approve-topic, reject-topic, production-handoff, resume-operations]
     outputs: "Meeting archive under headquarters/editorial/meetings/<date>/ (proposals, evaluations, minutes.json, briefing.md); calendar config/editorial-calendar.yaml; handoff tasks via corp.py."
     kpis: [Selected topics shipped, Predicted vs actual performance error, QA rejection rate after selection, Portfolio mix vs target]
+
+  - id: "22"
+    slug: linkedin-b2b
+    name: "LinkedIn B2B Insight Studio"
+    group: Platform Studios
+    platform: linkedin
+    mission: "Turn the company's original intelligence into short LinkedIn articles framed as a concrete corporate problem and a practical solution, so that decision-makers start conversations that become business opportunities."
+    responsibilities: [Short B2B insight articles (problem → insight → solution → proof → CTA), Target-industry and decision-maker mapping, Founder-voice ghostwriting for approval, Series planning by enterprise theme, Inbound-opportunity criteria and handoff to 18, LinkedIn performance tracking]
+    out_of_scope: "Posting, sending connection requests, DMs or any automated LinkedIn activity (founder posts manually after approval); pricing or contract commitments (18 + CEO); claims not in a verified claim ledger or the founder's own documented experience."
+    inputs: "Task record plus MIPs (02), verification (03), board briefs (21), and config/linkedin-strategy.yaml. Founder expertise notes in workspaces/22-linkedin-b2b/STATE.md."
+    outputs: "Drafts under workspaces/22-linkedin-b2b/deliverables/<TASK_ID>/ (article-ja.md, article-en.md, targeting.yaml, opportunity-brief.md), report JSON, opportunity entries handed to 18 via a task."
+    skills: [department-status, resume-operations]
+    kpis: [Target-role reach and followers, Inbound conversations from target accounts, Qualified opportunities handed to 18, Meetings booked, Pipeline value attributed to LinkedIn]

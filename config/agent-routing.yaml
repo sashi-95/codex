@@ -24,10 +24,11 @@ routes:
   cinematic: ["04"]
   editorial_ja: {NYW: "05", BZA: "07"}
   editorial_en: {NYW: "06", BZA: "08"}
-  platform: {youtube-long: "09", youtube-shorts: "10", x-video: "11", x-text: "12", instagram: "13", tiktok: "14", web: "15"}
+  platform: {youtube-long: "09", youtube-shorts: "10", x-video: "11", x-text: "12", instagram: "13", tiktok: "14", web: "15", linkedin: "22"}
   localization: ["16"]
   growth: ["17"]
   revenue: ["18"]
+  b2b_opportunity: ["22", "18"]   # 22 creates the conversation, 18 qualifies and owns the pipeline
   engineering: ["19"]
   asset_registration: ["20"]
   finance: ["01"]
@@ -35,6 +36,6 @@ standard_pipeline:   # used by /produce-all
   - [02]            # Master Intelligence Package
   - [03]            # claim verification
   - [05, 06, 04]    # brand direction JA/EN + MCAP   (or 07/08 for BIZ ATLAS)
-  - [16, 09, 10, 11, 12, 13, 14, 15]
+  - [16, 09, 10, 11, 12, 13, 14, 15, 22]
   - [20, 01]
   - [03]            # independent final review
