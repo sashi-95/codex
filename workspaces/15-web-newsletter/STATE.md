@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 Initialized: dept 15 workspace session started; purpose: act on dept-15 tasks from task registry (none active yet; T-20261212-001.13 in draft, waiting on deps).

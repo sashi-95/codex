@@ -1,0 +1,1693 @@
+[
+  {
+    "topic_id": "NYW-20261212-01",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "The $90 Billion Question: How Much of New York Rides on Wall Street",
+    "total_score": 76.0,
+    "scores": {
+      "storytelling": 12.0,
+      "asset_value": 7.0,
+      "monetization": 8.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 12.0,
+      "audience_demand": 14.0,
+      "differentiation": 3.5,
+      "information_value": 16.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "pass",
+      "qa-director(debate)": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Strong hook and clear thesis: one industry, one budget. Single-source discipline on conflicting figures is good. Scenario must stay labeled illustrative. Chart series reusable annually.",
+      "cfo": "Finance audience carries high CPM and strong sponsor fit; premium report potential. Paid spend 0, within limit; model cost 6 plus data pulling.",
+      "creative-director": "Strong data-viz: profit vs revenue series, skyline plate can be AI-generated or original 3D. Terminal-style overlays are cheap in code. Keep the downturn scenario visibly labeled. Avoid real building signage.",
+      "growth-director": "No web searches; inferred from proposal text. Strong JA/EN finance interest and a clear data angle. Overlaps with -02 and -12 on Wall Street dependence; pick one lead and fold the others in.",
+      "localization-director": "Real JA angle: Japanese investors and banks with NY exposure follow Street profits. Keep 'securities industry' vs 'Wall Street' distinct in JA (証券業界). Convert USD only with dated rate; explain the Comptroller's role (州会計監査官) once.",
+      "qa-director": "Primary Comptroller source is strong, but URL unverified and the '$90 Billion' title figure is not in the cited release. Weakest assumption: that city tax revenue series align with profits; the downturn scenario must be labeled illustrative.",
+      "research-director": "Strong primary source (Comptroller) and a clear profit-vs-revenue series. Scenario framing must stay labeled as illustration. Use only the Comptroller figure; reconcile the $45.9B vs $49.5B discrepancy. URL not verified."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 1
+  },
+  {
+    "topic_id": "BZA-20261212-01",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "The Merger That Wasn't: Tesla, SpaceX and the Price of Musk's Empire",
+    "total_score": 74.5,
+    "scores": {
+      "monetization": 8.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 11.0,
+      "audience_demand": 17.0,
+      "differentiation": 3.0,
+      "storytelling": 13.0,
+      "asset_value": 5.0,
+      "information_value": 13.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "legal",
+      "repetitive",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Highest-attention topic with strong ad CPM and investor sponsor fit. Status unconfirmed; speculation must be labeled. Low cost, spend 0.",
+      "creative-director": "Orbiting spheres drifting apart with a vote-threshold bar is a good abstract set-piece, no footage needed. Avoid Musk likeness and company logos or footage. Status may change, so label motive speculation.",
+      "growth-director": "Inferred, no searches. Musk and Tesla stories draw strong JA and EN attention and the timing is fresh. Heavily covered, so the governance and vote-threshold angle is the edge. Status may shift and motives must be labeled speculation. Overlaps -02 and -05.",
+      "localization-director": "High JA interest in Musk and Tesla. Real angle: Japanese Tesla and SpaceX investors, plus governance contrast with Japanese parent-subsidiary listings (親子上場). Keep 'reported' hedging in JA (〜と報じられた). Sensitive: no speculation about motives presented as fact.",
+      "nyw-eic": "Strong tension and clear arc, but sources unverified and status may shift. Motive speculation must be labeled. Governance angle gives some reuse; time-bound otherwise. Founder decision required.",
+      "qa-director": "Core event (talks called off) rests on one Axios report that itself says it may be posture, and the URL is unverified. Weakest assumption: that governance, not strategy, caused it. Motive claims about a named individual are defamation-adjacent; confirm status with filings or statements and label speculation.",
+      "research-director": "Timely and the governance angle is original, with SEC precedent comparison. The collapse rests on a single Axios report that may be negotiating posture. Confirm status and avoid motive speculation. Founder decision needed."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0,
+      "notes": "Confirm status first; Axios says it may be negotiating posture."
+    },
+    "rank": 2
+  },
+  {
+    "topic_id": "BZA-20261212-11",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "AI Capex Tracker: Who Is Spending What",
+    "total_score": 71.0,
+    "scores": {
+      "monetization": 8.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 11.0,
+      "audience_demand": 14.0,
+      "differentiation": 3.0,
+      "storytelling": 8.0,
+      "asset_value": 9.0,
+      "information_value": 14.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "pass",
+      "research-director": "pass",
+      "qa-director(debate)": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "AI capex draws high-CPM tech and investor ads, with strong newsletter and premium tracker potential. Data to be collected. Spend 0.",
+      "creative-director": "Animated bar race of quarterly spend is a proven, fully code-generated format and a reusable tracker. 10-Q data is public and low-cost. Data is not yet collected. Moderate narrative set-pieces.",
+      "growth-director": "Inferred. AI capex is a top investor theme in EN, with medium JA interest. Trackers exist, but a filings-based table is credible and reusable. No data collected yet. Good newsletter fit.",
+      "localization-director": "JA angle exists via Japanese suppliers (Tokyo Electron, Advantest, SoftBank) and Samsung/Asian chain; add a Japan-exposure column. Terms are standard (設備投資, ハイパースケーラー). Keep numbers in USD with a dated yen conversion.",
+      "nyw-eic": "Quarterly-updatable tracker is a strong reusable asset. The narrative depends on the data, which has not been collected. Primary 10-Q sourcing is sound. Avoid unsourced figures.",
+      "qa-director": "Filings-based design with no figures asserted until pulled is sound and reusable. Weakest assumption: that capex is 'the best live indicator' of AI demand, which is an opinion; soften it. Samsung source is secondary. Avoid peer rankings that imply advice.",
+      "research-director": "A capex table built from 10-Q cash-flow lines is original, data-deep and reusable. The data is not yet collected and no figures are asserted. Strong evergreen tracker potential."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 3
+  },
+  {
+    "topic_id": "NYW-20261212-08",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Who Pays New York: The Concentration of the Income Tax",
+    "total_score": 70.5,
+    "scores": {
+      "storytelling": 11.0,
+      "asset_value": 8.0,
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 11.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.5,
+      "information_value": 13.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Powerful framing: the top sliver carries the state. Tax Dept data is still to be retrieved and the topic is politically charged. Strong reusable explainer once the data is sourced.",
+      "cfo": "Wealth-management sponsors fit well; premium report potential. Politically charged and data not yet retrieved. Spend 0.",
+      "creative-director": "Glass-tower pyramid with height as tax share is a memorable 3D data set-piece, fully procedural. Shares must come from retrieved Tax Dept data. Political framing needs neutral palette.",
+      "growth-director": "Inferred. Tax-the-rich debate draws EN attention, and the bracket-share chart is a good original angle. Data not yet retrieved. Politically charged, so founder decision needed.",
+      "localization-director": "JA angle is real: Japanese high earners and wealth managers compare US state taxes with Japan's progressive rates. Pitfall: 'tax the rich' (富裕層課税) can sound partisan in JA; use neutral wording. Distinguish state from federal and city layers. Sensitive political topic.",
+      "qa-director": "Valid topic but the core dataset (NYS Tax Dept PIT statistics) is not yet retrieved; sources cited are news and a budget review. Weakest assumption: that filer concentration implies migration sensitivity, which is causal and speculative. Politically charged; founder decision.",
+      "research-director": "The NYS Tax Dept PIT statistics are a good primary source but not yet retrieved. Listed sources are news and Comptroller budget reviews rather than the bracket data. Politically charged; founder decision required."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 4
+  },
+  {
+    "topic_id": "NYW-20261212-13",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "Wealth Migration: What the Data Can and Cannot Say",
+    "total_score": 68.0,
+    "scores": {
+      "storytelling": 11.0,
+      "asset_value": 8.0,
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 14.0,
+      "differentiation": 3.5,
+      "information_value": 13.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Myth-testing is a strong narrative stance (what data can and cannot say). Source is a weak news item, so primary IRS methodology is needed. Balance is required. Durable topic.",
+      "cfo": "Wealth audience sponsors fit, high CPM. Balanced framing required; founder decision. Spend 0.",
+      "creative-director": "Moving-van silhouettes over bridges are feasible as stylized animation. Data mask idea is good but the data is limited and lagged, so charts are modest. Keep imagery neutral to avoid editorializing.",
+      "growth-director": "Inferred. Strong curiosity hook ('are the rich leaving') in EN and JA wealth audiences. A methodology-focused take is moderately distinctive. Sensitive, so founder decision needed. IRS data not yet retrieved.",
+      "localization-director": "JA angle is real: Japanese interest in tax-driven relocation (Singapore, Dubai) and Japan's exit tax. Pitfall: avoid implying advice on residency. Sensitive political framing; present both sides neutrally. 'Millionaire flight' needs a careful translation (富裕層の流出).",
+      "qa-director": "Strong angle on evidence limits, but the only source is a news article; IRS SOI methodology is not yet retrieved. Weakest assumption: that the both-sides balance can be achieved. Hook 'Are the rich really leaving?' risks implying a conclusion. Founder decision.",
+      "research-director": "A methodology-skeptical angle on IRS SOI migration data has real analytic value. The data is not yet retrieved and the cited source is a news piece. Must show both sides. Founder decision needed."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 5
+  },
+  {
+    "topic_id": "BZA-20261212-03",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Japan Inc.'s Sovereign AI Bet: Steel, Banks and Automakers Fund a Trillion-Parameter Model",
+    "total_score": 67.5,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 9.0,
+      "audience_demand": 15.0,
+      "differentiation": 4.0,
+      "storytelling": 11.0,
+      "asset_value": 6.0,
+      "information_value": 11.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "JA and EN demand with industrial and tech sponsor fit; newsletter upside. Confirm date. Spend 0.",
+      "creative-director": "Tokyo night skyline with data streams linking towers is achievable via AI generation. Investor roster network graph is good. Company logos are trademarks, so use text labels. Report date unconfirmed.",
+      "growth-director": "Inferred. Japan sovereign AI has high JA interest and solid EN interest in Japan-AI coverage. Few explainers cover the incumbent-funded angle. Consortium dates and status are unconfirmed.",
+      "localization-director": "Genuinely Japanese angle, and the strongest JA fit. Pitfall: sources are secondary (the-decoder, a French nippon.com page); use Japanese primary sources (company releases, Nikkei) for names and figures. Verify the bank names and 'trillion-parameter' claim. Gloss 'sovereign AI' (ソブリンAI).",
+      "nyw-eic": "Vivid incumbents-versus-AI narrative with good JA/EN pull. The consortium report date and the trillion-parameter claim are unconfirmed. Needs primary sources. Comparison framework has reuse value.",
+      "qa-director": "Title claims a trillion-parameter model funded by steel, banks and automakers, taken from the-decoder and a French nippon.com page, with consortium report date unconfirmed. Weakest assumption: that the plan is current and investor roster accurate. Verify with company releases in Japanese.",
+      "research-director": "Interesting JA-relevant topic but sources are the-decoder and a French-language nippon.com page. The consortium report date is unconfirmed. Needs company releases. High JA potential."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 6
+  },
+  {
+    "topic_id": "BZA-20261212-13",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "Tokyo Stock Exchange Reform Report Card",
+    "total_score": 67.5,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.5,
+      "storytelling": 10.0,
+      "asset_value": 8.0,
+      "information_value": 14.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "pass",
+      "research-director": "pass",
+      "qa-director(debate)": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Global equity investors are high CPM; premium report potential. Data retrieval required. Spend 0.",
+      "creative-director": "Ticker wall resolving into a single trend line is a nice transition, procedural to build. Needs JPX list pulls and counting. Strong chart potential, but few narrative set-pieces.",
+      "growth-director": "Inferred. TSE reform is a popular theme with global equity investors and JA readers. It is well covered, so the data-driven report card is the edge. JPX data not yet pulled.",
+      "localization-director": "Strong JA fit and global investor interest. Use Japanese terms exactly: 資本コストや株価を意識した経営, PBR1倍割れ. Cultural nuance: TSE requests are not mandates. Primary source is JPX; avoid overclaiming causation from disclosures to behavior change.",
+      "nyw-eic": "Clear question (is Japan Inc. changing?) and measurable evidence from JPX. Updatable annual report card with strong global investor interest. Data must be pulled and sourced.",
+      "qa-director": "Official JPX data supports a counted, falsifiable report card. Weakest assumption: that the 'reform changed behavior' attribution can be shown; counts of disclosures do not prove changed behavior. Data has not been retrieved; avoid causal wording.",
+      "research-director": "A JPX improvement-plan count is a primary-data, original quantitative piece with global investor interest. Data not yet pulled. Check JPX terms of use."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 7
+  },
+  {
+    "topic_id": "NYW-20261212-02",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Bonus Season 2026: What the Street Pays and the City Assumes",
+    "total_score": 66.0,
+    "scores": {
+      "storytelling": 11.0,
+      "asset_value": 4.0,
+      "monetization": 7.0,
+      "feasibility_cost": 4.5,
+      "cinematic": 9.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.0,
+      "information_value": 14.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Good tension (city bets on a drop). But the city's projection is unverified and the piece is seasonal, so reuse is low. Needs the primary city document before production.",
+      "cfo": "Bonus season suits finance sponsors and newsletter. Low cost, no paid generation.",
+      "creative-director": "Dusk time-lapse needs AI-generated or original plate, not stock footage. Payslip-to-ledger dissolve is feasible motion graphics. Short format limits set-pieces. Pool vs assumption bar comparison is simple.",
+      "growth-director": "Inferred, no searches. Bonus season is a timely EN hook, with weaker JA pull. Axios and others cover bonuses heavily, so differentiation depends on the withholding mechanics. Overlaps -01.",
+      "localization-director": "JA angle is thin: bonus-pool mechanics interest finance readers, but JA audiences may read it as US-only. Needs a hook such as Japanese banks' NY staff or a comparison with Japan's bonus (賞与) culture. Explain withholding in JA. EN-first is fine.",
+      "qa-director": "Core claim (city planned a bonus decline, 20% projection) is unverified and the proposal admits it. Weakest assumption: the 2026 pool expectation. Hold until the city plan document is found; Axios is secondary. 2025 figures have a primary release.",
+      "research-director": "Comptroller bonus report is primary and the withholding mechanics add value. The city's 20% decline assumption is unverified and rests on Axios. Locate the city financial plan document before production."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 8
+  },
+  {
+    "topic_id": "NYW-20261212-12",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "Why Wall Street Funds New York: A Short History of the Street's Tax Weight",
+    "total_score": 62.5,
+    "scores": {
+      "storytelling": 10.0,
+      "asset_value": 9.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.0,
+      "cinematic": 11.0,
+      "audience_demand": 9.0,
+      "differentiation": 2.5,
+      "information_value": 12.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Historical arc suits long-form, and original illustrations avoid copyright risk. The long-run series is a durable asset. Historical claims are unsourced so far and must be sourced.",
+      "cfo": "Evergreen finance history, ads and newsletter. Higher model usage (6) and sourcing effort. Spend 0.",
+      "creative-director": "Original-illustration montage explicitly avoids third-party footage, which is good. Long-run annotated series is a rich chart. Illustration volume raises generation effort for a long-form piece, but it is feasible with AI tools.",
+      "growth-director": "Inferred. History angle has limited discovery appeal. Substantially overlaps -01, so recommend merging or deferring. Historical series not yet retrieved.",
+      "localization-director": "Real JA angle: Japanese readers know Wall Street and the Lehman shock; the history works as a long-form explainer. Use Japanese names for events (リーマン・ショック) consistently. Original illustrations avoid footage issues.",
+      "qa-director": "Historical premise relies on long-run Comptroller series not yet retrieved and unsourced event annotations. Weakest assumption: that a consistent long-run series exists. Original illustrations avoid copyright, which is good. Re-score after the series is located.",
+      "research-director": "The long-run Comptroller series would be a strong original asset, but it is unretrieved and the historical claims are unsourced. Only the 2026 release is cited. Feasibility of a long series is unproven."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 9
+  },
+  {
+    "topic_id": "BZA-20261212-06",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Nippon Steel and U.S. Steel: Anatomy of a Cross-Border Deal Under Political Fire",
+    "total_score": 61.5,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 13.0,
+      "differentiation": 2.5,
+      "storytelling": 11.0,
+      "asset_value": 7.0,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Evergreen ads with JA corporate interest. Politically sensitive; founder decision. Spend 0.",
+      "creative-director": "Steel-mill silhouettes between flags are illustratable. National flags and any news footage must be original or public domain. Timeline set-piece is solid. Politically sensitive, so primary sources are needed.",
+      "growth-director": "Inferred. Strong JA interest and decent EN interest, with the national-security-politics angle as the edge. The deal is widely covered. The only source is an author index page, so it is weak. Sensitive, so founder decision needed.",
+      "localization-director": "Very strong JA interest, but Japanese-language coverage of Nippon Steel is heavy and nuanced (日鉄, golden share, 'national security' framing). Cultural pitfall: avoid US-slanted political framing and unsourced attribution. The source listed is only an author index; needs primary releases. Sensitive.",
+      "nyw-eic": "Strong cross-border political drama with clear timeline structure. The only source is an author index page, which is weak. The $14.8B figure needs primary sourcing. Political sensitivity needs founder review.",
+      "qa-director": "The only cited source is an author index page, not an article, so the $14.8B bid figure and national-security framing are unsupported. Weakest assumption: the figure and timeline. Needs company, CFIUS and government primary documents; politically sensitive for both countries.",
+      "research-director": "A well-known story; the value comes only from primary releases (not yet pulled). The cited source is an author index page, not a document. Politically sensitive. The $14.8B figure is unsourced."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 10
+  },
+  {
+    "topic_id": "NYW-20261212-07",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Jobs Gap: Is the City's Private Sector Back?",
+    "total_score": 61.0,
+    "scores": {
+      "storytelling": 9.0,
+      "asset_value": 7.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 10.0,
+      "differentiation": 3.5,
+      "information_value": 14.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "copyright",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "pass",
+      "qa-director(debate)": "pass"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "bza-eic": "Six-years-on framing is clear, and the indexed chart is a durable, updatable asset. No figures yet, so the story depends on the data pull. Official series are a strong base.",
+      "cfo": "Business audience ads and newsletter; reusable data series. Data pull required, no figures yet. Spend 0.",
+      "creative-director": "Indexed jobs line is strong data-viz. Times Square crowd time-lapse implies stock or third-party footage, which is a copyright risk; replace with generated or abstract crowd silhouettes. Data not yet pulled.",
+      "growth-director": "Inferred. Narrower economist audience, but an indexed-to-Feb-2020 sector chart from official series is distinctive. No figures until the data is pulled.",
+      "localization-director": "JA angle is moderate but credible: employment recovery after COVID is comparable with Japan's and suits an indexed chart. Terms are straightforward (民間雇用, 2020年2月比). Avoid 'private sector back' idiom; use neutral phrasing.",
+      "qa-director": "Sound approach: pull official BLS and DOL series, no numbers until retrieved. Weakest assumption: that the 'lagged pre-pandemic' premise from one CSM article holds; the data may contradict it. Be ready to reverse the thesis.",
+      "research-director": "Official BLS/NYS DOL series indexed to Feb 2020 gives original analysis with strong data depth. No proposal figures are asserted yet. Feasible; data pull required before any claims."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 11
+  },
+  {
+    "topic_id": "NYW-20261212-11",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "The Anatomy of NYC Property Tax: Class 1 to Class 4",
+    "total_score": 60.5,
+    "scores": {
+      "storytelling": 8.0,
+      "asset_value": 9.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 10.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.0,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "concern",
+      "qa-director(debate)": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Townhouse versus co-op hook is concrete, and the cutaway visual fits. High evergreen value and a reference asset for the surcharge stories. Needs the NYC DOF primary source before production.",
+      "cfo": "Evergreen property-tax content attracts owner and investor ads. Needs DOF sourcing. Spend 0.",
+      "creative-director": "Color-coded architectural cutaway by tax class is a strong original isometric asset, fully procedural and reusable. Needs DOF primary source before production. Good for Japanese expat audience visuals.",
+      "growth-director": "Inferred. Evergreen search demand from owners and JA expats. Class 1 to 4 explainers already exist widely, so the cutaway visual is the edge. Pairs with -04; needs an NYC DOF primary source.",
+      "localization-director": "High JA value for expats and property buyers. Contrast with Japan's 固定資産税/都市計画税 and assessed values (評価額). Pitfall: Class 2 co-ops and condos are taxed as rental-style, which surprises Japanese readers. Cite the DOF source before production.",
+      "qa-director": "Useful explainer, but the cited source is a news article, not NYC Department of Finance documentation. Weakest assumption: the DOF primary source will support the class descriptions and the townhouse versus co-op hook. Require the DOF citation before production.",
+      "research-director": "Explainer on a well-documented system, but the listed source is a news article. Needs NYC DOF primary documentation. Low originality; the value is clarity."
+    },
+    "est_cost_usd": {
+      "model_usage": 5,
+      "paid_generation": 0
+    },
+    "rank": 12
+  },
+  {
+    "topic_id": "NYW-20261212-16",
+    "brand": "NYW",
+    "category": "experimental",
+    "title": "Sunday Ledger: A Weekly 90-Second NY Numbers Short",
+    "total_score": 60.5,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 9.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.0,
+      "cinematic": 10.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.5,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "budget",
+      "speculative"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Format is habit-building rather than narrative-driven. High asset reuse as a bilingual template. Automation errors are the main risk, so a QA gate and claim-ledger entries are needed.",
+      "cfo": "Weekly short funnels to newsletter; short-form RPM low but reuse high. Needs QA gate. Spend 0.",
+      "creative-director": "Fixed template with one animated chart over a generated skyline plate is highly automatable and cheap. Limited set-piece variety. QA gate needed for automation errors. Strong reuse of assets.",
+      "growth-director": "Inferred. A fixed-format bilingual weekly short builds habit and suits JA and EN mobile audiences. Fixed data-short series are rare in NY-economy coverage. Needs a QA gate on automated figures.",
+      "localization-director": "Good bilingual format fit; short Japanese numerical explainers work well. Pitfall: automated JA translation of units and terms must pass a glossary check (billion = 十億, convert to 億円 only with the stated rate). Human QA on the first runs.",
+      "qa-director": "A recurring automated pipeline multiplies error risk; extraction accuracy is the weakest assumption. Needs a claim-ledger gate with human review before each release and a pilot of a few episodes. Source is a single press release used as an example.",
+      "research-director": "A template built on official releases with claim-ledger extraction is sound and reusable. Single-number shorts have limited depth. Needs a QA gate against extraction errors."
+    },
+    "est_cost_usd": {
+      "model_usage": 8,
+      "paid_generation": 0
+    },
+    "rank": 13
+  },
+  {
+    "topic_id": "BZA-20261212-12",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "Japan Tankan Dashboard: Sentiment by Industry",
+    "total_score": 59.5,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 5.0,
+      "cinematic": 9.0,
+      "audience_demand": 10.0,
+      "differentiation": 3.0,
+      "storytelling": 7.0,
+      "asset_value": 8.0,
+      "information_value": 12.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "localization",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "pass",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Macro niche; newsletter monetization, good JA fit. Official free data, very cheap. Confirm date. Spend 0.",
+      "creative-director": "Industry heatmap lighting up is a clean official-data visual, cheap and bilingual-friendly. Recurring series asset. Limited narrative. Confirm Tankan release date.",
+      "growth-director": "Inferred. Strong JA macro audience, with niche EN interest. A bilingual sector dashboard is a modest edge over BOJ's own charts. The release date needs confirming.",
+      "localization-director": "JA-native topic with real value for global readers who misread the Tankan. Verify the release date from the BOJ calendar (December Tankan is usually released mid-month or late December). Terms: 業況判断DI, 大企業/中小企業, 製造業/非製造業; explain DI in EN.",
+      "nyw-eic": "Official BOJ data and a quarterly cadence give a durable dashboard. Story is descriptive, so it needs a sharp insight per release. Confirm the release date. Strong JA fit.",
+      "qa-director": "Official BOJ data, low cost, JA-strong. Weakest assumption: the release date; Tankan publishes around December 15 to 16 but confirm it against the BOJ calendar. Check BOJ terms of use for chart reuse and attribute properly.",
+      "research-director": "The primary BOJ source is authoritative and the sector chart is straightforward. Moderate originality. Confirm the December release date."
+    },
+    "est_cost_usd": {
+      "model_usage": 2,
+      "paid_generation": 0
+    },
+    "rank": 14
+  },
+  {
+    "topic_id": "NYW-20261212-04",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "The $5 Million Line: A 1% Surcharge on Pricey Homes",
+    "total_score": 59.5,
+    "scores": {
+      "storytelling": 10.0,
+      "asset_value": 4.0,
+      "monetization": 7.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 9.0,
+      "audience_demand": 14.0,
+      "differentiation": 2.5,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "repetitive",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Sharp hook and simple arithmetic explainer. Policy status uncertain and sourcing thin (one Yahoo article). Avoid tax advice. Short shelf life unless folded into the property-tax explainer.",
+      "cfo": "Luxury real estate gives high CPM and sponsor fit if disclosed. Policy topic needs founder call; avoid tax advice. Spend 0.",
+      "creative-director": "Price-line sweep over towers is striking and cheap as 3D or AI-generated aerial. Real named buildings risk trademark or likeness issues, so use generic towers. Per-$5M arithmetic visual is simple. Avoid anything resembling tax advice.",
+      "growth-director": "Inferred. Real-estate and high-net-worth interest is strong in JA and EN, and the Shorts format suits it. Policy status is unverified, and tax-advice risk needs care. Overlaps -03 and -11.",
+      "localization-director": "JA angle is real: Japanese expats, buyers and investors in NYC property. Explain Class 1/2 against Japan's 固定資産税. Pitfall: co-ops are not condos, so gloss 'co-op'. Disclaimer: not tax advice, in both languages.",
+      "qa-director": "Policy status is unconfirmed; the surcharge may be stale or dropped, so the framing could mislead. Weakest assumption: the proposal is still live. Sponsorship by real-estate parties plus tax content raises advice and conflict risk; arithmetic-only scope is acceptable.",
+      "research-director": "Arithmetic-only analysis is thin. Proposal status unconfirmed and sources are secondary. Needs the actual proposal text and DOF data. Avoid tax advice."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 15
+  },
+  {
+    "topic_id": "NYW-20261212-06",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "1.4%: New York's Rental Vacancy at a 58-Year Low",
+    "total_score": 59.5,
+    "scores": {
+      "storytelling": 9.0,
+      "asset_value": 5.0,
+      "monetization": 5.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 10.0,
+      "audience_demand": 15.0,
+      "differentiation": 2.5,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Vivid, human hook (fewer than 2 in 100 empty). But the only source is secondary and the figure is unverified against the HVS. Hold until the primary data is found. Rental topic is reusable.",
+      "cfo": "Housing sponsors plausible but CPM average. Only a secondary source; primary HVS data needed. Cheap, spend 0.",
+      "creative-director": "Lit-window grid with dark vacancy units is an elegant, fully procedural visual, cheap to render and ideal for Shorts. Unit-per-1.4% mapping is clear. Needs primary HVS data first.",
+      "growth-director": "Inferred. Housing and rent searches are strong in EN, and JA readers weighing NYC moves add pull. Shorts-friendly. Only a secondary source so far; the HVS primary figure must be found before production.",
+      "localization-director": "Real JA angle: Japanese expats and students renting in NYC, plus the comparison with Japanese vacancy (空室率). Pitfall: HVS vacancy is the rental rate, not the 'rate' in the Japanese sense. Gloss rent stabilization (家賃安定化) carefully.",
+      "qa-director": "Headline claims 1.4% and a 58-year low from a single secondary article. Weakest assumption: that the figure is from the NYC Housing and Vacancy Survey and is the latest. The HVS is triennial, so it may be dated. Do not use the title until verified.",
+      "research-director": "The 1.4% figure rests on a secondary source (CSM). Verifying it against the NYC HVS is a good plan but not done. Hold until the primary survey is located and the claim is confirmed."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 16
+  },
+  {
+    "topic_id": "NYW-20261212-03",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Mamdani's Budget Gap: Where the Money Comes From Now",
+    "total_score": 58.5,
+    "scores": {
+      "storytelling": 10.0,
+      "asset_value": 4.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 14.0,
+      "differentiation": 2.5,
+      "information_value": 10.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "repetitive",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Compelling question, but sources are secondary news with unconfirmed dates. Political framing risk. Lever-by-lever mapping is useful. Perishable once the budget modifies.",
+      "cfo": "Decent news ads, but political framing limits sponsor safety. Founder decision needed. Spend 0.",
+      "creative-director": "Lever-to-gap block-stacking graphic is workable. City Hall exterior must be generated or illustrated, not footage. Avoid mayor likeness. Several lever sizes are unquantified, so the visuals are thin.",
+      "growth-director": "Inferred. High EN local interest, medium JA. Heavily covered political news, so the lever-mapping is the only edge. Source dates unconfirmed. Overlaps -04, -11 and -15. Sensitive, so founder decision needed.",
+      "localization-director": "JA angle is weak: municipal politics of a named mayor is niche for Japanese readers. Terms need glosses (市長, 州補助金, 財政ギャップ). Avoid ideological labels like 'democratic socialist' in JA, which carry different connotations. Sensitive political framing needs a neutral tone.",
+      "qa-director": "Sourced only from amNY and Yahoo, with source dates unconfirmed; the $5.4B gap may be outdated. Weakest assumption: that the plan's levers are current. Political topic about a named official; needs city OMB documents, neutral framing and founder decision.",
+      "research-director": "Sources are secondary (amNY, Yahoo) with unconfirmed dates. The lever-mapping is useful but needs OMB/Comptroller primary documents. Political framing; founder decision needed."
+    },
+    "est_cost_usd": {
+      "model_usage": 5,
+      "paid_generation": 0
+    },
+    "rank": 17
+  },
+  {
+    "topic_id": "BZA-20261212-16",
+    "brand": "BZA",
+    "category": "experimental",
+    "title": "Japan Meets AI: A Bilingual Interactive Company Map",
+    "total_score": 58.0,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 9.0,
+      "audience_demand": 9.0,
+      "differentiation": 4.0,
+      "storytelling": 8.0,
+      "asset_value": 9.0,
+      "information_value": 10.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "cinematic",
+      "differentiation",
+      "information_value",
+      "monetization",
+      "storytelling"
+    ],
+    "flags": [
+      "budget",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Reusable asset with later sponsorship; little near-term revenue. Every edge needs a source. Spend 0.",
+      "creative-director": "Constellation node graph is attractive and a reusable bilingual asset. Engineering effort is uncounted and every edge needs a source. Use text labels, not logos. Good Shorts clips can be exported from the graph.",
+      "growth-director": "Inferred. Strong JA fit and a distinctive bilingual interactive asset, but a slow-building niche audience with EN medium. Each edge needs a source, and the build effort is higher than the short-form items.",
+      "localization-director": "Strong JA angle and a real bilingual asset. Pitfalls: company and partnership names need official JA and EN forms; each edge must be sourced from company releases, not nippon.com's French page. Keep node labels in both languages from the start.",
+      "nyw-eic": "Bilingual interactive map is a durable, expandable asset with a natural JA/EN pull. Needs a sourced edge for each link and a maintenance plan. Only one source so far.",
+      "qa-director": "The only source is a single French-language news page, so the partnership graph lacks primary evidence. Weakest assumption: that each edge can be sourced and kept current; a stale edge is a factual error. Build cost is understated and maintenance is not budgeted.",
+      "research-director": "A sourced-edge partnership graph would be a reusable asset, but the only source is a French-language nippon.com page. Every edge needs its own citation. Maintenance burden is notable."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 18
+  },
+  {
+    "topic_id": "BZA-20261212-05",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Why Mega-Mergers Fail: A Field Guide",
+    "total_score": 57.5,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 7.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.0,
+      "storytelling": 10.0,
+      "asset_value": 8.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Evergreen search ads with a timely hook; moderate CPM. Cheap, spend 0.",
+      "creative-director": "Domino sequence of famous deals is a workable motif, but case visuals may drift toward logos or archival footage, so keep it abstract. Overlaps with BZA-01 and BZA-15. Statistics need academic sources.",
+      "growth-director": "Inferred. 'Why mergers fail' has durable search demand, and the Tesla hook helps. The genre is crowded, so differentiation is low. Overlaps -01. Case facts need sourcing.",
+      "localization-director": "Evergreen with real JA value: Japanese mega-mergers (Toshiba, Seven & i, Nissan-Honda talks) supply local case studies, so the field guide should include them. Terms: 経営統合 vs 買収 differ in nuance; use them precisely.",
+      "nyw-eic": "Evergreen search-friendly framework with a timely hook. Needs a real case set and cited academic statistics. Reusable with future deals. Source list is thin.",
+      "qa-director": "The thesis that most mega-mergers fail due to predictable causes is a generalization with no cited academic source yet. Weakest assumption: that the failure statistic is supportable; the study-backed claim is the whole value. The hook leans on the Tesla-SpaceX talks, overlapping BZA-01.",
+      "research-director": "Generic explainer with no real original data. The case set is unspecified and the statistics are pending academic sources. The only source is a news article. Depends on BZA-01."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 19
+  },
+  {
+    "topic_id": "NYW-20261212-10",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "How New York's Budget Actually Works in 10 Minutes",
+    "total_score": 56.0,
+    "scores": {
+      "storytelling": 8.0,
+      "asset_value": 9.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 10.0,
+      "differentiation": 2.0,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Why is the budget always late is a good entry hook. Anchors a series, and the worked example makes it reusable. Verify the lateness claim first. Strong for JA newcomers.",
+      "cfo": "Evergreen explainer with steady search ads; moderate CPM. Cost moderate, no paid spend.",
+      "creative-director": "Calendar flips and gear linkage are easy motion graphics with a clear timeline. Reusable template for series. Visually conventional explainer, and Capitol imagery must be illustrated.",
+      "growth-director": "Inferred. Evergreen explainer with steady but modest search demand, and a good JA newcomer entry point. Budget explainers are common, so differentiation is low. The lateness claim needs checking.",
+      "localization-director": "Strong JA explainer value, as readers rarely understand the state/city split. Compare with Japan's national/prefectural/municipal budget cycle and fiscal year. Terms: 州 is not 県, and 'comptroller' is not 会計検査院. Provide a glossary; avoid false equivalence.",
+      "qa-director": "Low-risk evergreen with official sources. Weakest assumption: 'the budget is always late' is untested; the proposal already says to check history. Mitigate by replacing it with a verified lateness count from official records, or drop the hook.",
+      "research-director": "Useful explainer anchored in official press releases, but low originality. The 'always late' claim needs historical check. Good series anchor and asset."
+    },
+    "est_cost_usd": {
+      "model_usage": 5,
+      "paid_generation": 0
+    },
+    "rank": 20
+  },
+  {
+    "topic_id": "BZA-20261212-04",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Year-End M&A Scorecard 2026: What AI Did to Deal Making",
+    "total_score": 55.5,
+    "scores": {
+      "monetization": 8.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 6.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.5,
+      "storytelling": 8.0,
+      "asset_value": 6.0,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "repetitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Bankers and corp-dev readers give top CPM and premium report potential. 2026 data not yet found; hold if unavailable. Spend 0.",
+      "creative-director": "One bar towering over others is clear but visually generic. Depends on 2026 league-table data not yet available, and hold is recommended. Easy to build in code once data exists.",
+      "growth-director": "Inferred. Year-end league tables get steady professional interest, with an EN lean. The 2026 data is not yet found and the sources are 2025. Hold until the data is available. Overlaps -14.",
+      "localization-director": "JA angle is moderate. Add Japan M&A context (outbound deals, Seven & i, Nippon Steel) to avoid a US-only scorecard. Terms: league table (M&Aランキング), megadeal. Use Japanese sources such as Recof for Japan data. Hold if 2026 data is missing.",
+      "nyw-eic": "Concentration thesis is clear but rests on 2025 data. 2026 figures are missing, so hold until available. The annual scorecard format is a repeatable franchise.",
+      "qa-director": "Sources are December 2025 and the thesis is about 2026 data that has not been found. Weakest assumption: that 2026 repeats the 2025 pattern. FactSet and league-table data may be licensed. Hold until the data exists; do not pre-write the conclusion.",
+      "research-director": "The thesis relies on 2025 sources and 2026 data has not been found. The proposal says to hold if unavailable. Revisit when league tables publish. Licensing of FactSet data is a concern."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0,
+      "notes": "Needs 2026 data; hold if unavailable."
+    },
+    "rank": 21
+  },
+  {
+    "topic_id": "BZA-20261212-02",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "SpaceX Swallowed xAI: How AI Is Reshaping Conglomerates",
+    "total_score": 55.0,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 7.0,
+      "audience_demand": 11.0,
+      "differentiation": 2.0,
+      "storytelling": 9.0,
+      "asset_value": 5.0,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Tech-investor audience with good CPM; builds on the Tesla story. Needs primary filings. Spend 0.",
+      "creative-director": "3D merging org-chart graph is feasible and clean. Needs primary filings for deal terms. Financing-structure taxonomy gives moderate chart value. Avoid logos and likenesses, and use abstract nodes.",
+      "growth-director": "Inferred. Context for -01, but the February deal is old news now. The financing-structure map is a modest original angle. Overlaps -01 and needs primary filings. Better folded into -01.",
+      "localization-director": "JA angle is moderate: SoftBank/OpenAI-style financing links give a hook if added. As written it is US-centred. Terms: 'frontier lab' (フロンティアAI企業) needs a gloss. Fine for EN; JA version needs the Japan comparison.",
+      "nyw-eic": "Good question hook, but it overlaps with 01 and leans on secondary sources. The financing-structure map could be reusable if built from filings. Merge with 01 or reframe.",
+      "qa-director": "Sources are Electrek and Yahoo explainers, deal terms lack primary filings. Weakest assumption: that this one deal proves a general trend about AI capital needs. Overlaps with BZA-01 (the same deal); merge or drop. The financing-structure map is not yet built.",
+      "research-director": "Financing-structure taxonomy is a promising idea but sources are Electrek and Yahoo explainers. Deal terms need filings. Largely background to the merger story."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 22
+  },
+  {
+    "topic_id": "NYW-20261212-15",
+    "brand": "NYW",
+    "category": "experimental",
+    "title": "A City as a Balance Sheet: Interactive Budget Explorer",
+    "total_score": 55.0,
+    "scores": {
+      "storytelling": 8.0,
+      "asset_value": 7.0,
+      "monetization": 6.0,
+      "feasibility_cost": 2.0,
+      "cinematic": 9.0,
+      "audience_demand": 9.0,
+      "differentiation": 4.0,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "cinematic",
+      "differentiation",
+      "feasibility_cost",
+      "information_value",
+      "monetization"
+    ],
+    "flags": [
+      "budget",
+      "repetitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "You balance the budget is an engaging participatory frame. The tool is reusable across budget cycles. Baseline data is not yet sourced and engineering effort is uncounted. Label the hypotheticals.",
+      "cfo": "Interactive tool builds traffic and signups; direct revenue unclear. Model usage 10 and uncounted engineering time. Spend 0.",
+      "creative-director": "Interactive explorer has high data-viz value and a reusable UI, but engineering time is uncounted and scenario cinematic transitions are costly. Baseline city numbers are not yet sourced. Hypothetical toggles need clear labeling.",
+      "growth-director": "Inferred. An interactive explorer is distinctive and gives return-visit potential, but the audience is narrow and discovery is slow. Higher build effort. Depends on the gap story (-03) staying live.",
+      "localization-director": "Bilingual UI is feasible, but the JA angle is weak: it is specific to NYC budget politics. Needs JA label strings (歳入, 歳出, 財政ギャップ) and clear 'hypothetical' labelling. Consider a generic template reusable for Japanese cities later, which would raise JA value.",
+      "qa-director": "Engineering time is excluded from cost, so true spend is unknown; the baseline budget data is not sourced. Weakest assumption: the $10 estimate. Toggles could be read as forecasts. Needs a scoped MVP and labeling plan before approval.",
+      "research-director": "Interactive toggles are only as good as baseline figures, which are not yet sourced from official city budget documents. High engineering effort and the model_usage cost is highest. Hypotheticals must be labeled."
+    },
+    "est_cost_usd": {
+      "model_usage": 10,
+      "paid_generation": 0,
+      "notes": "Engineering time not counted"
+    },
+    "rank": 23
+  },
+  {
+    "topic_id": "BZA-20261212-07",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "How an Earnings Call Moves a Stock: Reading Guidance Like an Analyst",
+    "total_score": 52.5,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 5.0,
+      "cinematic": 6.0,
+      "audience_demand": 11.0,
+      "differentiation": 2.0,
+      "storytelling": 7.0,
+      "asset_value": 7.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Retail-investor ads suit brokerage sponsors, but no affiliate. Very cheap. Add a disclaimer. Spend 0.",
+      "creative-director": "Highlighted transcript text synced to a price tick is cheap and clear. Few set-pieces. Real company transcripts and price charts need attribution. Investment-advice disclaimer needed.",
+      "growth-director": "Inferred. Retail-investor education has steady EN demand and weaker JA pull. Many earnings explainers already exist, and annotating real transcripts is the edge. Needs an investment-advice disclaimer.",
+      "localization-director": "JA angle is moderate: Japanese earnings (決算説明会) and guidance (業績予想) work differently, with company-issued forecasts that are often conservative. Add that contrast or the explainer misleads JA viewers. Using Hormel as the hook is weak for Japan. Investment disclaimer needed.",
+      "nyw-eic": "Useful method and a reusable template, but generic and the source is only a search endpoint. The Hormel hook is unsourced. Needs a not-investment-advice disclaimer. Pick one real transcript.",
+      "qa-director": "Core claim that guidance, not the quarter, drives most reactions has no cited evidence; the source is only an EDGAR search page. Weakest assumption: that generalization. Hormel is a passing mention. Needs a disclaimer and either an academic citation or a softened thesis.",
+      "research-director": "Generic educational method; the cited source is an EDGAR search URL, not a document. The Hormel hook is unsourced. Retail-investor audience; add investment-advice disclaimer."
+    },
+    "est_cost_usd": {
+      "model_usage": 2,
+      "paid_generation": 0
+    },
+    "rank": 24
+  },
+  {
+    "topic_id": "BZA-20261212-08",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Toyota and Tariffs: What a 'New Normal' Costs a Global Automaker",
+    "total_score": 52.5,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 7.0,
+      "audience_demand": 13.0,
+      "differentiation": 2.0,
+      "storytelling": 7.0,
+      "asset_value": 6.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "storytelling"
+    ],
+    "flags": [
+      "localization",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Auto sector ads and JA investor interest. Source date unknown; verify with Toyota release. Spend 0.",
+      "creative-director": "Container ships on a tariff-colored map are easy via generated or procedural animation. Duty-impact line from Toyota release gives a clear chart. Source date unknown, and avoid Toyota logos or vehicle footage.",
+      "growth-director": "Inferred. Toyota and tariffs interest is strong among JA investors, with medium EN interest. The angle is widely covered. The source date is unknown and the claim must be verified against Toyota's own release.",
+      "localization-director": "Real and strong JA angle for Toyota investors and the auto supply chain. Pitfall: the CFO quote and date are unconfirmed; use Toyota's Japanese-language decision materials (決算短信). Use official terms (関税, 為替影響) and avoid translating 'new normal' loosely.",
+      "nyw-eic": "Tariff cost narrative is relevant, but the source is a tag page and the CFO quote date is unknown. No quote without a source. Needs Toyota's release before it goes ahead.",
+      "qa-director": "The only source is a tag page and the date of the CFO's 'new normal' remark is unknown, so the quote cannot be used. Weakest assumption: that the quote exists and is current. Use Toyota's earnings release as the primary source; Japanese-language verification needed.",
+      "research-director": "The Toyota duty impact is valuable if taken from the earnings release, but the quote date is unknown and the source is a tag page. Verify before any use."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 25
+  },
+  {
+    "topic_id": "NYW-20261212-05",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Albany's FY2027 Budget: Growth Faster Than the Risks",
+    "total_score": 51.5,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 4.0,
+      "monetization": 5.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 6.0,
+      "audience_demand": 8.0,
+      "differentiation": 3.0,
+      "information_value": 15.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "localization"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "pass",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Official primary sources are strong, but the narrative is dense and niche. The warning-label hook helps. Good for bond readers, weak for broad or JA audiences. Perishable.",
+      "cfo": "Niche muni and policy audience; newsletter only, limited ad scale. Dense, so moderate effort. Spend 0.",
+      "creative-director": "Document push-in plus risk bars is low-energy and dense. Capitol interior cannot be filmed, so it needs generated imagery. Reasonable newsletter chart assets, few set-pieces.",
+      "growth-director": "Inferred. Niche muni and policy audience with little JA relevance. The administration versus Comptroller contrast is a modest edge. Dense topic, low discovery potential.",
+      "localization-director": "JA interest is limited to muni-bond and policy readers. State fiscal-year terms (FY2027 starts April 2026) must be explained against Japan's April-March fiscal year; that mapping is a genuine hook. Otherwise EN-led. Rendering 'enacted budget' and 'financial plan' needs a glossary.",
+      "qa-director": "Two official primary sources; contrast is checkable. Weakest assumption: the 8.3% and $12.3B figures are quoted accurately and are not mixed between all-funds and general-fund bases. Verify URLs and basis before scripting.",
+      "research-director": "Comptroller and Governor primary documents give a good contrast of framing versus risk language. Verify the 8.3% and $12.3B figures against the report. Dense but valuable for bond and policy readers."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 26
+  },
+  {
+    "topic_id": "BZA-20261212-10",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Netflix Meets Warner Bros: The Economics of a $68.8B Content Merger",
+    "total_score": 51.0,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 5.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.0,
+      "storytelling": 9.0,
+      "asset_value": 5.0,
+      "information_value": 8.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "legal",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Media and investor audience, fair ad value. Deal status unverified; source is a Dec 2025 review. Spend 0.",
+      "creative-director": "Film reels fusing risks implied use of studio footage, characters and logos. Stay abstract. Deal status unverified and the Dec 2025 hook is stale. Little original visual material beyond deal-value charts.",
+      "growth-director": "Inferred. Big media deal with strong EN interest. Proposed as evergreen but the deal is a year old and its current status is unverified. Saturated coverage, so the angle needs sharpening.",
+      "localization-director": "Moderate JA appeal via Netflix Japan and Japanese content/anime library value, which is a possible hook. As written it is US-centric. The deal status is stale and unverified. Names are fine in katakana. Verify before JA release.",
+      "nyw-eic": "Big-name deal with clear stakes, but the title is labeled evergreen while its status is stale and unverified. The $68.8B figure rests on one secondary source. Update the regulatory status first.",
+      "qa-director": "The December 2025 deal context is stale and the current status is unverified; the source is an aggregate monthly review, not a deal document. Weakest assumption: that the deal and the $68.8B figure remain as described. A wrong status would be misleading. Verify filings first.",
+      "research-director": "The deal is from Dec 2025 and the current review status is unverified. The source is a monthly review that mentions the deal. The $68.8B figure needs a primary filing. Stale unless updated."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 27
+  },
+  {
+    "topic_id": "BZA-20261212-15",
+    "brand": "BZA",
+    "category": "experimental",
+    "title": "A Merger in 90 Seconds: Short-Form Deal Explainers",
+    "total_score": 51.0,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 4.5,
+      "cinematic": 8.0,
+      "audience_demand": 13.0,
+      "differentiation": 2.0,
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "information_value": 6.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "monetization",
+      "storytelling"
+    ],
+    "flags": [
+      "repetitive",
+      "speculative"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Shorts revenue low per view, but the template scales cheaply. Oversimplification risk. Spend 0.",
+      "creative-director": "Card-flip template is highly automatable and cheap, with consistent visual grammar. Few set-pieces. Overlaps with NYW Sunday Ledger format. Avoid company logos and executive likenesses in cards.",
+      "growth-director": "Inferred. Templated deal Shorts fit mobile viewers in both languages, and the series builds habit. Deal explainer formats are common. Overlaps NYW Sunday Ledger as a format. Oversimplification is the risk.",
+      "localization-director": "Format translates well; Japanese short-form business explainers perform. Pitfall: the template needs JA text-length and honorific tone rules (です/ます, no clickbait overstatement). Include Japanese deals in the pilot so JA is not a translation of US cases.",
+      "nyw-eic": "Template format is scalable, with low cost. The narrative is formulaic and the risk of oversimplification is real. Pilot with measured completion. The format is reusable, though individual episodes decay.",
+      "qa-director": "Format experiment with no data; the claim that a template raises completion rate is untested, though the proposal frames it as a pilot. Oversimplification risk on deals. Use a different example than Tesla-SpaceX, which is unverified and overlaps BZA-01.",
+      "research-director": "A format experiment rather than an information product. Value depends on the deals covered. Oversimplification risk; claims need ledger entries."
+    },
+    "est_cost_usd": {
+      "model_usage": 2,
+      "paid_generation": 0
+    },
+    "rank": 28
+  },
+  {
+    "topic_id": "NYW-20261212-14",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "New York vs. the Tax Map: 10.9% and the Nation",
+    "total_score": 48.5,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 5.0,
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 7.0,
+      "audience_demand": 11.0,
+      "differentiation": 2.0,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "bza-eic": "Ranking claim comes from a budget news story, not a tax table, and the 10.9% rate is unconfirmed for 2026. Hook is fine, but rates date quickly. Needs the Tax Foundation source.",
+      "cfo": "Tax-planning season lifts finance ad value; ads only. Rate must be confirmed. Cheap, spend 0.",
+      "creative-director": "Heat tile map is simple and clean in code. Single-chart concept with limited narrative. Tax Foundation tables need licensing and attribution check. Fine for Shorts.",
+      "growth-director": "Inferred. Year-end tax-planning interest, with an EN lean. State tax rate rankings are commonly published, so differentiation is thin apart from the NYC layer. The 2026 rate is unconfirmed.",
+      "localization-director": "JA angle is modest: US state rate rankings do not matter to most Japanese readers unless compared with Japan's top rate (about 55% combined). Add that comparison or hold JA. Use 'top marginal rate' (最高税率) precisely and disclaim not tax advice.",
+      "qa-director": "The 10.9% rate and 'third highest' rank come from a CBS article, and the Tax Foundation tables are not retrieved. Weakest assumption: that the rank holds for 2026. Tax-planning season framing risks reading as tax advice; add a disclaimer and cite the state schedule.",
+      "research-director": "Rate comparison is commonly published and low in originality. The 10.9% figure comes from a CBS article and the Tax Foundation tables are unsourced. Confirm the 2026 rate and ranking before use."
+    },
+    "est_cost_usd": {
+      "model_usage": 3,
+      "paid_generation": 0
+    },
+    "rank": 29
+  },
+  {
+    "topic_id": "NYW-20261212-09",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Commercial Real Estate After the Honeymoon",
+    "total_score": 47.5,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 4.0,
+      "monetization": 8.0,
+      "feasibility_cost": 3.0,
+      "cinematic": 6.0,
+      "audience_demand": 8.0,
+      "differentiation": 2.5,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "bza-eic": "Sentiment versus transactions is a decent frame, but it depends on Q4 data that is not yet out and may be paywalled. The source is an opinion-flavored trade piece. Niche audience.",
+      "cfo": "CRE is the best enterprise and sponsor fit, with paid report potential. Brokerage data may be paywalled. Spend 0.",
+      "creative-director": "Reflective facades plus ticking counter is generic. Text and web formats limit visual use. Q4 brokerage data may be paywalled, so few usable chart assets. Skyline reflection needs generated imagery.",
+      "growth-director": "Inferred. Niche CRE investor audience, with little JA pull. Sentiment versus transactions is a decent frame, but the data may be paywalled and the timing depends on Q4 reports.",
+      "localization-director": "JA angle is moderate: Japanese real estate investors (REITs, developers) hold NYC CRE. The 'honeymoon' framing and mayoral-politics hook do not translate; reframe as market sentiment (市場心理). EN-led. Needs a Japanese-investor lens to justify JA output.",
+      "qa-director": "Depends on a Commercial Observer opinion piece and on Q4 brokerage data not yet released, probably paywalled or licensed. Weakest assumption: that transaction data will be available and usable before production. Not ready; revisit in January.",
+      "research-director": "Sentiment source is an opinion roundup. Q4 brokerage data is not yet published and may be paywalled. Timing-dependent. Hold until the data exists."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 30
+  },
+  {
+    "topic_id": "BZA-20261212-14",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "M&A League Table Visualizer",
+    "total_score": 43.5,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 6.0,
+      "differentiation": 2.0,
+      "storytelling": 5.0,
+      "asset_value": 6.0,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "legal",
+      "localization",
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Reusable tool, newsletter only. FactSet licensing risk; not blocking if only cited figures are used. Cheap, spend 0.",
+      "creative-director": "Morphing bubble chart is cheap and reusable. FactSet data licensing restricts what can be redistributed, so only cited figures or free sources. Little narrative. Better as web asset than video.",
+      "growth-director": "Inferred. Narrow professional audience with low JA potential. Overlaps -04. FactSet licensing risk limits what can be shown. Better as a feature of -04 than a standalone item.",
+      "localization-director": "JA potential is low, as the dataset is US-only. Without Japan data (Recof, LSEG) the JA edition is not justified. Recommend EN-only or add a Japan series. FactSet licensing is a separate matter for legal.",
+      "nyw-eic": "A tool more than a story, and it overlaps with 04. FactSet data licensing is a real risk, so use public or cited numbers only. Reusable if built on open data.",
+      "qa-director": "Depends on FactSet's proprietary data; the proposal itself flags licensing risk. Weakest assumption: that a monthly series can be republished. Overlaps BZA-04. Use only open sources, or drop it.",
+      "research-director": "A visualizer of FactSet monthly data is of limited originality and has a licensing risk. Only cited numbers may be used. Low JA potential."
+    },
+    "est_cost_usd": {
+      "model_usage": 2,
+      "paid_generation": 0
+    },
+    "rank": 31
+  },
+  {
+    "topic_id": "BZA-20261212-09",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "The Subscription Squeeze: Why Streaming Prices Only Go Up",
+    "total_score": 40.0,
+    "scores": {
+      "monetization": 5.0,
+      "feasibility_cost": 4.5,
+      "cinematic": 5.0,
+      "audience_demand": 10.0,
+      "differentiation": 1.5,
+      "storytelling": 5.0,
+      "asset_value": 3.0,
+      "information_value": 6.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Consumer topic with broad but low-CPM ads. Price figure needs verification. Cheap, spend 0.",
+      "creative-director": "Remote buttons morphing to price tags is a cheap, short-form-friendly gimmick. Price-history chart is simple. Service logos are trademarks. The $7 figure needs verification.",
+      "growth-director": "Inferred. Consumer-relatable Shorts topic with an EN lean. Streaming price hike stories are commodity coverage and the $7 figure is unverified. Low differentiation and off-brand for Bloomberg-grade positioning.",
+      "localization-director": "JA angle is weak: YouTube TV is US-only, so Japanese viewers cannot relate. Compare with Netflix, Disney+ and U-NEXT price hikes in Japan to make it real. Convert dollars carefully. EN-led; JA version needs a rewrite around Japanese services.",
+      "nyw-eic": "Relatable but thin. The source is a generic listing page and the $7 figure is unverified. Low shelf life as a short unless a price-history dataset is built.",
+      "qa-director": "Single wire-feed source for the $7 increase, with an unverified figure and weak explanatory support for the bundling and rights-cost thesis. Weakest assumption: that the price figure is correct and current. Low information value; confirm through the company announcement.",
+      "research-director": "Thin: a price-increase headline with no primary source beyond a news index page. The $7 figure is unverified. The price-history comparison could add modest value."
+    },
+    "est_cost_usd": {
+      "model_usage": 2,
+      "paid_generation": 0
+    },
+    "rank": 32
+  }
+]

@@ -1,5 +1,5 @@
 # Corporate session registry — maintained by 00. Schema: schemas/session-registry.schema.json
-updated_at: '2026-12-12T04:20:00Z'
+updated_at: '2026-12-12T10:50:00Z'
 shared_branch: claude/compassionate-ramanujan-brpt69
 ceo_session_id: session_019DA9ReATwYaGF9a5mK98tG
 sessions:
@@ -33,15 +33,16 @@ sessions:
   title: 02 — Central Intelligence & Research
   session_id: session_019DA9RcTWoBjwDo55caJjVm
   kind: visible-cloud-session
-  status: initialized
+  status: active
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
     init_ack: true
-    message_roundtrip: false
+    message_roundtrip: true
     checked_at: '2026-12-12T04:12:00Z'
-  notes: 'initialized: STATE.md ''Initialized'' line pushed; session idle'
+  notes: re-dispatch received; reported T-20261212-001.01 BLOCKED (primary-source
+    hosts unreachable/fetch blocked) — awaiting founder decision
 - department_id: '03'
   title: 03 — Editorial Governance & QA
   session_id: session_019DA9RbkAtk8EVusBJu99Hn
@@ -132,97 +133,90 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
 - department_id: '10'
   title: 10 — YouTube Shorts Studio
   session_id: session_019DA9RbkGLdGc1F7YKVfzqY
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '11'
   title: 11 — X Video Newsroom
   session_id: session_019DA9Rc3KWubXrDd93on8Qh
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '12'
   title: 12 — X Text Newsroom
   session_id: session_019DA9RcH5zbV7LjJKfXtRoL
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '13'
   title: 13 — Instagram Studio
   session_id: session_019DA9RaPLEZ8AqfYpeMLpYu
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '14'
   title: 14 — TikTok Studio
   session_id: session_019DA9Re8uuvxJHdP76FCZaH
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '15'
   title: 15 — Web Media & Newsletter
   session_id: session_019DA9RaCmj9NBmuwxquQAVf
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '16'
   title: 16 — Global Localization
   session_id: session_019DA9RemQe9SSjrWR2TeQ9w
   kind: visible-cloud-session
-  status: provisioned
+  status: failed
   model: sonnet
   verified:
     listed_in_sidebar: true
@@ -230,13 +224,12 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
 - department_id: '17'
   title: 17 — Growth & Marketing
   session_id: session_019DA9RaqjU3RpvNhABvPdGs
   kind: visible-cloud-session
-  status: provisioned
+  status: failed
   model: sonnet
   verified:
     listed_in_sidebar: true
@@ -244,13 +237,12 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
 - department_id: '18'
   title: 18 — Revenue & Monetization
   session_id: session_019DA9RbJkAwkMEjJ5XpDYnk
   kind: visible-cloud-session
-  status: provisioned
+  status: failed
   model: sonnet
   verified:
     listed_in_sidebar: true
@@ -258,13 +250,12 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
 - department_id: '19'
   title: 19 — Engineering & Automation
   session_id: session_019DA9RduE9qTPrcRs44cc7p
   kind: visible-cloud-session
-  status: provisioned
+  status: failed
   model: sonnet
   verified:
     listed_in_sidebar: true
@@ -272,13 +263,12 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
 - department_id: '20'
   title: 20 — Content Asset Management
   session_id: session_019DA9Rdgdcefd2Biff2BBxi
   kind: visible-cloud-session
-  status: provisioned
+  status: failed
   model: sonnet
   verified:
     listed_in_sidebar: true
@@ -286,18 +276,18 @@ sessions:
     init_ack: false
     message_roundtrip: false
     checked_at: '2026-12-12T04:12:00Z'
-  notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
-    prompt stored; retry scheduled
+  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
 - department_id: '21'
   title: 21 — Daily Editorial Board Meeting
   session_id: session_019DA9RavMHCX8wVbLVmWXCL
   kind: visible-cloud-session
-  status: provisioned
+  status: active
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
+    init_ack: true
+    message_roundtrip: true
     checked_at: '2026-12-12T04:18:00Z'
-  notes: created and started; daily scheduled task targets this session
+  notes: ran first board meeting 20261212; reported back via send_message (round-trip
+    verified)

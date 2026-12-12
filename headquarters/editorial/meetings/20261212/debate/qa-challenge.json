@@ -1,0 +1,202 @@
+[
+  {
+    "topic_id": "NYW-20261212-01",
+    "challenges": [
+      "Web check: the Comptroller release exists and reports $45.9B first-half profit with a possible $90B full-year pace; the $90B is an extrapolation, not a result, and the title reads as a fact.",
+      "Outlets differ ($45.9B vs $49.5B); the Comptroller figure is the one to use.",
+      "Assumes city tax revenue tracks industry profit; profit-to-revenue linkage is not shown, and revenue depends on bonuses, employment and market values.",
+      "The downturn scenario could read as a forecast.",
+      "Overlaps NYW-02 and NYW-12 (repetitive flag)."
+    ],
+    "required_fixes": [
+      "Retitle or subtitle with 'on pace for' or 'could reach'; cite the Comptroller release as the sole figure source.",
+      "Cite the city and state revenue series that will be charted before production, and show the profit-to-revenue relationship, including lags.",
+      "Label the downturn scenario 'illustration, not a forecast' on screen and in text.",
+      "Make this the lead Wall Street-dependence piece and fold NYW-02 and NYW-12 into it or defer them."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261212-01",
+    "challenges": [
+      "Web check: the call-off is confirmed by SEC filings from both companies and wide coverage (NPR, ITV), not only Axios. The risk is the thesis, not the event.",
+      "Reporting attributes the split to failure to agree on terms, mainly valuation. The thesis that governance, not strategy, limits the deal is unsupported and contradicted by the filings' stated reason.",
+      "Axios's own analysis says the call-off may be negotiating posture, and NPR says it does not rule out a future merger. The 'dead in seven weeks' hook and the title 'The Merger That Wasn't' overstate finality.",
+      "Motive claims about a named individual are defamation-adjacent; the likeness and logo risk is already flagged.",
+      "Overlaps BZA-02 and BZA-05, which use the same hook."
+    ],
+    "required_fixes": [
+      "Rebuild the thesis on the filed reason (terms and valuation). Present the governance and vote-threshold analysis as structural context, not as the cause.",
+      "Source the 50%-of-all-shareholders threshold and the SEC precedents to filings; drop any claim without a filing.",
+      "Change the hook to 'called off, at least for now'.",
+      "Label all motive talk as speculation or remove it. No likeness, logos or footage.",
+      "Add a status check on the publication date and fold BZA-05 and BZA-02 into this piece or hold them.",
+      "Founder decision."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261212-11",
+    "challenges": [
+      "The thesis 'capex is the best live indicator of AI demand' is opinion stated as fact.",
+      "No data has been collected, so any narrative is premature. Fiscal calendars differ across companies, and capex definitions differ (finance leases, purchases of property and equipment), which can make a ranking misleading.",
+      "The Samsung source is secondary (Gulf Times) and is not capex data.",
+      "Rankings could be read as investment advice."
+    ],
+    "required_fixes": [
+      "Soften the thesis to 'one widely watched indicator'.",
+      "Pull 10-Q or 10-K cash-flow lines and document the definition and fiscal-period alignment before any figure is shown.",
+      "Replace the Samsung news source with the company filing.",
+      "Add 'not investment advice' wording and avoid peer rankings that imply recommendations.",
+      "Put the as-of date on every chart."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261212-08",
+    "challenges": [
+      "The core dataset (NYS Tax Dept personal income tax statistics) has not been retrieved. The cited sources are a radio news item and a budget review, so no share can be stated yet.",
+      "The step from filer concentration to migration sensitivity is causal and speculative.",
+      "The framing 'the top sliver carries the state' and the glass-tower pyramid can read as partisan in a tax-the-rich debate.",
+      "Overlaps NYW-13 on migration."
+    ],
+    "required_fixes": [
+      "Retrieve the Tax Dept bracket data and verify the tax year and the definition of 'share' (liability vs income) before scripting.",
+      "Drop the migration-sensitivity inference or move it to NYW-13 with the methodology caveats.",
+      "Use neutral wording and a neutral palette. Note that the data lag is two or more years.",
+      "Founder decision; hold if the data cannot be retrieved."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261212-13",
+    "challenges": [
+      "The only listed source is a news article. The IRS SOI migration methodology has not been retrieved.",
+      "The hook 'Are the rich really leaving?' implies a conclusion, and the thesis that departure claims are stronger than the evidence is itself one-sided. Balance is promised but not designed.",
+      "IRS migration data covers all filers and lags, and the piece risks overreading it in either direction.",
+      "Overlaps NYW-08."
+    ],
+    "required_fixes": [
+      "Retrieve the IRS SOI migration methodology and published findings, plus at least one contrary study, and cite them.",
+      "Rewrite the hook neutrally, for example 'What the migration data can and cannot show'.",
+      "Define in advance what the data can and cannot show, and state it on screen.",
+      "No residency or tax advice, in either language.",
+      "Merge with NYW-08 or sequence them. Founder decision."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261212-03",
+    "challenges": [
+      "The title asserts a trillion-parameter model funded by steel, banks and automakers, taken from the-decoder and a French nippon.com page. Neither is a primary source.",
+      "The consortium report date and status are unconfirmed; 'plan' versus 'fund' may be conflated.",
+      "The investor roster is named in the hook ('Nippon Steel and three megabanks') without a company release.",
+      "The 'incumbents buying AI relevance' thesis is a judgment."
+    ],
+    "required_fixes": [
+      "Obtain Japanese primary sources (company releases, METI or NEDO documents, Nikkei) for each named investor, the amount and the parameter claim.",
+      "Confirm the report date and current status, and put the as-of date in the title or lede.",
+      "Soften the title ('plan to build', not 'fund') until verified.",
+      "Use text labels, not logos.",
+      "Mark the thesis as analysis."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261212-13",
+    "challenges": [
+      "The JPX data has not been pulled. JPX terms of use for reproducing lists are unchecked.",
+      "The thesis says disclosure counts show whether governance reform changed behavior. Counts of disclosed plans measure compliance with a request, not changed behavior, and the buybacks and dividends mentioned would need separate data.",
+      "TSE requests are not mandates, and disclosure rates should be compared against the population in scope."
+    ],
+    "required_fixes": [
+      "Pull the JPX lists and state the denominator, the date and the definitions (資本コストや株価を意識した経営, PBR below 1).",
+      "Use non-causal wording such as 'disclosure rates' rather than 'changed behavior', or add separate buyback and dividend data from filings.",
+      "Check JPX terms of use and attribute properly.",
+      "Do not publish with a conclusion decided in advance."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261212-02",
+    "challenges": [
+      "Web check: the Comptroller's October report says it expects the 2026 bonus pool to rise against the city's projection of a 20% decline. This addresses the earlier gap, but the report is a Comptroller expectation, not the city's own document.",
+      "The city's planning assumption still needs the primary city document, such as the financial plan.",
+      "The bonus pool figure for 2026 does not exist until the March 2027 report. The piece risks presenting an expectation as a result.",
+      "Seasonal and short-lived, and it overlaps NYW-01 (repetitive)."
+    ],
+    "required_fixes": [
+      "Cite the city financial plan or OMB document for the 20% assumption, and the October Comptroller release for the expectation.",
+      "Present 2025 figures ($49.2B pool, $246,900 average) as reported and 2026 as expected.",
+      "Fold into NYW-01 as a section or short, or defer to the 2027 release.",
+      "Explain withholding mechanics only from official guidance."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261212-12",
+    "challenges": [
+      "The long-run Comptroller series has not been retrieved, and a consistent series over decades may not exist. Only the 2026 release is cited.",
+      "The event annotations (booms, crises) are unsourced.",
+      "'Every New York budget has a Wall Street footnote' is an unverified generalization.",
+      "Substantial overlap with NYW-01, and low demand and differentiation scores; the cost (model 6) is high for a repeat topic."
+    ],
+    "required_fixes": [
+      "Prove the series exists (source, years, definitions) before any production spend.",
+      "Source every annotated event.",
+      "Replace the hook with a verified claim.",
+      "Merge with NYW-01 as an expansion or defer; do not produce both as separate long-form pieces."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261212-06",
+    "challenges": [
+      "The only cited source is a Bloomberg author index page, not a document. The $14.8B bid figure, the timeline and the national-security framing are unsupported.",
+      "Politically sensitive in both countries, and the 'political fire' framing risks a slanted narrative.",
+      "Flags, mill silhouettes and any news footage risk copyright and trademark problems.",
+      "The deal's current status (follow-on plant investment) is unverified and may have changed.",
+      "Evergreen label is doubtful given its time-bound status."
+    ],
+    "required_fixes": [
+      "Build the timeline from primary documents only (company releases, SEC filings, government review decisions).",
+      "Source the bid value to a filing.",
+      "Use neutral wording and attribute all political positions.",
+      "Original illustrations, no flags or footage.",
+      "Confirm current status and add an as-of date. Founder decision."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261212-07",
+    "challenges": [
+      "The premise that private employment lags pre-pandemic levels comes from one CSM article. Official data may contradict it, and the thesis must be reversible.",
+      "No data pulled, so no figures can be shown. Sector definitions, seasonal adjustment and BLS revisions (benchmark) affect the indexed line.",
+      "The Times Square crowd time-lapse implies third-party footage (copyright).",
+      "Audience demand is modest."
+    ],
+    "required_fixes": [
+      "Pull BLS and NYS DOL series first, with seasonal adjustment and release dates documented, and write the thesis after the data.",
+      "Allow a 'yes, it is back' finding and change the title if so.",
+      "Replace the crowd footage with generated or abstract silhouettes.",
+      "Label which data are preliminary or subject to benchmark revision."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261212-11",
+    "challenges": [
+      "The cited source is a news article, not NYC Department of Finance documentation. The class definitions and the townhouse-versus-co-op hook need DOF or state law (RPTL) citations.",
+      "Low differentiation: Class 1 to 4 explainers are widely available, so value rests on the visual.",
+      "Tied to a surcharge proposal (NYW-04) whose status is unverified; tax-advice risk.",
+      "Repetitive flag."
+    ],
+    "required_fixes": [
+      "Cite NYC DOF and the property tax law for each class definition, and show the tax year.",
+      "Keep it explanatory with a 'not tax advice' notice in both languages.",
+      "Avoid tying it to a proposal whose status is unconfirmed.",
+      "Add a JA gloss for co-op and condo treatment."
+    ],
+    "verdict": "pass"
+  }
+]
