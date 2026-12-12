@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 — Initialized: session started as dept 04 workspace; awaiting tasks from CEO (00). No production work started.
