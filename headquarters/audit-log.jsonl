@@ -16,3 +16,5 @@
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.15", "event": "task created"}
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.16", "event": "task created"}
 {"at": "2026-12-12T04:12:59+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status draft -> queued; wave 1"}
+{"at": "2026-12-12T04:13:13+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status queued -> in_progress; started MIP"}
+{"at": "2026-12-12T10:49:05+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status in_progress -> blocked; Primary-source hosts (tax.ny.gov, irs.gov, comptroller.nyc.gov) unreachable/not permitted from this session; only search-snippet secondary figures available. Need network access approval or CEO decision to proceed with secondary-labelled MIP."}
