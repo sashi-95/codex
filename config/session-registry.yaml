@@ -33,16 +33,16 @@ sessions:
   title: 02 — Central Intelligence & Research
   session_id: session_019DA9RcTWoBjwDo55caJjVm
   kind: visible-cloud-session
-  status: failed
+  status: active
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
     init_ack: true
-    message_roundtrip: false
+    message_roundtrip: true
     checked_at: '2026-12-12T04:12:00Z'
-  notes: 'initialized OK; task T-20261212-001.01 run died 04:19Z: account 5-hour usage
-    limit (429 usage_limit_reached)'
+  notes: re-dispatch received; reported T-20261212-001.01 BLOCKED (primary-source
+    hosts unreachable/fetch blocked) — awaiting founder decision
 - department_id: '03'
   title: 03 — Editorial Governance & QA
   session_id: session_019DA9RbkAtk8EVusBJu99Hn
@@ -151,41 +151,41 @@ sessions:
   title: 11 — X Video Newsroom
   session_id: session_019DA9Rc3KWubXrDd93on8Qh
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '12'
   title: 12 — X Text Newsroom
   session_id: session_019DA9RcH5zbV7LjJKfXtRoL
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '13'
   title: 13 — Instagram Studio
   session_id: session_019DA9RaPLEZ8AqfYpeMLpYu
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:20Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '14'
   title: 14 — TikTok Studio
   session_id: session_019DA9Re8uuvxJHdP76FCZaH
