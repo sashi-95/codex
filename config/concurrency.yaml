@@ -1,0 +1,8 @@
+# Limits that keep token spend bounded. Enforced by the CEO session when dispatching (see /delegate-task).
+max_active_department_sessions: 8      # sessions with an in_progress task at the same time
+max_tasks_in_progress_per_department: 1
+max_subagents_per_task: 3
+subagent_spawn_depth: 1                 # platform limit observed in this environment
+session_spawn: "Only the CEO session (00) creates sessions. Departments never create sessions."
+idle_policy: "Department sessions stay idle (no model execution) until a task message arrives."
+retry: {max_redispatch: 1, on_second_failure: "mark blocked and escalate to founder"}

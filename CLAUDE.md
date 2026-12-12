@@ -1,0 +1,19 @@
+# AI MEDIA HOLDINGS — repository guide
+
+This repo is the operating system of an AI-native media company (brands: NY WATCH, BIZ ATLAS; JA/EN).
+It also still contains the earlier Next.js dashboard portal (`src/`, `package.json`) — leave it working.
+
+## Where things are
+- `config/departments.yaml` — 21 departments (source of truth). `python3 tools/corp/corp.py render` regenerates `workspaces/*/CLAUDE.md` + `INIT_PROMPT.md`.
+- `config/session-registry.yaml` — which sidebar session belongs to which department.
+- `workspaces/NN-slug/` — each department's charter (`CLAUDE.md`), persistent memory (`STATE.md`), deliverables.
+- `headquarters/` — task queue, reports, registries, approval queue, ledger, audit log, executive reports.
+- `schemas/` — JSON Schemas for tasks, department reports, session registry.
+- `docs/architecture/`, `docs/sop/`, `docs/runbooks/` — how the multi-session company works.
+
+## Rules for every session
+- Identify your department from your first message / session title, then read **only** `workspaces/<your dept>/CLAUDE.md` and `STATE.md`. Load other files only when a task references them.
+- All task state goes through `python3 tools/corp/corp.py` (never hand-edit task JSON). Run `corp.py validate` before committing.
+- Never publish externally, post to any platform, or make paid API calls without an approved item in `headquarters/approval-queue.yaml`.
+- Follow `headquarters/executive-command/CONSTITUTION.md`. No claim without a source in the claim ledger.
+- Commit small, then `git pull --no-rebase` and push to the shared operations branch named in `config/session-registry.yaml`.

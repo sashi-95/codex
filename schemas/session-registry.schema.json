@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aimh/session-registry.schema.json",
+  "title": "Corporate session registry",
+  "type": "object",
+  "required": ["updated_at", "sessions"],
+  "properties": {
+    "updated_at": {"type": "string"},
+    "shared_branch": {"type": "string"},
+    "sessions": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["department_id", "title", "session_id", "kind", "status", "verified"],
+      "properties": {
+        "department_id": {"type": "string", "pattern": "^(0[0-9]|1[0-9]|20)$"},
+        "title": {"type": "string"},
+        "session_id": {"type": ["string", "null"], "pattern": "^session_[A-Za-z0-9]+$"},
+        "kind": {"enum": ["visible-cloud-session", "logical-only"]},
+        "status": {"enum": ["provisioned", "initialized", "active", "suspended", "archived", "failed", "not-created"]},
+        "model": {"type": ["string", "null"]},
+        "verified": {"type": "object", "properties": {
+          "listed_in_sidebar": {"type": "boolean"}, "title_matches": {"type": "boolean"},
+          "init_ack": {"type": "boolean"}, "message_roundtrip": {"type": "boolean"}, "checked_at": {"type": "string"}}},
+        "notes": {"type": "string"}}}}
+  }
+}

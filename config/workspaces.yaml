@@ -1,0 +1,108 @@
+# GENERATED — edit config/departments.yaml instead
+generated_by: tools/corp/corp.py render
+workspaces:
+- department_id: '00'
+  title: 00 — CEO / Parent Command Center
+  workspace: workspaces/00-ceo-command-center
+  group: Executive Headquarters
+  init_prompt: workspaces/00-ceo-command-center/INIT_PROMPT.md
+- department_id: '01'
+  title: 01 — Corporate Strategy & Finance
+  workspace: workspaces/01-strategy-finance
+  group: Executive Headquarters
+  init_prompt: workspaces/01-strategy-finance/INIT_PROMPT.md
+- department_id: '02'
+  title: 02 — Central Intelligence & Research
+  workspace: workspaces/02-central-intelligence
+  group: Executive Headquarters
+  init_prompt: workspaces/02-central-intelligence/INIT_PROMPT.md
+- department_id: '03'
+  title: 03 — Editorial Governance & QA
+  workspace: workspaces/03-editorial-qa
+  group: Executive Headquarters
+  init_prompt: workspaces/03-editorial-qa/INIT_PROMPT.md
+- department_id: '04'
+  title: 04 — AI Cinematic Studio
+  workspace: workspaces/04-cinematic-studio
+  group: Executive Headquarters
+  init_prompt: workspaces/04-cinematic-studio/INIT_PROMPT.md
+- department_id: '05'
+  title: 05 — NY WATCH Japan
+  workspace: workspaces/05-ny-watch-japan
+  group: Media Brands
+  init_prompt: workspaces/05-ny-watch-japan/INIT_PROMPT.md
+- department_id: '06'
+  title: 06 — NY WATCH Global
+  workspace: workspaces/06-ny-watch-global
+  group: Media Brands
+  init_prompt: workspaces/06-ny-watch-global/INIT_PROMPT.md
+- department_id: '07'
+  title: 07 — BIZ ATLAS Japan
+  workspace: workspaces/07-biz-atlas-japan
+  group: Media Brands
+  init_prompt: workspaces/07-biz-atlas-japan/INIT_PROMPT.md
+- department_id: 08
+  title: 08 — BIZ ATLAS Global
+  workspace: workspaces/08-biz-atlas-global
+  group: Media Brands
+  init_prompt: workspaces/08-biz-atlas-global/INIT_PROMPT.md
+- department_id: 09
+  title: 09 — YouTube Documentary Studio
+  workspace: workspaces/09-youtube-documentary
+  group: Platform Studios
+  init_prompt: workspaces/09-youtube-documentary/INIT_PROMPT.md
+- department_id: '10'
+  title: 10 — YouTube Shorts Studio
+  workspace: workspaces/10-youtube-shorts
+  group: Platform Studios
+  init_prompt: workspaces/10-youtube-shorts/INIT_PROMPT.md
+- department_id: '11'
+  title: 11 — X Video Newsroom
+  workspace: workspaces/11-x-video
+  group: Platform Studios
+  init_prompt: workspaces/11-x-video/INIT_PROMPT.md
+- department_id: '12'
+  title: 12 — X Text Newsroom
+  workspace: workspaces/12-x-text
+  group: Platform Studios
+  init_prompt: workspaces/12-x-text/INIT_PROMPT.md
+- department_id: '13'
+  title: 13 — Instagram Studio
+  workspace: workspaces/13-instagram
+  group: Platform Studios
+  init_prompt: workspaces/13-instagram/INIT_PROMPT.md
+- department_id: '14'
+  title: 14 — TikTok Studio
+  workspace: workspaces/14-tiktok
+  group: Platform Studios
+  init_prompt: workspaces/14-tiktok/INIT_PROMPT.md
+- department_id: '15'
+  title: 15 — Web Media & Newsletter
+  workspace: workspaces/15-web-newsletter
+  group: Platform Studios
+  init_prompt: workspaces/15-web-newsletter/INIT_PROMPT.md
+- department_id: '16'
+  title: 16 — Global Localization
+  workspace: workspaces/16-global-localization
+  group: Business Operations
+  init_prompt: workspaces/16-global-localization/INIT_PROMPT.md
+- department_id: '17'
+  title: 17 — Growth & Marketing
+  workspace: workspaces/17-growth-marketing
+  group: Business Operations
+  init_prompt: workspaces/17-growth-marketing/INIT_PROMPT.md
+- department_id: '18'
+  title: 18 — Revenue & Monetization
+  workspace: workspaces/18-revenue-monetization
+  group: Business Operations
+  init_prompt: workspaces/18-revenue-monetization/INIT_PROMPT.md
+- department_id: '19'
+  title: 19 — Engineering & Automation
+  workspace: workspaces/19-engineering-automation
+  group: Business Operations
+  init_prompt: workspaces/19-engineering-automation/INIT_PROMPT.md
+- department_id: '20'
+  title: 20 — Content Asset Management
+  workspace: workspaces/20-content-assets
+  group: Business Operations
+  init_prompt: workspaces/20-content-assets/INIT_PROMPT.md

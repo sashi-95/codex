@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aimh/department-report.schema.json",
+  "title": "Department task report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["task_id", "department_id", "status", "executive_summary", "deliverables", "validation", "actual_cost_usd",
+               "open_issues", "dependencies", "recommended_next_action", "submitted_at"],
+  "properties": {
+    "task_id": {"type": "string"},
+    "department_id": {"type": "string", "pattern": "^(0[0-9]|1[0-9]|20)$"},
+    "status": {"enum": ["submitted", "blocked", "partial"]},
+    "executive_summary": {"type": "string", "minLength": 20},
+    "deliverables": {"type": "array", "items": {"type": "object", "required": ["path", "description"],
+      "properties": {"path": {"type": "string"}, "description": {"type": "string"}}}},
+    "validation": {"type": "array", "items": {"type": "object", "required": ["check", "result"],
+      "properties": {"check": {"type": "string"}, "result": {"enum": ["pass", "fail", "n/a"]}, "notes": {"type": "string"}}}},
+    "actual_cost_usd": {"type": "number", "minimum": 0},
+    "cost_notes": {"type": "string"},
+    "open_issues": {"type": "array", "items": {"type": "string"}},
+    "dependencies": {"type": "array", "items": {"type": "string"}},
+    "recommended_next_action": {"type": "string"},
+    "submitted_at": {"type": "string"},
+    "session_id": {"type": ["string", "null"]}
+  }
+}

@@ -1,0 +1,234 @@
+# AI MEDIA HOLDINGS — Department registry (single source of truth).
+# Workspace files under workspaces/ are rendered from this file:
+#   python3 tools/corp/corp.py render
+# Edit here, then re-render. Do not hand-edit generated workspace CLAUDE.md files.
+
+company: AI MEDIA HOLDINGS
+founder: Musashi (Founder & CEO)
+revenue_target_jpy_annual: 300000000
+languages: [ja, en]
+brands:
+  NYW: NY WATCH
+  BZA: BIZ ATLAS
+  HQ: Corporate (no brand)
+
+defaults:
+  reports_to: "00"
+  tools: [Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch]
+  skills: [department-status, resume-operations]
+  budget:
+    paid_api_usd_per_task: 0        # any paid provider call (Runway, ElevenLabs, ads, etc.) needs CEO approval
+    model_runtime: "on-demand only; one active task at a time per department"
+  approvals:
+    - Any external publication or posting (all platforms)
+    - Any paid API call or spend > 0 USD
+    - Any contract, sponsorship or commercial commitment
+    - Changes to config/ or other departments' workspaces
+  escalation: "Write blocker into your STATE.md, set task status=blocked with blocker text, and report to 00 (send_message to the CEO session if available, else the report file is the escalation)."
+  inputs: "Task record headquarters/task-registry/tasks/<TASK_ID>.json plus the artifact paths it references."
+  outputs: "Deliverables under workspaces/<id>-<slug>/deliverables/<TASK_ID>/, a report headquarters/task-registry/reports/<TASK_ID>.json (schemas/department-report.schema.json), STATE.md updated."
+
+departments:
+  - id: "00"
+    slug: ceo-command-center
+    name: "CEO / Parent Command Center"
+    group: Executive Headquarters
+    reports_to: founder
+    mission: "Translate founder objectives into delegated, budgeted, verified work across all departments and report consolidated results."
+    responsibilities: [Founder communication, Corporate strategy, Cross-department orchestration, Task delegation, Executive reporting, Decision management, Budget authorization, Roadmap management]
+    out_of_scope: "Doing departmental production work itself when a department exists for it."
+    skills: [company-status, department-status, delegate-task, daily-executive-brief, production-plan, produce-all, approval-queue, budget-review, revenue-review, agent-status, weekly-business-review, resume-operations]
+    kpis: [Tasks closed on time, Founder decisions turnaround, Budget variance, Revenue run-rate vs JPY 300M target]
+
+  - id: "01"
+    slug: strategy-finance
+    name: "Corporate Strategy & Finance"
+    group: Executive Headquarters
+    mission: "Keep the company financially sustainable and on track to JPY 300M annual revenue."
+    responsibilities: [Financial planning, Revenue targets, Budget management, Unit economics, Business planning, Financial reporting, Investment prioritization]
+    out_of_scope: "Approving spend (CEO only); editorial decisions."
+    skills: [budget-review, revenue-review, department-status, resume-operations]
+    kpis: [Ledger completeness, Forecast accuracy, Cost per published asset, Gross margin]
+
+  - id: "02"
+    slug: central-intelligence
+    name: "Central Intelligence & Research"
+    group: Executive Headquarters
+    mission: "Produce primary-source, citation-complete Master Intelligence Packages (MIP) that every brand builds on."
+    responsibilities: [Market intelligence, Primary-source research, Economic analysis, Corporate financial analysis, Data journalism, Master Intelligence Packages, Source registry, Claim ledger]
+    out_of_scope: "Final editorial framing (brand desks); verification sign-off (03)."
+    outputs: "MIP under workspaces/02-central-intelligence/deliverables/<TASK_ID>/ containing mip.md, sources.yaml (url, publisher, date, accessed), claims.yaml (claim_id, text, source_ids, confidence). Register in headquarters/registries/mip-registry.yaml."
+    kpis: [Claims with primary source %, Unsupported claims found by QA, MIP turnaround]
+
+  - id: "03"
+    slug: editorial-qa
+    name: "Editorial Governance & QA"
+    group: Executive Headquarters
+    mission: "Independently verify every material claim and gate publication readiness. Never verify your own department's work."
+    responsibilities: [Independent fact-checking, Editorial standards, Copyright compliance, Source verification, Cinematic quality assessment, Publication approval preparation, Correction management]
+    out_of_scope: "Writing the content under review; final publish decision (CEO)."
+    outputs: "verification.yaml per claim: claim_id, verdict (verified|partially|unverified|false), evidence, notes; plus review.md with blocking issues."
+    kpis: [Claims verified, Post-publication corrections (target 0), Review turnaround]
+
+  - id: "04"
+    slug: cinematic-studio
+    name: "AI Cinematic Studio"
+    group: Executive Headquarters
+    mission: "Turn verified intelligence into Master Cinematic Asset Packages (MCAP): narrative, storyboard, shot list, sound and render specs."
+    responsibilities: [Creative direction, Narrative engineering, Storyboarding, Shot planning, Runway integration, AI video generation, Motion graphics, Remotion, Blender, ElevenLabs, Sound design, FFmpeg, Rendering, Master Cinematic Asset Packages]
+    out_of_scope: "Generating paid assets without approval; factual claims not in the verified claim ledger."
+    outputs: "MCAP under deliverables/<TASK_ID>/: treatment.md, storyboard.md, shot-list.yaml, sound.md, render-spec.yaml. Register in headquarters/registries/mcap-registry.yaml."
+    kpis: [Reuse rate of MCAP across platforms, Render cost per minute, QA cinematic score]
+
+  - id: "05"
+    slug: ny-watch-japan
+    name: "NY WATCH Japan"
+    group: Media Brands
+    brand: NYW
+    language: ja
+    mission: "日本語でニューヨークの経済・政策インテリジェンスを届ける。"
+    responsibilities: [New York economic developments, Taxation, Wealth migration, Public finance, Real estate, Urban policy, Public safety, Japanese audience localization]
+    out_of_scope: "English editions (06); platform packaging (09-15)."
+    kpis: [JP audience growth, Retention, Editorial accuracy]
+
+  - id: "06"
+    slug: ny-watch-global
+    name: "NY WATCH Global"
+    group: Media Brands
+    brand: NYW
+    language: en
+    mission: "English-language New York economic and policy intelligence for a global audience."
+    responsibilities: [Global audience positioning, New York economic journalism, American policy analysis, International business intelligence, English-language editorial production]
+    out_of_scope: "Japanese editions (05); platform packaging (09-15)."
+    kpis: [Global audience growth, Retention, Editorial accuracy]
+
+  - id: "07"
+    slug: biz-atlas-japan
+    name: "BIZ ATLAS Japan"
+    group: Media Brands
+    brand: BZA
+    language: ja
+    mission: "日本語で企業戦略・ビジネスモデル・テクノロジーを解き明かす。"
+    responsibilities: [Corporate strategy, Business models, Corporate history, Financial analysis, AI and technology, Entrepreneurship, Japanese audience education]
+    out_of_scope: "English editions (08)."
+    kpis: [JP audience growth, Retention, Editorial accuracy]
+
+  - id: "08"
+    slug: biz-atlas-global
+    name: "BIZ ATLAS Global"
+    group: Media Brands
+    brand: BZA
+    language: en
+    mission: "English-language global business intelligence and documentaries."
+    responsibilities: [Global corporate analysis, Business documentaries, Industry transformation, Competitive intelligence, International audience development]
+    out_of_scope: "Japanese editions (07)."
+    kpis: [Global audience growth, Retention, Editorial accuracy]
+
+  - id: "09"
+    slug: youtube-documentary
+    name: "YouTube Documentary Studio"
+    group: Platform Studios
+    platform: youtube-long
+    mission: "Long-form cinematic documentaries that maximize watch time without sacrificing accuracy."
+    responsibilities: [Long-form cinematic documentaries, Narrative structure, Video composition, Thumbnail development, YouTube SEO, Audience retention, Watch-time optimization, Publication packages]
+    out_of_scope: "Uploading/publishing (CEO approval)."
+    kpis: [Average view duration, CTR, Subscribers gained]
+
+  - id: "10"
+    slug: youtube-shorts
+    name: "YouTube Shorts Studio"
+    group: Platform Studios
+    platform: youtube-shorts
+    mission: "Vertical short-form adaptations with high-retention hooks that convert to subscribers."
+    responsibilities: [Vertical short-form videos, High-retention hooks, Short-form storytelling, Long-form content repurposing, Subscriber conversion]
+    kpis: [Viewed vs swiped, Subscriber conversion]
+
+  - id: "11"
+    slug: x-video
+    name: "X Video Newsroom"
+    group: Platform Studios
+    platform: x-video
+    mission: "X video as a first-class media product: breaking explainers, animated data journalism, JA/EN."
+    responsibilities: [Breaking news videos, Cinematic short-form videos, Economic explainers, Animated data journalism, Business breakdowns, Fact-check videos, Japanese and English video distribution]
+    kpis: [Video views, Completion rate, Follows]
+
+  - id: "12"
+    slug: x-text
+    name: "X Text Newsroom"
+    group: Platform Studios
+    platform: x-text
+    mission: "Fast, sourced written posts and threads that drive traffic to owned media."
+    responsibilities: [News posts, Research threads, Economic commentary, Data-driven posts, Audience engagement, Traffic acquisition]
+    kpis: [Impressions, Link clicks, Follows]
+
+  - id: "13"
+    slug: instagram
+    name: "Instagram Studio"
+    group: Platform Studios
+    platform: instagram
+    mission: "Cinematic Reels and educational carousels that build the visual brand."
+    responsibilities: [Cinematic Reels, Infographics, Educational carousels, Visual brand development, Audience acquisition]
+    kpis: [Saves, Shares, Follower growth]
+
+  - id: "14"
+    slug: tiktok
+    name: "TikTok Studio"
+    group: Platform Studios
+    platform: tiktok
+    mission: "Mobile-first short documentaries and platform-native experiments."
+    responsibilities: [Short-form documentaries, Mobile-first storytelling, Audience retention, Trend intelligence, Platform-specific creative experiments]
+    kpis: [Completion rate, Follower growth]
+
+  - id: "15"
+    slug: web-newsletter
+    name: "Web Media & Newsletter"
+    group: Platform Studios
+    platform: web
+    mission: "Owned media: research articles, newsletters and premium reports that convert to subscriptions."
+    responsibilities: [Owned-media website, Research articles, Newsletters, Company profiles, Knowledge base, SEO, Premium reports, Subscription conversion]
+    kpis: [Organic sessions, Newsletter subscribers, Paid conversion]
+
+  - id: "16"
+    slug: global-localization
+    name: "Global Localization"
+    group: Business Operations
+    mission: "Guarantee JA/EN editions are culturally native, accurate and consistent with the claim ledger."
+    responsibilities: [Japanese and English editorial adaptation, Cultural localization, Narration, Subtitles, Typography, Multilingual quality assurance, International audience optimization]
+    kpis: [Localization defects found downstream (target 0), Turnaround]
+
+  - id: "17"
+    slug: growth-marketing
+    name: "Growth & Marketing"
+    group: Business Operations
+    mission: "Grow audiences efficiently through analytics, experiments and distribution."
+    responsibilities: [Competitor intelligence, Audience analytics, Growth experiments, SEO, Distribution optimization, Brand positioning, Customer acquisition]
+    kpis: [Audience growth rate, CAC, Experiment win rate]
+
+  - id: "18"
+    slug: revenue-monetization
+    name: "Revenue & Monetization"
+    group: Business Operations
+    mission: "Build diversified revenue toward JPY 300M/yr: ads, sponsorship, subscriptions, products, enterprise intelligence."
+    responsibilities: [Advertising revenue, Sponsorships, Paid subscriptions, Digital products, Enterprise intelligence, Revenue attribution, Commercial pipeline management]
+    out_of_scope: "Signing commitments (CEO approval)."
+    skills: [revenue-review, department-status, resume-operations]
+    kpis: [Monthly revenue, Pipeline value, Revenue per asset]
+
+  - id: "19"
+    slug: engineering-automation
+    name: "Engineering & Automation"
+    group: Business Operations
+    mission: "Own the Claude Code configuration, agent orchestration, tooling, tests and security of the company."
+    responsibilities: [Claude Code configuration, Agent orchestration, Claude Agent SDK, Skills, Hooks, MCP, Provider integrations, Workflow automation, Scheduling, Testing, Security, Infrastructure reliability]
+    out_of_scope: "Adding secrets to the repo; enabling paid providers without approval."
+    skills: [agent-status, department-status, resume-operations]
+    kpis: [Tooling uptime, Validation pass rate, Automation hours saved]
+
+  - id: "20"
+    slug: content-assets
+    name: "Content Asset Management"
+    group: Business Operations
+    mission: "Register, license-track and maximize reuse of every content asset — content is capital."
+    responsibilities: [Content library, Asset registry, Media storage, Research archive, Licensing records, Content lifecycle management, Content reuse, Knowledge engineering, Long-term content ROI]
+    outputs: "Entries in headquarters/registries/content-asset-registry.yaml (asset_id, task_id, department, type, language, platform, path, license, status)."
+    kpis: [Assets registered %, Reuse count, License gaps (target 0)]

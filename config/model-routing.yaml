@@ -1,0 +1,9 @@
+# Default model per role. Model IDs current as of 2026-12. Change here, not in prompts.
+default_department_model: sonnet        # family alias accepted by create_session
+overrides:
+  "00": opus      # CEO orchestration (this session)
+  "02": sonnet
+  "03": sonnet    # escalate to opus for high-stakes final review if founder approves
+  "04": sonnet
+subagents: inherit
+notes: "Use the cheapest model that meets acceptance criteria; upgrades are a budget decision for 00."
