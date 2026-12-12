@@ -1,0 +1,290 @@
+# Corporate session registry — maintained by 00. Schema: schemas/session-registry.schema.json
+updated_at: '2026-12-12T04:12:00Z'
+shared_branch: claude/compassionate-ramanujan-brpt69
+ceo_session_id: session_019DA9ReATwYaGF9a5mK98tG
+sessions:
+- department_id: '00'
+  title: 00 — CEO / Parent Command Center
+  session_id: session_019DA9ReATwYaGF9a5mK98tG
+  kind: visible-cloud-session
+  status: active
+  model: opus
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: true
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: this session (renamed)
+- department_id: '01'
+  title: 01 — Corporate Strategy & Finance
+  session_id: session_019DA9RaPdb4Y2KFnB9eXSx1
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '02'
+  title: 02 — Central Intelligence & Research
+  session_id: session_019DA9RcTWoBjwDo55caJjVm
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '03'
+  title: 03 — Editorial Governance & QA
+  session_id: session_019DA9RbkAtk8EVusBJu99Hn
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '04'
+  title: 04 — AI Cinematic Studio
+  session_id: session_019DA9RbMeYv9k5YGdnxFawN
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '05'
+  title: 05 — NY WATCH Japan
+  session_id: session_019DA9RcxrebJnxGtb1duMaL
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '06'
+  title: 06 — NY WATCH Global
+  session_id: session_019DA9Re8kjjqTutueuN5Kqk
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: '07'
+  title: 07 — BIZ ATLAS Japan
+  session_id: session_019DA9ReonWiBdwvcAuJWDFY
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: 08
+  title: 08 — BIZ ATLAS Global
+  session_id: session_019DA9Rbi5sfET7EFXBL3Jih
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created and started
+- department_id: 09
+  title: 09 — YouTube Documentary Studio
+  session_id: session_019DA9RbT8hhmrkES4RWX7Y9
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '10'
+  title: 10 — YouTube Shorts Studio
+  session_id: session_019DA9RbkGLdGc1F7YKVfzqY
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '11'
+  title: 11 — X Video Newsroom
+  session_id: session_019DA9Rc3KWubXrDd93on8Qh
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '12'
+  title: 12 — X Text Newsroom
+  session_id: session_019DA9RcH5zbV7LjJKfXtRoL
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '13'
+  title: 13 — Instagram Studio
+  session_id: session_019DA9RaPLEZ8AqfYpeMLpYu
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '14'
+  title: 14 — TikTok Studio
+  session_id: session_019DA9Re8uuvxJHdP76FCZaH
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '15'
+  title: 15 — Web Media & Newsletter
+  session_id: session_019DA9RaCmj9NBmuwxquQAVf
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '16'
+  title: 16 — Global Localization
+  session_id: session_019DA9RemQe9SSjrWR2TeQ9w
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '17'
+  title: 17 — Growth & Marketing
+  session_id: session_019DA9RaqjU3RpvNhABvPdGs
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '18'
+  title: 18 — Revenue & Monetization
+  session_id: session_019DA9RbJkAwkMEjJ5XpDYnk
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '19'
+  title: 19 — Engineering & Automation
+  session_id: session_019DA9RduE9qTPrcRs44cc7p
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
+- department_id: '20'
+  title: 20 — Content Asset Management
+  session_id: session_019DA9Rdgdcefd2Biff2BBxi
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:12:00Z'
+  notes: created; start refused by concurrent-session limit — init prompt stored,
+    start pending
