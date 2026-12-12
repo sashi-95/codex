@@ -104,7 +104,7 @@ def render_claude_md(dep: dict, idx: dict) -> str:
 AI MEDIA HOLDINGS · {dep['group']}{' · ' + ', '.join(scope) if scope else ''}
 
 **Mission:** {dep['mission']}
-
+{chr(10) + '**Platform role (founder-set, config/platform-roles.yaml):** ' + dep['platform_role'] + chr(10) if dep.get('platform_role') else ''}
 **Reports to:** {reports_to}
 
 ## Responsibilities

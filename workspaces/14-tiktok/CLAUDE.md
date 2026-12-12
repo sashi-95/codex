@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: tiktok
 
 **Mission:** Mobile-first short documentaries and platform-native experiments.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 新規層への認知 — Awareness among new audiences — reach people who do not yet know the brands, with mobile-native entry points.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities

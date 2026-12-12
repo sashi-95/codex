@@ -116,3 +116,8 @@ workspaces:
   workspace: workspaces/22-linkedin-b2b
   group: Platform Studios
   init_prompt: workspaces/22-linkedin-b2b/INIT_PROMPT.md
+- department_id: '23'
+  title: 23 — Zendesk Community Expert Studio
+  workspace: workspaces/23-zendesk-community
+  group: Platform Studios
+  init_prompt: workspaces/23-zendesk-community/INIT_PROMPT.md

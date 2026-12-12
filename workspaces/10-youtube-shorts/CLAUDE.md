@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: youtube-shorts
 
 **Mission:** Vertical short-form adaptations with high-retention hooks that convert to subscribers.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 実験と作品 — Experiments and works — the flagship finished works (cinematic documentaries) and visible format experiments; Shorts test hooks and formats.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities

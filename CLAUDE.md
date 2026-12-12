@@ -4,11 +4,12 @@ This repo is the operating system of an AI-native media company (brands: NY WATC
 It also still contains the earlier Next.js dashboard portal (`src/`, `package.json`) — leave it working.
 
 ## Where things are
-- `config/departments.yaml` — departments 00–22 (source of truth). `python3 tools/corp/corp.py render` regenerates `workspaces/*/CLAUDE.md` + `INIT_PROMPT.md`.
+- `config/departments.yaml` — departments 00–23 (source of truth). `python3 tools/corp/corp.py render` regenerates `workspaces/*/CLAUDE.md` + `INIT_PROMPT.md`.
 - `config/session-registry.yaml` — which sidebar session belongs to which department.
 - `workspaces/NN-slug/` — each department's charter (`CLAUDE.md`), persistent memory (`STATE.md`), deliverables.
 - `headquarters/` — task queue, reports, registries, approval queue, ledger, audit log, executive reports.
 - `schemas/` — JSON Schemas for tasks, department reports, session registry.
+- `config/platform-roles.yaml` — one job per platform (X 思考と仮説, YouTube 実験と作品, Instagram 美学と世界観, TikTok 新規層への認知, LinkedIn 信用とビジネス機会, Zendesk Community 専門性の実証).
 - `config/editorial-board.yaml`, `topic-scoring.yaml`, `editorial-calendar.yaml`, `production-targets.yaml` — Daily Editorial Board (dept 21); engine `tools/editorial/board.py`; archive `headquarters/editorial/meetings/`.
 - `docs/architecture/`, `docs/sop/`, `docs/runbooks/` — how the multi-session company works.
 

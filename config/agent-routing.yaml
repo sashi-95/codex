@@ -24,7 +24,7 @@ routes:
   cinematic: ["04"]
   editorial_ja: {NYW: "05", BZA: "07"}
   editorial_en: {NYW: "06", BZA: "08"}
-  platform: {youtube-long: "09", youtube-shorts: "10", x-video: "11", x-text: "12", instagram: "13", tiktok: "14", web: "15", linkedin: "22"}
+  platform: {youtube-long: "09", youtube-shorts: "10", x-video: "11", x-text: "12", instagram: "13", tiktok: "14", web: "15", linkedin: "22", zendesk-community: "23"}
   localization: ["16"]
   growth: ["17"]
   revenue: ["18"]

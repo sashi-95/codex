@@ -126,6 +126,7 @@ departments:
 
   - id: "09"
     slug: youtube-documentary
+    platform_role: "実験と作品 — Experiments and works — the flagship finished works (cinematic documentaries) and visible format experiments; Shorts test hooks and formats."
     name: "YouTube Documentary Studio"
     group: Platform Studios
     platform: youtube-long
@@ -136,6 +137,7 @@ departments:
 
   - id: "10"
     slug: youtube-shorts
+    platform_role: "実験と作品 — Experiments and works — the flagship finished works (cinematic documentaries) and visible format experiments; Shorts test hooks and formats."
     name: "YouTube Shorts Studio"
     group: Platform Studios
     platform: youtube-shorts
@@ -145,6 +147,7 @@ departments:
 
   - id: "11"
     slug: x-video
+    platform_role: "思考と仮説 — Thinking and hypotheses — publish the founder's evolving thinking, early hypotheses and data observations before they become finished works."
     name: "X Video Newsroom"
     group: Platform Studios
     platform: x-video
@@ -154,6 +157,7 @@ departments:
 
   - id: "12"
     slug: x-text
+    platform_role: "思考と仮説 — Thinking and hypotheses — publish the founder's evolving thinking, early hypotheses and data observations before they become finished works."
     name: "X Text Newsroom"
     group: Platform Studios
     platform: x-text
@@ -163,6 +167,7 @@ departments:
 
   - id: "13"
     slug: instagram
+    platform_role: "美学と世界観 — Aesthetics and worldview — the visual identity of NY WATCH and BIZ ATLAS: cinematic stills, design systems, carousels that look like the brand."
     name: "Instagram Studio"
     group: Platform Studios
     platform: instagram
@@ -172,6 +177,7 @@ departments:
 
   - id: "14"
     slug: tiktok
+    platform_role: "新規層への認知 — Awareness among new audiences — reach people who do not yet know the brands, with mobile-native entry points."
     name: "TikTok Studio"
     group: Platform Studios
     platform: tiktok
@@ -181,6 +187,7 @@ departments:
 
   - id: "15"
     slug: web-newsletter
+    platform_role: "資産の母艦（オウンドメディア） — Owned hub — the permanent home of research articles, newsletters and premium reports that every platform points back to."
     name: "Web Media & Newsletter"
     group: Platform Studios
     platform: web
@@ -246,6 +253,7 @@ departments:
 
   - id: "22"
     slug: linkedin-b2b
+    platform_role: "信用とビジネス機会 — Trust and business opportunity — short founder-voice articles on corporate problems and solutions that start decision-maker conversations."
     name: "LinkedIn B2B Insight Studio"
     group: Platform Studios
     platform: linkedin
@@ -256,3 +264,16 @@ departments:
     outputs: "Drafts under workspaces/22-linkedin-b2b/deliverables/<TASK_ID>/ (article-ja.md, article-en.md, targeting.yaml, opportunity-brief.md), report JSON, opportunity entries handed to 18 via a task."
     skills: [department-status, resume-operations]
     kpis: [Target-role reach and followers, Inbound conversations from target accounts, Qualified opportunities handed to 18, Meetings booked, Pipeline value attributed to LinkedIn]
+
+  - id: "23"
+    slug: zendesk-community
+    name: "Zendesk Community Expert Studio"
+    group: Platform Studios
+    platform: zendesk-community
+    mission: "Prove the company's Zendesk and CX-automation expertise by drafting genuinely useful answers and how-to articles for the Zendesk Community, building a public record of expertise that LinkedIn and enterprise sales can point to."
+    responsibilities: [Question triage (which unanswered questions we can solve best), Answer drafting with tested or documented steps, How-to and best-practice articles, Accuracy checks against official Zendesk documentation, Expertise portfolio log for 22 and 18]
+    out_of_scope: "Posting (the founder posts manually after approval); promotion or sales links inside answers; claims about Zendesk behaviour not confirmed in official docs or the founder's documented testing."
+    inputs: "Task record; questions the founder selects or links; official Zendesk documentation; founder experience notes in STATE.md."
+    outputs: "Drafts under workspaces/23-zendesk-community/deliverables/<TASK_ID>/ (answer-<n>.md or article.md with doc references), expertise-log entries in STATE.md, report JSON."
+    skills: [department-status, resume-operations]
+    kpis: [Drafts approved by founder, Accepted or upvoted answers, Articles published, Expertise items reused by 22]

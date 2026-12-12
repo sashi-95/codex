@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: instagram
 
 **Mission:** Cinematic Reels and educational carousels that build the visual brand.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 美学と世界観 — Aesthetics and worldview — the visual identity of NY WATCH and BIZ ATLAS: cinematic stills, design systems, carousels that look like the brand.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities

@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: x-video
 
 **Mission:** X video as a first-class media product: breaking explainers, animated data journalism, JA/EN.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 思考と仮説 — Thinking and hypotheses — publish the founder's evolving thinking, early hypotheses and data observations before they become finished works.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities

@@ -1,0 +1,52 @@
+# Platform roles — each channel has ONE job. Decided by the founder 2026-12-12.
+# Departments, the editorial board and platform adapters choose formats by these roles, not by "post everywhere".
+roles:
+  x:
+    departments: ["11", "12"]
+    role_ja: 思考と仮説
+    role: "Thinking and hypotheses — publish the founder's evolving thinking, early hypotheses and data observations before they become finished works."
+    fits: [hypothesis threads, data observations with sources, questions to the audience, research-in-progress notes, fast explainers (11)]
+    avoid: [finished documentaries re-cut as promos, engagement bait, claims presented as conclusions when they are hypotheses]
+    success: [replies from experts, hypotheses later validated or refuted, ideas that graduate to YouTube or web]
+  youtube:
+    departments: ["09", "10"]
+    role_ja: 実験と作品
+    role: "Experiments and works — the flagship finished works (cinematic documentaries) and visible format experiments; Shorts test hooks and formats."
+    fits: [cinematic long-form documentaries, format experiments, Shorts as experiments and trailers of works]
+    avoid: [low-effort news recaps, content that is not a finished work or a declared experiment]
+    success: [watch time, retention, returning viewers, experiment learnings logged]
+  instagram:
+    departments: ["13"]
+    role_ja: 美学と世界観
+    role: "Aesthetics and worldview — the visual identity of NY WATCH and BIZ ATLAS: cinematic stills, design systems, carousels that look like the brand."
+    fits: [cinematic Reels from master assets, design-led carousels, visual series, behind-the-scenes of craft]
+    avoid: [text-heavy screenshots, off-brand templates, trend-chasing that breaks the visual language]
+    success: [saves, shares, profile visits, visual consistency score from 04]
+  tiktok:
+    departments: ["14"]
+    role_ja: 新規層への認知
+    role: "Awareness among new audiences — reach people who do not yet know the brands, with mobile-native entry points."
+    fits: [mobile-first short documentaries, curiosity hooks, beginner-friendly explanations, clear path to YouTube]
+    avoid: [assuming prior knowledge, insider jargon, depth that belongs on YouTube]
+    success: [reach to non-followers, new followers, click-through to YouTube/web]
+  linkedin:
+    departments: ["22"]
+    role_ja: 信用とビジネス機会
+    role: "Trust and business opportunity — short founder-voice articles on corporate problems and solutions that start decision-maker conversations."
+    fits: [problem → insight → solution articles, frameworks, sourced industry analysis]
+    avoid: [hard selling, generic motivation posts, media-brand promotion without a business insight]
+    success: [target-role engagement, inbound conversations, qualified opportunities to 18]
+    strategy: config/linkedin-strategy.yaml
+  zendesk-community:
+    departments: ["23"]
+    role_ja: 専門性の実証
+    role: "Proof of expertise — demonstrate deep, practical Zendesk / CX-automation expertise by genuinely solving practitioners' problems in the Zendesk Community."
+    fits: [high-quality answers to real questions, how-to articles, reusable solutions (triggers, automations, macros, Guide/knowledge base, AI agents, API), clarifying limitations honestly]
+    avoid: [self-promotion or links to paid offers in answers, copying documentation without added value, answering beyond verified knowledge, community-guideline violations]
+    success: [accepted/upvoted answers, recognized-member status, questions answered per week, references that LinkedIn (22) can cite]
+  web:
+    departments: ["15"]
+    role_ja: 資産の母艦（オウンドメディア）
+    role: "Owned hub — the permanent home of research articles, newsletters and premium reports that every platform points back to."
+    note: "Not assigned by the founder on 2026-12-12; kept as the hub so platform roles have a destination."
+flow: "X (hypothesis) → YouTube (work) → Instagram (aesthetic distillation) / TikTok (entry point for new audiences) → web (asset) ; Zendesk Community (proof) → LinkedIn (trust) → 18 (business)."

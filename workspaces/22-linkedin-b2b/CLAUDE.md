@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: linkedin
 
 **Mission:** Turn the company's original intelligence into short LinkedIn articles framed as a concrete corporate problem and a practical solution, so that decision-makers start conversations that become business opportunities.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 信用とビジネス機会 — Trust and business opportunity — short founder-voice articles on corporate problems and solutions that start decision-maker conversations.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities

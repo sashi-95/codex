@@ -5,6 +5,8 @@ AI MEDIA HOLDINGS · Platform Studios · platform: web
 
 **Mission:** Owned media: research articles, newsletters and premium reports that convert to subscriptions.
 
+**Platform role (founder-set, config/platform-roles.yaml):** 資産の母艦（オウンドメディア） — Owned hub — the permanent home of research articles, newsletters and premium reports that every platform points back to.
+
 **Reports to:** 00 — CEO / Parent Command Center
 
 ## Responsibilities
