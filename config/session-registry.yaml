@@ -291,3 +291,16 @@ sessions:
     checked_at: '2026-12-12T04:18:00Z'
   notes: ran first board meeting 20261212; reported back via send_message (round-trip
     verified)
+- department_id: '22'
+  title: 22 — LinkedIn B2B Insight Studio
+  session_id: session_019DA9ReZuag277b6AxK35VR
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T13:58:40Z'
+  notes: created and started

@@ -24,3 +24,4 @@
 {"at": "2026-12-12T10:48:16+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status dispatched -> queued; 02 run failed at 04:19Z (account usage limit); re-queued for one re-dispatch"}
 {"at": "2026-12-12T10:48:41+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; re-dispatch after usage-limit failure; send_message delivered"}
 {"at": "2026-12-12T10:49:17+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status dispatched -> blocked; Primary-source hosts (tax.ny.gov, irs.gov, comptroller.nyc.gov) not reachable/permitted from this session; only secondary search-snippet figures available. Need founder/CEO decision."}
+{"at": "2026-12-12T13:58:42+00:00", "by": "00", "ref": "T-20261212-006", "event": "task created"}
