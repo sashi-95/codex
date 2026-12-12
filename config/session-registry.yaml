@@ -138,15 +138,15 @@ sessions:
   title: 10 — YouTube Shorts Studio
   session_id: session_019DA9RbkGLdGc1F7YKVfzqY
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '11'
   title: 11 — X Video Newsroom
   session_id: session_019DA9Rc3KWubXrDd93on8Qh
@@ -190,28 +190,28 @@ sessions:
   title: 14 — TikTok Studio
   session_id: session_019DA9Re8uuvxJHdP76FCZaH
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '15'
   title: 15 — Web Media & Newsletter
   session_id: session_019DA9RaCmj9NBmuwxquQAVf
   kind: visible-cloud-session
-  status: failed
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T10:49:00Z'
+  notes: initialized after retry; READY reported to 00 via send_message
 - department_id: '16'
   title: 16 — Global Localization
   session_id: session_019DA9RemQe9SSjrWR2TeQ9w
