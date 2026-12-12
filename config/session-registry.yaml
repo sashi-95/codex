@@ -125,15 +125,15 @@ sessions:
   title: 09 — YouTube Documentary Studio
   session_id: session_019DA9RbT8hhmrkES4RWX7Y9
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
+    init_ack: true
     message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'never provisioned: org_container_limit at 04:10/04:12Z; no retry yet'
+    checked_at: '2026-12-12T13:54:44Z'
+  notes: STATE.md 'Initialized' entry found on shared branch (no READY message received)
 - department_id: '10'
   title: 10 — YouTube Shorts Studio
   session_id: session_019DA9RbkGLdGc1F7YKVfzqY
@@ -242,15 +242,15 @@ sessions:
   title: 18 — Revenue & Monetization
   session_id: session_019DA9RbJkAwkMEjJ5XpDYnk
   kind: visible-cloud-session
-  status: failed
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T04:12:00Z'
-  notes: 'started 04:19Z but turn failed: account 5-hour usage limit; init not completed'
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T13:54:44Z'
+  notes: initialized after retry; READY reported to 00
 - department_id: '19'
   title: 19 — Engineering & Automation
   session_id: session_019DA9RduE9qTPrcRs44cc7p
