@@ -1,2 +1,6 @@
 # Items waiting for founder / CEO decision. status: pending | approved | rejected
-items: []
+items:
+  - {id: A-20261212-001, requested_by: "02", task_id: T-20261212-001.01, what: "Allow 02 to fetch primary sources (www.irs.gov, www.tax.ny.gov, comptroller.nyc.gov, www.osc.ny.gov) — option (a) — or accept a secondary-source-only MIP — option (b)", cost_usd: 0, risk: "Without (a) the millionaires E2E test proceeds on secondary data only", status: pending, requested_at: "2026-12-12T10:49:06Z"}
+  - {id: A-20261212-002, requested_by: "21", task_id: "T-20261212-002..005", what: "Dispatch production of 4 board-selected topics (NYW-01, BZA-11, BZA-03, BZA-13); auto_dispatch=false", cost_usd: 0, risk: "Significant shared account usage; see 5-hour limit incident", status: pending, requested_at: "2026-12-12T10:48:00Z"}
+  - {id: A-20261212-003, requested_by: "21", task_id: null, what: "Decide 13 escalated topics (sensitive and/or legal-copyright flags), e.g. BZA-01 Tesla/SpaceX, NYW-08 income-tax concentration, NYW-13 wealth migration", cost_usd: 0, risk: "Sensitive/legal review required", status: pending, requested_at: "2026-12-12T10:48:00Z"}
+  - {id: A-20261212-004, requested_by: "00", task_id: T-20261212-006, what: "Dispatch LinkedIn pilot (3 JA/EN insight articles) to 22", cost_usd: 0, risk: "Moderate account usage; drafts only", status: pending, requested_at: "2026-12-12T13:58:00Z"}
