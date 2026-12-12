@@ -308,12 +308,12 @@ sessions:
   title: 23 — Zendesk Community Expert Studio
   session_id: session_019DA9RbKDT52qUBxJ7bbamt
   kind: visible-cloud-session
-  status: provisioned
+  status: initialized
   model: sonnet
   verified:
     listed_in_sidebar: true
     title_matches: true
-    init_ack: false
-    message_roundtrip: false
-    checked_at: '2026-12-12T14:47:10Z'
-  notes: created and started
+    init_ack: true
+    message_roundtrip: true
+    checked_at: '2026-12-12T14:47:30Z'
+  notes: initialized; READY reported to 00 via send_message
