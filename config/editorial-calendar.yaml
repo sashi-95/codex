@@ -1,0 +1,9 @@
+timezone: America/New_York
+schedule:                         # configurable defaults; see docs/sop/daily-editorial-meeting.md for how they are triggered
+  intelligence: "06:00"
+  proposals: "06:15"
+  board_meeting: "06:30"
+  selection: "06:45"
+  production_handoff: "07:00"
+  executive_review: "18:00"
+entries: []                       # appended by tools/editorial/board.py decide

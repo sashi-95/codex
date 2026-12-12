@@ -106,3 +106,8 @@ workspaces:
   workspace: workspaces/20-content-assets
   group: Business Operations
   init_prompt: workspaces/20-content-assets/INIT_PROMPT.md
+- department_id: '21'
+  title: 21 — Daily Editorial Board Meeting
+  workspace: workspaces/21-editorial-board
+  group: Executive Headquarters
+  init_prompt: workspaces/21-editorial-board/INIT_PROMPT.md
