@@ -304,3 +304,16 @@ sessions:
     message_roundtrip: true
     checked_at: '2026-12-12T13:59:00Z'
   notes: initialized; READY reported to 00 via send_message
+- department_id: '23'
+  title: 23 — Zendesk Community Expert Studio
+  session_id: session_019DA9RbKDT52qUBxJ7bbamt
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T14:47:10Z'
+  notes: created and started
