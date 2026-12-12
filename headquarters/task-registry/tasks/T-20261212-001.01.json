@@ -29,7 +29,7 @@
   "blocker": null,
   "report_path": null,
   "created_at": "2026-12-12T04:12:52+00:00",
-  "updated_at": "2026-12-12T04:13:09+00:00",
+  "updated_at": "2026-12-12T10:48:41+00:00",
   "history": [
     {
       "at": "2026-12-12T04:12:52+00:00",
@@ -45,6 +45,16 @@
       "at": "2026-12-12T04:13:09+00:00",
       "by": "00",
       "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; send_message delivered"
+    },
+    {
+      "at": "2026-12-12T10:48:16+00:00",
+      "by": "00",
+      "event": "status dispatched -> queued; 02 run failed at 04:19Z (account usage limit); re-queued for one re-dispatch"
+    },
+    {
+      "at": "2026-12-12T10:48:41+00:00",
+      "by": "00",
+      "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; re-dispatch after usage-limit failure; send_message delivered"
     }
   ]
 }

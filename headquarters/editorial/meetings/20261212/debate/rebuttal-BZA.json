@@ -1,0 +1,113 @@
+[
+  {
+    "topic_id": "BZA-20261212-01",
+    "response": "revise",
+    "revised_thesis": "The deal was called off, at least for now, over terms and valuation as stated in both companies' SEC filings. Governance and vote-threshold rules are structural context that shape how hard any revived deal would be, not the cause of the split.",
+    "accepted_fixes": [
+      "Rebuild the thesis on the filed reason (terms and valuation); present governance and vote threshold only as structural context.",
+      "Source the 50%-of-all-shareholders threshold and each SEC precedent to a filing; drop any claim without a filing.",
+      "Change the hook to 'called off, at least for now'; drop 'dead in seven weeks' and retitle away from 'The Merger That Wasn't' (finality overstated).",
+      "Label all motive talk as speculation or remove it; no claims about a named individual's motives. No likeness, logos or footage; text labels and original illustrations only.",
+      "Add a status check on the publication date.",
+      "Fold BZA-05 and BZA-02 into this piece or hold them.",
+      "Founder decision required before production."
+    ],
+    "disputed": null,
+    "fixes_accepted": [
+      "Rebuild the thesis on the filed reason (terms and valuation); governance as context only.",
+      "Source the 50% threshold and SEC precedents to filings.",
+      "Hook: 'called off, at least for now'.",
+      "Motive talk labeled speculation or removed; no likeness, logos or footage.",
+      "Publication-date status check; fold in or hold BZA-05 and BZA-02.",
+      "Founder decision."
+    ],
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "BZA-20261212-03",
+    "response": "concede",
+    "revised_thesis": "Reported plans by a group of Japanese incumbents to build a very large domestic AI model, as of a verified date. Whether this amounts to incumbents buying AI relevance is analysis, labeled as such, not a finding.",
+    "accepted_fixes": [
+      "Obtain Japanese primary sources (company releases, METI or NEDO documents, Nikkei) for each named investor, the amount and the parameter claim; do not name an investor without a release.",
+      "Confirm the report date and current status; put the as-of date in the title or lede.",
+      "Soften the title to 'plan to build', not 'fund', until verified; remove the investor roster from the hook until sourced.",
+      "Text labels only, no logos.",
+      "Mark the 'incumbents buying AI relevance' thesis as analysis.",
+      "Hold production if the primary sources cannot be found."
+    ],
+    "disputed": null,
+    "fixes_accepted": [
+      "Japanese primary sources for each investor, amount and parameter claim.",
+      "Confirm report date and status; as-of date in title or lede.",
+      "'Plan to build' wording until verified.",
+      "Text labels, no logos.",
+      "Thesis marked as analysis."
+    ],
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "BZA-20261212-06",
+    "response": "concede",
+    "revised_thesis": "A time-bound, neutral timeline of the bid and its government review, built only from company releases, filings and government decisions, with each political position attributed to its speaker. No 'political fire' framing.",
+    "accepted_fixes": [
+      "Build the timeline from primary documents only (company releases, SEC filings, government review decisions); the Bloomberg author index page is not a source and is removed.",
+      "Source the bid value to a filing; drop the $14.8B figure and the national-security framing until a primary document supports them.",
+      "Use neutral wording and attribute all political positions.",
+      "Original illustrations only; no flags, mill silhouettes tied to a company, or news footage.",
+      "Confirm current status, including follow-on plant investment, and add an as-of date.",
+      "Drop the evergreen label; classify as time-bound.",
+      "Founder decision required; hold if primary sources are not found."
+    ],
+    "disputed": null,
+    "fixes_accepted": [
+      "Primary-document-only timeline.",
+      "Bid value sourced to a filing.",
+      "Neutral wording with attributed positions.",
+      "Original illustrations, no flags or footage.",
+      "Confirm status and add as-of date; drop evergreen label.",
+      "Founder decision."
+    ],
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "BZA-20261212-11",
+    "response": "revise",
+    "revised_thesis": "Capital expenditure is one widely watched indicator of AI infrastructure demand, shown from filed cash-flow lines with definitions and fiscal-period alignment documented.",
+    "accepted_fixes": [
+      "Soften the thesis to 'one widely watched indicator'.",
+      "Pull 10-Q or 10-K cash-flow lines and document the capex definition (finance leases, purchases of property and equipment) and fiscal-period alignment before any figure is shown; no narrative before the data.",
+      "Replace the Samsung news source (Gulf Times) with the company filing.",
+      "Add 'not investment advice' wording in both languages and avoid peer rankings that imply recommendations.",
+      "Put the as-of date on every chart."
+    ],
+    "disputed": null,
+    "fixes_accepted": [
+      "Thesis softened to 'one widely watched indicator'.",
+      "Filing-based cash-flow data with definitions and fiscal alignment documented.",
+      "Samsung filing replaces news source.",
+      "Not-investment-advice wording; no recommendation-implying rankings.",
+      "As-of date on every chart."
+    ],
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "BZA-20261212-13",
+    "response": "revise",
+    "revised_thesis": "What JPX disclosure rates show about how many in-scope companies have published capital-cost and share-price-conscious management plans, measured against the in-scope population. This measures compliance with a TSE request, not changed behavior; buybacks and dividends are covered only if separate filing data are added.",
+    "accepted_fixes": [
+      "Pull the JPX lists and state the denominator (in-scope population), the date and the definitions (資本コストや株価を意識した経営, PBR below 1).",
+      "Use non-causal wording ('disclosure rates', not 'changed behavior'), or add separate buyback and dividend data from filings.",
+      "Note that TSE requests are not mandates.",
+      "Check JPX terms of use and attribute properly before reproducing any list.",
+      "No conclusion decided in advance; the title and thesis are written after the data pull."
+    ],
+    "disputed": null,
+    "fixes_accepted": [
+      "Pull JPX lists with denominator, date and definitions.",
+      "Non-causal wording or add filing-based buyback and dividend data.",
+      "Check JPX terms of use and attribute.",
+      "No pre-decided conclusion."
+    ],
+    "remaining_disagreement": null
+  }
+]

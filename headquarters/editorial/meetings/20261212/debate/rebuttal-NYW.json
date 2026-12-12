@@ -1,0 +1,142 @@
+[
+  {
+    "topic_id": "NYW-20261212-01",
+    "response": "revise",
+    "revised_thesis": "Wall Street profit is on pace for roughly $90B this year, per the Comptroller's first-half figure of $45.9B, and the city and state budgets lean on it. The piece shows how closely revenue has tracked industry profit, and how closely it has not. The downturn case is an illustration, not a forecast. This is the lead Wall Street-dependence piece and absorbs NYW-02 and NYW-12.",
+    "accepted_fixes": [
+      "Title and subtitle use 'on pace for' or 'could reach'. The $90B is labeled an extrapolation.",
+      "The Comptroller release is the sole source for profit figures. The $49.5B figure from other outlets is dropped.",
+      "Before production, cite the city and state revenue series to be charted. Show the profit-to-revenue relationship, including lags and the role of bonuses, employment and market values. If the link is weak, say so on screen.",
+      "The downturn scenario is labeled 'illustration, not a forecast' on screen and in the text, in both languages.",
+      "NYW-02 becomes a section or short inside this piece. NYW-12 is folded in as a historical segment only if its series is proven (see NYW-12)."
+    ],
+    "fixes_accepted": [
+      "Retitle with 'on pace for' or 'could reach'; Comptroller release is the sole profit figure source",
+      "Cite city and state revenue series; show profit-to-revenue relationship with lags",
+      "Label downturn scenario 'illustration, not a forecast'",
+      "Fold NYW-02 and NYW-12 into this piece"
+    ],
+    "disputed": null,
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "NYW-20261212-02",
+    "response": "concede",
+    "revised_thesis": "Folded into NYW-01 as a short section. 2025 bonus figures ($49.2B pool, $246,900 average) are reported results. The 2026 pool is only a Comptroller expectation, set against the city's assumed 20% decline. The actual 2026 pool is not known until the March 2027 report.",
+    "accepted_fixes": [
+      "Do not produce as a standalone piece. Fold into NYW-01 as a section or short, or defer to the 2027 release.",
+      "Cite the city financial plan or OMB document for the 20% assumption, and the October Comptroller release for the expectation.",
+      "Present 2025 figures as reported and 2026 as expected.",
+      "Explain withholding mechanics only from official guidance, or omit them."
+    ],
+    "fixes_accepted": [
+      "Fold into NYW-01 or defer to the 2027 release",
+      "Cite city financial plan or OMB for the 20% assumption and the October Comptroller release for the expectation",
+      "Show 2025 as reported and 2026 as expected",
+      "Withholding mechanics only from official guidance"
+    ],
+    "disputed": null,
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "NYW-20261212-07",
+    "response": "revise",
+    "revised_thesis": "Data first, thesis second. The question is whether New York City private employment has returned to its pre-pandemic level. The thesis and title are written after the BLS and NYS DOL series are pulled. A 'yes, it is back' finding is allowed and would change the title.",
+    "accepted_fixes": [
+      "Pull BLS and NYS DOL series first. Document sector definitions, seasonal adjustment and release dates.",
+      "Make the thesis reversible. Retitle if the data show recovery.",
+      "Replace the Times Square crowd time-lapse with generated or abstract silhouettes. No third-party footage.",
+      "Label preliminary data and data subject to benchmark revision.",
+      "Treat the single CSM article as a lead, not a source for the claim."
+    ],
+    "fixes_accepted": [
+      "Pull BLS and NYS DOL series first with documented adjustment and release dates",
+      "Allow a 'yes, it is back' finding and retitle if so",
+      "Replace crowd footage with abstract silhouettes",
+      "Label preliminary and benchmark-revisable data"
+    ],
+    "disputed": "Audience demand is modest. We accept this, but the piece is cheap and is a data-driven check that a recovery claim holds up. It stays in the shortlist at low priority, and the founder can drop it.",
+    "remaining_disagreement": "Audience demand is modest. We accept this, but the piece is cheap and is a data-driven check that a recovery claim holds up. It stays in the shortlist at low priority, and the founder can drop it."
+  },
+  {
+    "topic_id": "NYW-20261212-08",
+    "response": "revise",
+    "revised_thesis": "A neutral explainer on how New York State personal income tax liability is distributed across income brackets, based on NYS Tax Department statistics for a stated tax year. It says how 'share' is defined (liability or income) and notes that the data lag is two or more years. It draws no migration inference. Any migration discussion moves to NYW-13.",
+    "accepted_fixes": [
+      "Retrieve the NYS Tax Department bracket data. Verify the tax year and the definition of 'share' (liability vs income) before scripting. No share is stated until then.",
+      "Drop the migration-sensitivity inference. Move any migration content to NYW-13 with its methodology caveats.",
+      "Drop 'the top sliver carries the state' and the glass-tower pyramid. Use neutral wording and a neutral palette.",
+      "State the 2+ year data lag on screen.",
+      "Hold the piece if the data cannot be retrieved. Founder decision.",
+      "Merge or sequence with NYW-13. Proposed: one two-part package, with 08 as the descriptive piece and 13 as the migration piece."
+    ],
+    "fixes_accepted": [
+      "Retrieve Tax Dept bracket data and verify tax year and 'share' definition before scripting",
+      "Drop migration-sensitivity inference; move to NYW-13",
+      "Neutral wording and palette; note 2+ year data lag",
+      "Hold if data cannot be retrieved; founder decision"
+    ],
+    "disputed": null,
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "NYW-20261212-11",
+    "response": "revise",
+    "revised_thesis": "An explainer of the four NYC property tax classes, with each definition sourced to NYC Department of Finance guidance and the property tax law (RPTL) for a stated tax year. It uses the townhouse-versus-co-op comparison as the visual device. It is not tied to any surcharge proposal and is not tax advice.",
+    "accepted_fixes": [
+      "Cite NYC DOF and the property tax law for each class definition. Show the tax year.",
+      "Add a 'not tax advice' notice in EN and JA.",
+      "Remove the tie to NYW-04 and any surcharge proposal, whose status is unconfirmed.",
+      "Add a JA gloss for co-op and condo treatment.",
+      "Treat the news article as a lead only."
+    ],
+    "fixes_accepted": [
+      "Cite NYC DOF and RPTL for each class; show tax year",
+      "Add 'not tax advice' notice in EN and JA",
+      "Do not tie to NYW-04",
+      "Add JA gloss for co-op and condo"
+    ],
+    "disputed": "Low differentiation. Class explainers exist, but few explain the townhouse-versus-co-op gap visually, and none do so in JA. We keep the piece as a short, visual-led item rather than a long-form one.",
+    "remaining_disagreement": "Low differentiation. Class explainers exist, but few explain the townhouse-versus-co-op gap visually, and none do so in JA. We keep the piece as a short, visual-led item rather than a long-form one."
+  },
+  {
+    "topic_id": "NYW-20261212-12",
+    "response": "concede",
+    "revised_thesis": null,
+    "accepted_fixes": [
+      "Do not produce as a separate long-form piece. Defer it, or fold it into NYW-01 as a historical segment.",
+      "Before any production spend, prove that a consistent long-run Comptroller series exists, with source, years and definitions. If it does not, drop the segment.",
+      "Source every annotated boom or crisis event.",
+      "Drop the 'every New York budget has a Wall Street footnote' hook. Use a verified claim instead."
+    ],
+    "fixes_accepted": [
+      "Defer or fold into NYW-01; no separate long-form piece",
+      "Prove the long-run series exists before any spend",
+      "Source every annotated event",
+      "Replace the hook with a verified claim"
+    ],
+    "disputed": null,
+    "remaining_disagreement": null
+  },
+  {
+    "topic_id": "NYW-20261212-13",
+    "response": "revise",
+    "revised_thesis": "What the migration data can and cannot show. The piece explains the IRS SOI migration methodology and its published findings, and sets them against at least one contrary study. It states before the analysis what the data can and cannot show. It reaches no conclusion in either direction and gives no residency or tax advice.",
+    "accepted_fixes": [
+      "Retrieve the IRS SOI migration methodology and findings, plus at least one contrary study, and cite them.",
+      "Rewrite the hook as 'What the migration data can and cannot show'. Drop 'Are the rich really leaving?'.",
+      "State on screen what the data can and cannot show, including that it covers all filers and lags.",
+      "Add 'no residency or tax advice' wording in EN and JA.",
+      "Sequence after NYW-08 as part two of one package, taking the migration content moved out of NYW-08. Founder decision."
+    ],
+    "fixes_accepted": [
+      "Retrieve IRS SOI methodology and findings plus at least one contrary study",
+      "Neutral hook: 'What the migration data can and cannot show'",
+      "Define on screen what the data can and cannot show",
+      "No residency or tax advice in either language",
+      "Sequence with NYW-08; founder decision"
+    ],
+    "disputed": null,
+    "remaining_disagreement": null
+  }
+]
