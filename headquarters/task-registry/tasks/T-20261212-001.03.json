@@ -1,0 +1,41 @@
+{
+  "task_id": "T-20261212-001.03",
+  "parent_task_id": "T-20261212-001",
+  "department_id": "05",
+  "brand_id": "NYW",
+  "language": "ja",
+  "platform": "multi",
+  "objective": "日本語版の編集方針: 切り口、構成、見出し案、日本の視聴者向けの文脈（日本の税制・富裕層移住との比較）。verified/partially の claim のみ使用。",
+  "priority": "P1",
+  "input_artifacts": [
+    "workspaces/02-central-intelligence/deliverables/T-20261212-001.01/mip.md",
+    "workspaces/03-editorial-qa/deliverables/T-20261212-001.02/verification.yaml"
+  ],
+  "dependencies": [
+    "T-20261212-001.02"
+  ],
+  "expected_deliverables": [
+    "workspaces/05-ny-watch-japan/deliverables/T-20261212-001.03/editorial-direction.md"
+  ],
+  "acceptance_criteria": [
+    "Every factual statement cites a claim_id",
+    "3 headline/title options and a 1-paragraph thesis"
+  ],
+  "estimated_cost_usd": 0.0,
+  "authorized_budget_usd": 0.0,
+  "deadline": "2026-12-13T12:00:00+00:00",
+  "status": "draft",
+  "approval_required": [],
+  "assigned_session_id": null,
+  "blocker": null,
+  "report_path": null,
+  "created_at": "2026-12-12T04:12:52+00:00",
+  "updated_at": "2026-12-12T04:12:52+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T04:12:52+00:00",
+      "by": "00",
+      "event": "created (draft)"
+    }
+  ]
+}
