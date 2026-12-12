@@ -288,3 +288,16 @@ sessions:
     checked_at: '2026-12-12T04:12:00Z'
   notes: created; start refused twice by org_container_limit (04:10, 04:12 UTC); init
     prompt stored; retry scheduled
+- department_id: '21'
+  title: 21 — Daily Editorial Board Meeting
+  session_id: session_019DA9RavMHCX8wVbLVmWXCL
+  kind: visible-cloud-session
+  status: provisioned
+  model: sonnet
+  verified:
+    listed_in_sidebar: true
+    title_matches: true
+    init_ack: false
+    message_roundtrip: false
+    checked_at: '2026-12-12T04:18:00Z'
+  notes: created and started; daily scheduled task targets this session
