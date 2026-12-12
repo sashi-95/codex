@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 — Initialized. Purpose: persistent departmental workspace for 03 Editorial Governance & QA; acts only on tasks delegated by CEO (00) via task registry. No tasks yet.

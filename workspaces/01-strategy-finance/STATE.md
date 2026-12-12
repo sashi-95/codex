@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 — Initialized: department 01 session started; purpose = persistent workspace for CEO-delegated strategy & finance tasks. No tasks queued.
