@@ -16,3 +16,4 @@
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.15", "event": "task created"}
 {"at": "2026-12-12T04:12:54+00:00", "by": "00", "ref": "T-20261212-001.16", "event": "task created"}
 {"at": "2026-12-12T04:12:59+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status draft -> queued; wave 1"}
+{"at": "2026-12-12T04:13:09+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; send_message delivered"}
