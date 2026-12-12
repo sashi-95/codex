@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 — Initialized: Instagram Studio session ready as persistent department workspace; delegated by CEO (00). No production started.
