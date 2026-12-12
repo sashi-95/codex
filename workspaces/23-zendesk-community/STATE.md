@@ -12,3 +12,4 @@ Persistent memory for this department. Update at every checkpoint.
 - (none)
 
 ## Log
+- 2026-12-12 Initialized (dept 23, role: 専門性の実証). No tasks. Drafts only; founder posts manually.
