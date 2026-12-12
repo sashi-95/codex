@@ -188,7 +188,7 @@ def decide(a):
         sys.exit("run score first")
     eb = y("editorial-board.yaml")
     tg = y("production-targets.yaml")
-    cap = eb["protocol"]["long_form_max"]
+    cap = eb["protocol"]["long_form_selection_max"]
     minimum = eb["protocol"]["min_score_to_select"]
     chosen = [r for r in rows if r["topic_id"] in set(a.select)] if a.select else auto_select(rows, cap, minimum, tg["portfolio_targets"])
     chosen_ids = {r["topic_id"] for r in chosen}
