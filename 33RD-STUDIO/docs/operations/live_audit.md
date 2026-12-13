@@ -76,3 +76,9 @@ The full .json export still has to be made by the founder in Admin (Settings →
 - Navigation intent: Journal · Collaborations · Society · Private · About (`/musashi-ide/`).
 - Nothing is purchasable: Stripe is not connected. Pricing and the Ghost tier ($5/$50) must be decided before Stripe is connected.
 - The theme `thirtythird` has not been uploaded. It will first be adapted to this structure, then uploaded. Activation needs approval 33-A-004.
+
+## Changes applied, 2026-12-13 23:11Z
+`apply_migration_live.py --apply`. The before/after state is in `backups/live-20261213T231055Z` and `live-20261213T231127Z`.
+A diff check confirmed that only the mapped fields and the two membership corrections changed. Every item is still a draft,
+private mode is on, Stripe is off and the active theme is still `source`. Site settings returned 403 for the integration token,
+so they are left to the founder (`go_live_runbook.md` step 1). Theme `thirtythird-0.2.2` is uploaded and not active.

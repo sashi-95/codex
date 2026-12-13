@@ -3,7 +3,7 @@
 
 | # | Issue | Why open | Resolution | Owner |
 |---|---|---|---|---|
-| 1 | Live Ghost not audited (Steps 1–2) | Host now allowed (2026-12-13, Ghost 6.83, private mode). Waiting for the Admin API key of a custom integration | Founder creates the integration; then run `04_AUTOMATION/site/live_audit.py`, Admin export, write `docs/operations/live_audit.md` | Founder + Claude |
+| 1 | Live Ghost not audited (Steps 1–2) | **Done** 2026-12-13: audits in `docs/operations/live_audit.md`; migration applied; theme uploaded. Remaining: founder Admin export and runbook step 1 | `docs/operations/go_live_runbook.md` | Founder + Claude |
 | 2 | No backup taken (Step 3) | Same | `backup_procedure.md` from the founder's computer | Founder |
 | 3 | Existing drafts (homepage, About, Society, Private, The Weight of 33, The Friday Promise, The Red Thread) not merged | Not readable from here | After audit, merge per `content_architecture.md` mapping; never overwrite without diff | Claude |
 | 4 | Real brand images not integrated | Could not download | Upload the master forest image as Ghost cover image (≥ 2400 px); check thread sharpness at 375–1920 px; set Hero focus | Founder uploads, Claude checks |

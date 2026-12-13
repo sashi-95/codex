@@ -8,15 +8,18 @@
     <div class="hero__media">
         {{#if @custom.hero_video_url}}
             <video class="hero__video" data-hero-video muted loop playsinline preload="metadata"
-                   poster="{{#if @site.cover_image}}{{img_url @site.cover_image size="xl"}}{{else}}{{asset "images/placeholder-forest.svg"}}{{/if}}">
+                   poster="{{#if @site.cover_image}}{{#match @site.cover_image "~" "static.ghost.org"}}{{asset "images/placeholder-forest.svg"}}{{else}}{{img_url @site.cover_image size="xl"}}{{/match}}{{else}}{{asset "images/placeholder-forest.svg"}}{{/if}}">
                 <source src="{{@custom.hero_video_url}}" type="video/mp4">
             </video>
         {{else}}
-            {{#if @site.cover_image}}
+            {{!-- Ghost's stock cover (static.ghost.org) is treated as "no cover": the forest placeholder shows instead. --}}
+            {{#if @site.cover_image}}{{#match @site.cover_image "~" "static.ghost.org"}}
+            <img class="hero__image" src="{{asset "images/placeholder-forest.svg"}}" alt="" fetchpriority="high">
+            {{else}}
             <img class="hero__image"
                  srcset="{{img_url @site.cover_image size="m"}} 960w, {{img_url @site.cover_image size="l"}} 1600w, {{img_url @site.cover_image size="xl"}} 2400w"
                  sizes="100vw" src="{{img_url @site.cover_image size="xl"}}" alt="" fetchpriority="high">
-            {{else}}
+            {{/match}}{{else}}
             <img class="hero__image" src="{{asset "images/placeholder-forest.svg"}}" alt="" fetchpriority="high">
             {{/if}}
         {{/if}}

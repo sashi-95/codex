@@ -53,6 +53,9 @@ All three Latin families are OFL; files and licences in `theme/assets/fonts/`.
 - Never more than one call to action visible at once.
 
 ### Imagery
+- **What the threads mean (Musashi Ide, 2026-12-13):** the threads are connections between people. As more people
+  arrive, the connections multiply without end. Keep that logic in every use: threads link people and works.
+  They are never decoration, a network diagram or a "community" icon. The red thread is the one the eye follows.
 - The white forest and coloured threads are the primary asset. On narrow screens the crop must keep the
   threads legible; the theme setting **Hero focus** (center/left/right) controls the crop.
 - Supply hero images at 2400 px minimum width. Ghost generates 480/960/1600/2400 variants.

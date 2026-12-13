@@ -5,7 +5,9 @@ Local only: it deletes every local post and page, then imports the founder's liv
 so they render), applies the homepage copy mapping, tags, tiers and the approved membership corrections.
 Never point it at 33rd.ghost.io.
 
-  python3 local_preview_from_live.py <theme.zip> <routes.yaml> <backups/live-...>"""
+  python3 local_preview_from_live.py <theme.zip> <routes.yaml> <backups/live-...> [--as-live]
+--as-live reproduces the live state instead (statuses as on the live site, no skipped items, theme 'source',
+private mode on, routes not changed) so go_live_private.py can be rehearsed locally."""
 import json, os, sys, uuid, urllib.error, urllib.request, http.cookiejar
 
 BASE = os.environ.get("GHOST_LOCAL", "http://localhost:2368")
@@ -36,6 +38,7 @@ def upload(path, field, filename, content, ctype):
 
 def main():
     theme_zip, routes, backup = sys.argv[1:4]
+    as_live = "--as-live" in sys.argv
     m = json.load(open(os.path.join(HERE, "migration_map.json")))
     if not call("GET", "/authentication/setup/")["setup"][0]["status"]:
         call("POST", "/authentication/setup/", {"setup": [{"name": "Musashi Ide", "email": EMAIL, "password": PW, "blogTitle": "33RD"}]})
@@ -43,7 +46,11 @@ def main():
 
     upload("/themes/upload/", "file", "thirtythird.zip", open(theme_zip, "rb").read(), "application/zip")
     call("PUT", "/themes/thirtythird/activate/")
-    upload("/settings/routes/yaml/", "routes", "routes.yaml", open(routes, "rb").read(), "text/yaml")
+    if as_live:
+        live_routes = os.path.join(HERE, "../../06_ARCHIVE/live-routes-20261213/routes.yaml")
+        upload("/settings/routes/yaml/", "routes", "routes.yaml", open(live_routes, "rb").read(), "text/yaml")
+    else:
+        upload("/settings/routes/yaml/", "routes", "routes.yaml", open(routes, "rb").read(), "text/yaml")
 
     s = m["site_settings"]
     settings = {"title": "33RD", "description": s["description"], "accent_color": s["accent_color"], "cover_image": "",
@@ -77,16 +84,18 @@ def main():
 
     for kind in ("posts", "pages"):
         for p in json.load(open(os.path.join(backup, f"{kind}.json")))[kind]:
-            if p["slug"] in m["skip_in_preview"]:
+            if p["slug"] in m["skip_in_preview"] and not as_live:
                 continue
             extra = m[kind].get(p["slug"], {})
-            item = {"title": p["title"], "slug": p["slug"], "status": "published", "visibility": p.get("visibility", "public"),
+            item = {"title": p["title"], "slug": p["slug"], "status": p["status"] if as_live else "published", "visibility": p.get("visibility", "public"),
                     "featured": extra.get("featured", False), "custom_excerpt": extra.get("custom_excerpt"),
                     "tags": [{"name": n} for n in extra.get("tags", [])]}
             fixes = m["page_corrections"].get(p["slug"])
             if fixes:
                 html = p["html"]
                 for f in fixes:
+                    if f["after"] in html:  # already applied on the live site
+                        continue
                     assert html.count(f["before"]) == 1, f"correction text not found in {p['slug']}"
                     html = html.replace(f["before"], f["after"])
                 item["html"] = html
@@ -94,7 +103,10 @@ def main():
             else:
                 item["lexical"] = p["lexical"]
                 call("POST", f"/{kind}/", {kind: [item]})
-    print("local preview rebuilt from", backup)
+    if as_live:
+        call("PUT", "/themes/source/activate/")
+        call("PUT", "/settings/", {"settings": [{"key": "is_private", "value": True}, {"key": "password", "value": "local-preview"}]})
+    print("local preview rebuilt from", backup, "(as live)" if as_live else "")
 
 if __name__ == "__main__":
     main()

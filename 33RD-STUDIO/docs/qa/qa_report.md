@@ -42,3 +42,13 @@ Local Ghost 6.83, loaded from the live backup (`local_preview_from_live.py`), wi
 - Meta description is missing on `/journal/`, the three posts, `/musashi-ide/`, `/welcome/` and tag pages, because the live drafts have no excerpts or meta descriptions. This is a content task.
 - Not tested: the live site with v0.2, Portal/Stripe, Safari and Firefox, the real cover image (storage.ghost.io is not reachable from this environment).
 Previews: `releases/preview/v0.2/`.
+
+## Theme v0.2.2 and go-live rehearsal: 2026-12-13
+- v0.2.2: Ghost's stock cover (static.ghost.org) is treated as no cover, so the hero shows the forest placeholder. Tested locally.
+- QA: 84 renders, 0 issues. 15 internal links, 0 broken. GScan compatible with Ghost 6.x.
+- Rehearsal on a local Ghost that reproduces the live state (statuses, theme `source`, private mode, default routes):
+  - `go_live_private.py --apply` stopped as designed while routes were missing. The integration token gets 403 on routes upload.
+  - After the routes upload (staff session) it published the listed items and activated the theme.
+  - Anonymous visitors were redirected to `/private/`. With the password, all 8 target URLs returned 200. `/33rd/` and `/about/` returned 404, because they were moved to draft.
+  - `--rollback` restored the statuses and the `source` theme. `/33rd/` and `/about/` returned 200 again.
+- Not tested: Portal (CDN blocked here), Safari, the real cover image, the live site after activation.
