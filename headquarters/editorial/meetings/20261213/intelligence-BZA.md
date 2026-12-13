@@ -1,0 +1,12 @@
+# BIZ ATLAS intelligence, 2026-12-13
+
+Method: web search only. No pages were opened, so every URL is a search-result lead (verified_reachable=false). Figures vary by outlet; confirm against filings before they enter the claim ledger. Avoided yesterday's topics (Tesla-SpaceX merger, capex tracker, Japan sovereign AI, TSE reform) except where a new event exists.
+
+1. Broadcom FQ4 (reported 2026-12-09): AI semiconductor revenue reportedly +245% y/y to $22.3B; FY2027 AI revenue outlook raised to $125B from $115B (per one outlet). Coverage also flags $50B in compute-lease guarantees. https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/ and https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL
+2. Adobe FQ4 (2026-12-09): revenue $6.87B (+11%), AI-first revenue above $450M, but FY2027 guidance reportedly below consensus; shares about -6% after hours versus Broadcom about +4%. https://fourweekmba.com/ai-broadcom-up-4-1-after-hours-adobe-down-6-a-10-point-gap/
+3. BOJ Tankan due Monday 2026-12-14, 08:50 JST. September large-manufacturer DI +24 (highest since 2018), firms forecast +21; Reuters Tankan fell to +23 in December. https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/ and https://www.boj.or.jp/en/statistics/tk/index.htm
+4. Oracle: last confirmed RPO $664B (Q1 FY27, 2026-09-10), free cash flow -$5B. No December report found; check date. https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
+5. SpaceX (first public-company report, 2026-08-04): about $7.8B revenue, loss over $500M, $18.4B capex; Musk holds 85.1% of voting power per filing. https://axios.com/2026/08/04/spacex-earnings-elon-musk and https://www.morningstar.com.au/stocks/spacexs-ipo-filing-big-spending-big-losses
+6. CooperCompanies FY2026: revenue $4.246B (+4%); Q1 FY27 guide below consensus yet shares rose about 2%. https://www.visionmonday.com/scene-and-heard/discover/article/coopercompanies-reports-q4-and-full-year-2026-financial-results-issues-first-quarter-2027-guidance-2/
+
+Gaps: no Japanese corporate news dated this week was found; no Dec 2026 Oracle result; no M&A data for December. Proposals lean on official statistics (BOJ, SEC filings) to limit the risk.
