@@ -1,0 +1,11 @@
+id,scope,item,category,unit,qty,unit_cost_usd,est_total_usd,status,authorization,source_or_note
+B-001,EP001 PoC,Runway Standard plan (1 month; 625 credits),generation,month,1,15.00,15.00,estimate,33-A-001,"Plan price and credit rates must be verified on runwayml.com/pricing before purchase; search on 2026-12-13 showed $12/mo billed annually, Gen-4 Turbo 5 credits/s, Gen-4 12 credits/s"
+B-002,EP001 PoC,Gen-4 Turbo generation for 33-second opening (21 s used x 4 = 84 s generated),generation,credits,420,0,0.00,estimate,33-A-001,Covered by B-001 credits (420 of 625); source: shot_list.csv rows marked PoC
+B-003,EP001,Experiment B: LLM number-preference API calls (3 models x 1000 short prompts),research,run,1,5.00,5.00,estimate,33-A-002,Upper bound; short prompts and one-number replies
+B-004,EP001,Runway exploration generation for remaining shots (1644 total credits minus 420 PoC),generation,credits,1224,0.01,12.24,estimate,33-A-003,"Requested only after PoC approval. One month of Runway Pro (~2,250 credits; price to verify) covers it; USD shown at API-equivalent rate"
+B-004b,EP001,Optional Gen-4 re-render of final selects (71 s of unique generated material x 1.5 attempts x 12 credits/s),generation,credits,1278,0.01,12.78,estimate,33-A-003,"Only if the PoC shows Turbo quality is insufficient; financial controller default is to skip"
+B-005,EP001,Voiceover recording,audio,episode,1,0.00,0.00,estimate,n/a,Assumes Musashi's existing microphone; if none: dynamic USB mic ~$100-250 (one-time; verify)
+B-006,Season,Music: original composition or licensed library,music,season,1,TBD,TBD,open,not requested,"Decide: commission, library subscription, or public domain. No purchase without authorization"
+B-007,Season,Typeface license for 33RD mark and on-screen text,design,license,1,TBD,0-TBD,open,not requested,Free commercial-license fonts (OFL) are an option at $0
+B-008,Season,Ghost hosting,distribution,month,12,TBD,TBD,open,existing,Existing account 33rd.ghost.io; plan tier not recorded here
+B-009,EP001,NYC location shooting (public spaces; phone or own camera),production,day,2,0.00,0.00,estimate,n/a,"Common understanding: NYC Mayor's Office of Media and Entertainment requires a permit when asserting exclusive use of public property or using vehicles or equipment beyond a handheld camera or tripod; verify current rules before shooting"
