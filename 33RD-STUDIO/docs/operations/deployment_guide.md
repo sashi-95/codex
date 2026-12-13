@@ -31,7 +31,8 @@ Settings > Labs > Routes > Upload `33RD-STUDIO/theme/routes.yaml`. Posts move to
 
 ## 5. Settings
 - Navigation: Journal `/journal/`, Films `/films/`, Society `/society/`, Private `/private/`, About `/about/`.
-- Design > Theme settings: Hero focus, Founder statement, Show Society (off until Stripe is ready), Show Private Sessions.
+- Design > Theme settings: hero kicker, byline, intro, current issue label, issue note, footer line, hero focus, Show Society, Show Private Sessions.
+- Content mapping before activation: `04_AUTOMATION/site/migration_map.json` (approval 33-A-010).
 - Brand: cover image = the white forest master (≥ 2400 px), accent colour #8A1824.
 - Code injection: remove old site-wide CSS from the earlier design after backing it up (it may fight the theme).
 

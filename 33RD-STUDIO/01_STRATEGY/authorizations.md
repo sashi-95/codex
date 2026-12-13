@@ -13,3 +13,5 @@ Only Musashi's explicit words in chat authorize an item. Claude records them her
 | 33-A-007 | Live Stripe payments / start billing | Stripe fees | not yet requested | not requested | — |
 | 33-A-008 | First newsletter send | 0 | not yet requested | not requested | — |
 | 33-A-009 | Calendly + Stripe for Private Sessions | plan cost TBD | not yet requested | not requested | — |
+| 33-A-010 | Apply `migration_map.json` on 33rd.ghost.io: site description, navigation, theme settings, tags, excerpts, featured flag, Society/Welcome page membership corrections. No publication; site stays private | $0 | pending | requested 2026-12-13 | — |
+| 33-A-011 | Live tiers: rename Free to Observer, reprice "33RD" ($5/$50) to Access $9/$99, add Society $33/$333. Stripe stays disconnected | $0 | pending | requested 2026-12-13 | — |

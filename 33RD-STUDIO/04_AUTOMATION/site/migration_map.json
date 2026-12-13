@@ -1,0 +1,62 @@
+{
+  "_about": "Content mapping from the founder's hand-built homepage (page '33rd', 2026-12-13) into Ghost data that theme thirtythird v0.2 reads. Applied to the LOCAL preview by local_preview_from_live.py. Applying it to 33rd.ghost.io needs founder approval (33-A-010). Copy is the founder's, word for word, except entries marked membership_correction (approved in the 2026-12-13 membership decision) and proposal (needs founder review).",
+  "site_settings": {
+    "description": "An independent label by Musashi Ide. New York.",
+    "accent_color": "#8A1824",
+    "navigation": [["Journal", "/journal/"], ["Collaborations", "/collaborations/"], ["Society", "/the-33rd-society/"], ["Private", "/private-sessions/"], ["About", "/musashi-ide/"]],
+    "secondary_navigation": [["Journal", "/journal/"], ["The 33RD Society", "/the-33rd-society/"], ["Collaborations", "/collaborations/"], ["Private sessions", "/private-sessions/"], ["About", "/musashi-ide/"]],
+    "_proposal": "description and navigation are proposals; the old description reads 'Independent research on AI, enterprise transformation, and intelligent systems.'"
+  },
+  "theme_settings": {
+    "hero_kicker": "Independent label / New York",
+    "hero_byline": "by Musashi Ide",
+    "hero_intro": "I run this label alone in New York. I write about artificial intelligence and belief. I make films about the things I keep seeing.",
+    "current_issue_label": "Issue 001",
+    "issue_note": "One walk. Three numbers. The same observations pass through a machine twice, first as a record and then as a poem.",
+    "footer_line": "Written, directed & run by Musashi Ide"
+  },
+  "tags": [
+    {"name": "Intelligence Brief", "slug": "intelligence-brief", "description": "I put one new AI capability to work each week. I keep the prompt, the output and the first sign of failure."},
+    {"name": "Consciousness & symbols", "slug": "consciousness-symbols", "description": "I trace a symbol through its documented history, then write about the part it plays in my own life."},
+    {"name": "Film studies", "slug": "film-studies", "description": "A red thread crosses a white forest. Twelve seconds before the film ends, the thread disappears. The eye keeps following it."},
+    {"name": "Symbolism", "slug": "symbolism", "description": ""}
+  ],
+  "posts": {
+    "the-weight-of-33": {"featured": true, "tags": ["Symbolism", "Consciousness & symbols"], "custom_excerpt": "A number appeared on a door. In the poem, it waited for me. A single verb gave the number an intention."},
+    "the-friday-promise": {"tags": ["Intelligence Brief"]},
+    "the-red-thread": {"tags": ["Film studies"]},
+    "the-ai-gave-the-right-answer-the-user-was-still-stuck": {"tags": ["Intelligence Brief"], "_proposal": "thread assignment is a proposal"}
+  },
+  "pages": {
+    "the-33rd-society": {"custom_excerpt": "Members choose the next experiment. I publish the result, including the failures."},
+    "collaborations": {"custom_excerpt": "I work with a small number of companies each year. I bring an idea and develop it until it can be tested. It becomes a film, an AI system or a way of seeing the problem from outside."},
+    "private-sessions": {"custom_excerpt": "I prepare and lead each session myself. We work on a single decision brief or film storyboard and test it against a second example."}
+  },
+  "skip_in_preview": ["33rd", "about", "coming-soon", "33rd-homepage-background-1921-x-819-keep-as-draft"],
+  "tiers": {
+    "free": {"name": "Observer", "description": "Public essays and films. Nothing is asked in return."},
+    "paid": [
+      {"name": "Access", "monthly_price": 900, "yearly_price": 9900, "currency": "usd", "description": "The weekly AI test, long-form essays and my creative notebook.",
+       "benefits": ["The Intelligence Brief, every week", "Long-form essays", "The creative notebook"]},
+      {"name": "Society", "monthly_price": 3300, "yearly_price": 33300, "currency": "usd", "description": "Everything in Access, with a monthly letter and a quarterly studio session. The first 33 Society members receive a permanent founding number.",
+       "benefits": ["Everything included in Access", "A personal letter each month", "A group studio session each quarter", "Early screenings", "Unreleased artwork", "Director's commentary", "A vote on selected future experiments"]}
+    ],
+    "_membership_correction": "Founding 33 is no longer a tier. Society has no seat limit. Live tier '33RD' ($5/$50) would be renamed/repriced only with approval; Stripe stays disconnected."
+  },
+  "page_corrections": {
+    "the-33rd-society": [
+      {"kind": "membership_correction",
+       "before": "<h2 id=\"founding-33\">Founding 33</h2><p><strong>US$33 monthly · US$333 annually · 33 seats</strong></p><p>The first thirty-three members form the Founding 33. When the seats are filled, this tier closes.</p><p>Founding members receive everything in Access, a permanent member number, one online session with me each month and a vote on the next experiment.</p><p>The opening session examines the verb that turns a coincidence into an omen.</p><p>Each year ends with an artwork made for the thirty-three. Names remain private unless a member requests a credit.</p>",
+       "after": "<h2 id=\"society\">Society</h2><p><strong>US$33 monthly · US$333 annually</strong></p><p>Everything in Access. A personal letter each month, a group studio session each quarter, early screenings, unreleased artwork, my commentary on each film and a vote on selected experiments.</p><p>The first studio session examines the verb that turns a coincidence into an omen.</p><p>Individual sessions are offered separately, as private sessions.</p><h2 id=\"founding-33\">Founding 33</h2><p>The first thirty-three Society members receive a founding number. Each number is permanent and is never given to anyone else. A founding member who leaves and later returns keeps the same number.</p><p>Names remain private unless a member requests a credit.</p>",
+       "_note": "Removed: seat limit, monthly one-to-one session, 'the tier closes', and the yearly artwork for the thirty-three (not in the approved benefit list; founder to confirm)."}
+    ],
+    "welcome": [
+      {"kind": "membership_correction",
+       "before": "<p><strong>Founding 33 · US$33 monthly · US$333 annually.</strong> Thirty-three seats. A permanent member number, one session with me each month and a vote on the next experiment. When the seats are filled, the tier closes.</p>",
+       "after": "<p><strong>Society · US$33 monthly · US$333 annually.</strong> A personal letter each month, a group studio session each quarter, early screenings and a vote on selected experiments. The first thirty-three Society members receive a permanent founding number.</p>"},
+      {"kind": "membership_correction",
+       "before": "<p>Accessは月9ドル、年99ドル。Founding 33は月33ドル、年333ドルで、33席が埋まった時点で募集を終えます。</p>",
+       "after": "<p>Accessは月9ドル、年99ドル。Societyは月33ドル、年333ドル。最初の33人のSociety会員には、生涯変わらない創設番号が付きます。</p>"}
+    ]
+  }
+}

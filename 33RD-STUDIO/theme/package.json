@@ -1,7 +1,7 @@
 {
   "name": "thirtythird",
   "description": "The theme for 33RD, an independent label by Musashi Ide.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "license": "UNLICENSED",
   "author": {
@@ -37,6 +37,33 @@
     },
     "card_assets": true,
     "custom": {
+      "hero_kicker": {
+        "type": "text",
+        "default": "Independent label / New York",
+        "group": "homepage"
+      },
+      "hero_byline": {
+        "type": "text",
+        "default": "by Musashi Ide",
+        "group": "homepage"
+      },
+      "hero_intro": {
+        "type": "text",
+        "default": "I run this label alone in New York. I write about artificial intelligence and belief. I make films about the things I keep seeing.",
+        "group": "homepage"
+      },
+      "current_issue_label": {
+        "type": "text",
+        "default": "Issue 001",
+        "group": "homepage",
+        "description": "Label for the featured (or latest) post, e.g. Issue 001."
+      },
+      "issue_note": {
+        "type": "text",
+        "default": "",
+        "group": "homepage",
+        "description": "Optional field note shown under the current issue."
+      },
       "hero_video_url": {
         "type": "text",
         "default": "",
@@ -54,10 +81,11 @@
         "group": "homepage",
         "description": "Which part of the cover image stays visible on narrow screens."
       },
-      "founder_statement": {
-        "type": "text",
-        "default": "I create what I believe deserves to exist.",
-        "group": "homepage"
+      "show_society": {
+        "type": "boolean",
+        "default": true,
+        "group": "homepage",
+        "description": "Show The 33RD Society section. Turn off until paid membership is ready."
       },
       "show_private_sessions": {
         "type": "boolean",
@@ -65,11 +93,9 @@
         "group": "homepage",
         "description": "Show the Private Sessions section on the homepage."
       },
-      "show_society": {
-        "type": "boolean",
-        "default": true,
-        "group": "homepage",
-        "description": "Show The 33RD Society section. Turn off until paid membership is ready."
+      "footer_line": {
+        "type": "text",
+        "default": "Written, directed & run by Musashi Ide"
       }
     }
   }

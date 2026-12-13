@@ -1,6 +1,6 @@
 {{!< default}}
-{{!-- The 33RD Society page. Select "Society" as the page template. Page body holds the long text;
-      tiers, prices and sign-up buttons come from Ghost's own membership settings. --}}
+{{!-- Applied automatically to the page with slug "the-33rd-society". The page body holds the text
+      (including Founding 33); tiers come from Ghost. --}}
 {{#post}}
 <article class="page page--society {{post_class}}">
     <header class="page__head">
@@ -11,4 +11,5 @@
     <div class="page__body gh-content">{{content}}</div>
 </article>
 {{/post}}
-{{#if @site.members_enabled}}{{> "society"}}{{/if}}
+{{!-- The page body already lists the tiers. The Ghost tier list (with sign-up links) appears only once paid enrollment is open. --}}
+{{#if @site.paid_members_enabled}}{{> "society" full=true}}{{/if}}

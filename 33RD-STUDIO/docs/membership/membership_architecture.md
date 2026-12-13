@@ -1,5 +1,28 @@
 # Membership architecture — The 33RD Society
-v1 · 2026-12-13 · Internal.
+v2 · 2026-12-13 · Internal.
+
+## 0. Founder decision, 2026-12-13 (supersedes §1 where they differ)
+| Tier | Price | Capacity |
+|---|---|---|
+| Observer | Free | — |
+| Access | US$9/month · US$99/year | — |
+| Society | US$33/month · US$333/year | no seat limit |
+
+- **Founding 33** is a historical distinction attached to the first 33 qualifying Society memberships. It is not a tier.
+  Each founding number is permanent and unique, is never reissued, and survives cancellation and rejoining
+  (within the privacy and retention policy). Active benefits require an active subscription.
+- **Society benefits:** everything in Access, a monthly personal letter, a quarterly group studio session, early screenings,
+  unreleased artwork, director's commentary, a vote on selected future experiments. No individual sessions,
+  no unlimited personal access, no guaranteed personal correspondence.
+- **Private Sessions:** US$3,000, 90 minutes, separate application and booking.
+- **Launch sequence:** public editorial launch, then Observer registration, Access, Society, Founding 33 allocation,
+  and finally retention and economic validation.
+- No SaaS-style pricing tables, no urgency, no artificial scarcity.
+- **Founding number mechanism:** Ghost has no member number field and themes cannot read member labels.
+  Founding numbers are allocated in order of the first qualifying Society payment. They are recorded in a private
+  registry (option A in §3: a manual sheet plus a Ghost member label `founding-NN`) until the webhook service (option B)
+  is built and tested. The theme does not show the number yet.
+- Implemented in theme v0.2 (`partials/society.hbs`, tiers read from Ghost) and `04_AUTOMATION/site/migration_map.json`.
 
 ## 1. Tiers
 | Tier | Price | Status | Why |

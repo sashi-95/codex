@@ -1,5 +1,21 @@
 # Information architecture
-v1 · 2026-12-13 · Implemented in `theme/` and `theme/routes.yaml`; verified on a local Ghost 6.83.
+v2 · 2026-12-13 · Implemented in theme v0.2; verified on a local Ghost 6.83 loaded with the live drafts.
+
+## v0.2 (supersedes the tables below where they differ)
+Follows the founder's live pages and the 2026-12-13 architecture decision.
+
+| URL | Source | Template |
+|---|---|---|
+| `/` | theme | `home.hbs`: hero (theme settings) · current issue (featured post) · three journal threads (tag descriptions) · film (if `#film`) · gallery (if `#gallery`) · Society (page excerpt + Ghost tiers) · Collaborations (page excerpt) · Private (page excerpt) |
+| `/journal/`, `/journal/{slug}/` | posts | `index.hbs`, `post.hbs` |
+| `/the-33rd-society/` | page | `page-the-33rd-society.hbs` (automatic by slug) |
+| `/collaborations/` | page | `page.hbs` |
+| `/private-sessions/` | page | `page-private-sessions.hbs` (automatic by slug) |
+| `/musashi-ide/` | page (About) | `page.hbs` |
+| `/welcome/` | page (after sign-up) | `page.hbs` |
+| `/33rd/` | the founder's hand-built homepage, kept as a backup page | `page.hbs` |
+
+Navigation: Journal · Collaborations · Society · Private · About. The founder's `/about/` default page is replaced by `/musashi-ide/`.
 
 ## Site map
 | URL | Source | Template | Shown in navigation | Launch state |

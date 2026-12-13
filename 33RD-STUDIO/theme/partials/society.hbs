@@ -1,39 +1,42 @@
-{{!-- The 33RD Society invitation. Prices come from Ghost tiers, never hard-coded. --}}
+{{!-- The 33RD Society. Title and introduction come from the page with slug "the-33rd-society";
+      tiers, prices, descriptions and benefits come from Ghost tiers. Nothing here is a price.
+      Sign-up links appear only when paid membership is enabled in Ghost (Stripe connected).
+      Pass full=true on the Society page itself to skip the heading. --}}
 <section class="society" aria-labelledby="society-title">
     <div class="society__inner">
-        <p class="eyebrow">The 33RD Society</p>
-        <h2 id="society-title" class="society__title">Some of my work belongs to the public.<br>Some of it remains here.</h2>
-        <div class="society__body">
-            <p>Membership supports the work directly. Members receive the weekly Intelligence Brief, essays that stay here, the studio diary, and the record of how each film is made.</p>
-            <p>Every experiment begins with my own curiosity. Every work carries my name.</p>
-        </div>
-        {{#get "tiers" filter="type:paid+active:true" limit="5" as |tiers|}}
-            {{#if tiers}}
-            <ul class="society__tiers">
-                {{#foreach tiers}}
-                <li class="tier">
-                    <p class="tier__name">{{name}}</p>
-                    {{#if description}}<p class="tier__desc">{{description}}</p>{{/if}}
-                    <p class="tier__price">{{price monthly_price currency=currency}} a month <span aria-hidden="true">&middot;</span> {{price yearly_price currency=currency}} a year</p>
-                    {{#if benefits}}
-                    <ul class="tier__benefits">{{#foreach benefits}}<li>{{this}}</li>{{/foreach}}</ul>
-                    {{/if}}
-                    {{#unless @member.paid}}
-                    <a class="quiet-button" href="#/portal/signup/{{id}}/monthly" data-portal="signup/{{id}}/monthly">Become a member</a>
-                    {{/unless}}
-                </li>
-                {{/foreach}}
-            </ul>
-            {{else}}
-            <p class="society__pending">Membership opens soon. Free subscribers receive selected essays and the first notice.</p>
-            {{/if}}
-        {{/get}}
-        {{#if @member.paid}}
-            {{> "member-card"}}
+        <p class="eyebrow">Membership{{#unless @site.paid_members_enabled}} <span aria-hidden="true">/</span> Preview{{/unless}}</p>
+        {{#unless full}}
+        {{#get "pages" filter="slug:the-33rd-society" limit="1" as |sp|}}
+            {{#foreach sp}}
+            <h2 id="society-title" class="society__title"><a href="{{url}}">{{title}}</a></h2>
+            <p class="society__intro">{{#if custom_excerpt}}{{custom_excerpt}}{{else}}{{excerpt words="30"}}{{/if}}</p>
+            {{/foreach}}
         {{else}}
-            {{#unless @member}}
-            <p class="society__free"><a href="#/portal/signup/free" data-portal="signup/free">Receive the free letters</a></p>
-            {{/unless}}
-        {{/if}}
+            <h2 id="society-title" class="society__title">The 33RD Society</h2>
+        {{/get}}
+        {{else}}
+            <h2 id="society-title" class="visually-hidden">Membership tiers</h2>
+        {{/unless}}
+        {{#get "tiers" filter="active:true" limit="5" as |tiers|}}
+        <ul class="society__tiers">
+            {{#foreach tiers}}
+            <li class="tier">
+                <h3 class="tier__name">{{name}}</h3>
+                <p class="tier__price">{{#match type "free"}}Free{{else}}{{price monthly_price currency=currency}} a month <span aria-hidden="true">&middot;</span> {{price yearly_price currency=currency}} a year{{/match}}</p>
+                {{#if description}}<p class="tier__desc">{{description}}</p>{{/if}}
+                {{#if benefits}}<ul class="tier__benefits">{{#foreach benefits}}<li>{{this}}</li>{{/foreach}}</ul>{{/if}}
+                {{#unless @member}}
+                    {{#match type "free"}}
+                    <a class="quiet-link" href="#/portal/signup/free" data-portal="signup/free">Join as {{name}}</a>
+                    {{else}}
+                    {{#if @site.paid_members_enabled}}<a class="quiet-link" href="#/portal/signup/{{id}}/monthly" data-portal="signup/{{id}}/monthly">Join {{name}}</a>{{/if}}
+                    {{/match}}
+                {{/unless}}
+            </li>
+            {{/foreach}}
+        </ul>
+        {{/get}}
+        {{#unless @site.paid_members_enabled}}<p class="society__status">Paid enrollment is closed for now.</p>{{/unless}}
+        {{#if full}}{{#if @member.paid}}{{> "member-card"}}{{/if}}{{/if}}
     </div>
 </section>

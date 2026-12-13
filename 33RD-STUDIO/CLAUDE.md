@@ -64,7 +64,9 @@ Site map and templates: `docs/architecture/information_architecture.md`.
 - Musashi's voice is never cloned or synthesized. Films in production are never presented as released.
 
 ## 11–14. Society, Founding 33, Objects, Private
-- Launch with the $33/month ($330/year) Member tier only. Higher tiers after demand and delivery capacity are proven.
+- Tiers (founder decision 2026-12-13): Observer free · Access $9/$99 · Society $33/$333, no seat limit.
+  Founding 33 = permanent number for the first 33 Society memberships, never reissued; not a tier.
+  Society has no individual sessions. Details: `docs/membership/membership_architecture.md` §0.
 - Never sell a benefit that is not implemented. Membership numbers and cards are offered only once the
   mechanism in `docs/membership/membership_architecture.md` is built and tested.
 - Never publish member personal data. Founding 33 recognition is opt-in only.

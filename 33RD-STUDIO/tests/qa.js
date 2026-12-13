@@ -6,7 +6,7 @@ if (!/^http:\/\/(localhost|127\.0\.0\.1)/.test(BASE)) throw new Error('local onl
 const OUT = path.join(__dirname, 'artifacts'); fs.mkdirSync(OUT, { recursive: true });
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const VIEWPORTS = { d1440: [1440, 900], d1920: [1920, 1080], t768: [768, 1024], t1024: [1024, 768], m375: [375, 812], m390: [390, 844], m430: [430, 932] };
-const PAGES = ['/', '/journal/', '/films/', '/films/the-weight-of-33/', '/journal/the-number-did-not-find-me/', '/journal/an-instrument/', '/society/', '/private/', '/about/', '/topic/symbolism/', '/no-such-page/'];
+const PAGES = ['/', '/journal/', '/journal/the-weight-of-33/', '/journal/the-friday-promise/', '/journal/the-red-thread/', '/the-33rd-society/', '/collaborations/', '/private-sessions/', '/musashi-ide/', '/welcome/', '/topic/intelligence-brief/', '/no-such-page/'];
 const BANNED = ['unlock your potential', 'join us today', "don't miss out", 'game changer', 'revolutionary', 'transform your life', 'limited time offer', 'act now', 'are you ready', 'discover the power of', "in today's fast-paced world", 'our team'];
 const ENV_HOSTS = /cdn\.jsdelivr\.net|unpkg\.com|fonts\.googleapis|gravatar|static\.ghost\.org/; // blocked in this sandbox, not theme defects
 
@@ -56,8 +56,11 @@ const ENV_HOSTS = /cdn\.jsdelivr\.net|unpkg\.com|fonts\.googleapis|gravatar|stat
   for (const u of links) { const r = await fetch(u, { redirect: 'manual' }); if (r.status >= 400) broken.push([u, r.status]); }
   report.checks.internalLinks = { checked: links.length, broken };
   // paywall: anonymous visitor must not see paid body
-  const pw = await (await fetch(BASE + '/journal/intelligence-brief-001/')).text();
-  report.checks.paywall = { paidBodyExposed: pw.includes('Preview fixture for local layout testing') };
+  // (no paid-visibility post exists in the current live content; check runs only when PAYWALL_URL and PAYWALL_TEXT are set)
+  if (process.env.PAYWALL_URL) {
+    const pw = await (await fetch(BASE + process.env.PAYWALL_URL)).text();
+    report.checks.paywall = { url: process.env.PAYWALL_URL, paidBodyExposed: pw.includes(process.env.PAYWALL_TEXT) };
+  } else report.checks.paywall = 'not applicable: no paid post in content';
   // keyboard and mobile navigation
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }); const p = await ctx.newPage();
   await p.goto(BASE + '/');
