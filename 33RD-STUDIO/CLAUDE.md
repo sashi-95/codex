@@ -77,8 +77,10 @@ Details: `docs/membership/`, `docs/commerce/`.
 - Site: https://33rd.ghost.io (Admin /ghost/). Previous drafts exist there (homepage, About, Society,
   Private, The Weight of 33, The Friday Promise, The Red Thread). **Check the live state before any change;
   never overwrite existing work from stale assumptions.**
-- This cloud environment cannot reach 33rd.ghost.io (network policy). Live work happens from the
-  founder's computer, or after the host is allowed.
+- Plan: Ghost(Pro) Publisher (founder, 2026-12-13): custom theme upload and custom integrations available.
+  Cloud environment "codex" allows 33rd.ghost.io (2026-12-13). The site is in private (password) mode.
+- Read-only audit + JSON backup: `04_AUTOMATION/site/live_audit.py`. Integration keys get 403 on theme
+  listing and full DB export; the full .json export is made by the founder in Admin (Settings → Advanced).
 - Theme source: `theme/` (Handlebars, CSS, minimal JS). Validate with `npx gscan theme`. Release zips in `releases/`.
 - Credentials (Admin API key, Stripe, Calendly) only in environment variables or a git-ignored `.env`. Never in code or git.
 - Deploy and rollback: `docs/operations/deployment_guide.md`, `rollback_guide.md`, `backup_procedure.md`.
