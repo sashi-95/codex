@@ -36,6 +36,20 @@ entries:
   category: data_journalism
   status: selected-awaiting-founder
   target_date: '2026-12-15'
+- meeting_id: EB-20261213
+  topic_id: BZA-20261213-03
+  brand: BZA
+  title: 'Tankan Monday: Reading Japan Inc.''s Mood in Real Time'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-16'
+- meeting_id: EB-20261213
+  topic_id: BZA-20261213-06
+  brand: BZA
+  title: 'The Backlog Board: Contracted Revenue Across AI Infrastructure'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-16'
 scheduled_tasks:
 - id: trig_01VaxmKjh3ga3yrziBaG8jzx
   name: Daily Editorial Board meeting (06:00 ET block)
