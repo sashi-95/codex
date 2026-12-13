@@ -1,0 +1,139 @@
+{{!< default}}
+{{!-- 33RD homepage. Sections appear only when they have something real to show. --}}
+
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero__media">
+        {{#if @custom.hero_video_url}}
+            <video class="hero__video" data-hero-video muted loop playsinline preload="metadata"
+                   poster="{{#if @site.cover_image}}{{img_url @site.cover_image size="xl"}}{{else}}{{asset "images/placeholder-forest.svg"}}{{/if}}">
+                <source src="{{@custom.hero_video_url}}" type="video/mp4">
+            </video>
+        {{else}}
+            {{#if @site.cover_image}}
+            <img class="hero__image"
+                 srcset="{{img_url @site.cover_image size="m"}} 960w, {{img_url @site.cover_image size="l"}} 1600w, {{img_url @site.cover_image size="xl"}} 2400w"
+                 sizes="100vw" src="{{img_url @site.cover_image size="xl"}}" alt="" fetchpriority="high">
+            {{else}}
+            <img class="hero__image" src="{{asset "images/placeholder-forest.svg"}}" alt="" fetchpriority="high">
+            {{/if}}
+        {{/if}}
+    </div>
+    <div class="hero__text">
+        <h1 id="hero-title" class="hero__title">33RD</h1>
+        <p class="hero__label">An Independent Label by Musashi Ide.</p>
+        <p class="hero__themes"><span>Artificial Intelligence.</span> <span>Consciousness.</span> <span>Art.</span> <span>The Unknown.</span></p>
+        <p class="hero__place">New York.</p>
+    </div>
+</section>
+
+<section class="statement" aria-label="Founder statement">
+    <blockquote class="statement__quote">
+        <p>{{@custom.founder_statement}}</p>
+    </blockquote>
+    <div class="statement__body">
+        <p>I run 33RD alone. I research, write and direct every work here. Artificial intelligence is one of my instruments. The decisions, the ideas and the responsibility are mine.</p>
+        <p class="statement__sign">Musashi Ide</p>
+    </div>
+</section>
+
+{{#get "posts" include="tags" filter="tag:hash-film" limit="1" order="published_at desc" as |films|}}
+{{#if films}}
+<section class="featured-film" aria-labelledby="film-title">
+    {{#foreach films}}
+    <a class="featured-film__link" href="{{url}}">
+        <figure class="featured-film__media">
+            {{#if feature_image}}
+            <img srcset="{{img_url feature_image size="l"}} 1600w, {{img_url feature_image size="xl"}} 2400w" sizes="100vw"
+                 src="{{img_url feature_image size="xl"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}" loading="lazy">
+            {{else}}
+            <img src="{{asset "images/placeholder-forest.svg"}}" alt="" loading="lazy">
+            {{/if}}
+        </figure>
+        <div class="featured-film__text">
+            <p class="eyebrow">33RD Films{{#has tag="#in-production"}} <span aria-hidden="true">&middot;</span> In production{{/has}}</p>
+            <h2 id="film-title" class="featured-film__title">{{title}}</h2>
+            {{#if custom_excerpt}}<p class="featured-film__excerpt">{{custom_excerpt}}</p>{{/if}}
+            <p class="featured-film__credit">Directed by Musashi Ide</p>
+        </div>
+    </a>
+    {{/foreach}}
+</section>
+{{/if}}
+{{/get}}
+
+{{#get "posts" include="tags" filter="tag:-hash-film+tag:-hash-gallery+tag:-intelligence-brief" limit="4" order="published_at desc" as |journal|}}
+{{#if journal}}
+<section class="journal-selection" aria-labelledby="journal-title">
+    <header class="section-head">
+        <h2 id="journal-title" class="section-head__title">Journal</h2>
+        <a class="section-head__more" href="{{@site.url}}/journal/">All entries</a>
+    </header>
+    <div class="journal-selection__grid">
+        {{#foreach journal}}
+            {{#if @first}}
+                {{> "entry" size="lead"}}
+            {{else}}
+                {{> "entry" size="row"}}
+            {{/if}}
+        {{/foreach}}
+    </div>
+</section>
+{{/if}}
+{{/get}}
+
+{{#get "posts" include="tags" filter="tag:intelligence-brief" limit="3" order="published_at desc" as |briefs|}}
+{{#if briefs}}
+<section class="brief" aria-labelledby="brief-title">
+    <div class="brief__intro">
+        <p class="eyebrow">Weekly</p>
+        <h2 id="brief-title" class="brief__title">Intelligence Brief</h2>
+        <p>What I tested in artificial intelligence this week, what held up, and what did not.</p>
+    </div>
+    <ol class="brief__list">
+        {{#foreach briefs}}
+        <li><a href="{{url}}"><span class="brief__date">{{date format="D MMM YYYY"}}</span> <span class="brief__name">{{title}}</span></a></li>
+        {{/foreach}}
+    </ol>
+</section>
+{{/if}}
+{{/get}}
+
+{{#get "posts" include="tags" filter="tag:hash-gallery" limit="5" order="published_at desc" as |works|}}
+{{#if works}}
+<section class="gallery-strip" aria-labelledby="gallery-title">
+    <header class="section-head">
+        <h2 id="gallery-title" class="section-head__title">Gallery</h2>
+        <a class="section-head__more" href="{{@site.url}}/gallery/">All works</a>
+    </header>
+    <div class="gallery-strip__row">
+        {{#foreach works}}
+        <a class="work" href="{{url}}">
+            {{#if feature_image}}<img src="{{img_url feature_image size="m"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}" loading="lazy">{{/if}}
+            <span class="work__title">{{title}}</span>
+        </a>
+        {{/foreach}}
+    </div>
+</section>
+{{/if}}
+{{/get}}
+
+{{#if @custom.show_society}}
+    {{#if @site.members_enabled}}
+        {{> "society"}}
+    {{/if}}
+{{/if}}
+
+{{#if @custom.show_private_sessions}}
+<section class="private-teaser" aria-labelledby="private-title">
+    <p class="eyebrow">33RD Private</p>
+    <h2 id="private-title" class="private-teaser__title">When you book a session with 33RD,<br>you work directly with me.</h2>
+    <p class="private-teaser__body">Ninety minutes, online, in English or Japanese. By request.</p>
+    <a class="quiet-link" href="{{@site.url}}/private/">Private Sessions</a>
+</section>
+{{/if}}
+
+<section class="about-teaser" aria-labelledby="about-title">
+    <h2 id="about-title" class="about-teaser__title">Musashi Ide</h2>
+    <p>Writer and director. New York. I make films, essays and experiments about artificial intelligence and the human mind, and I publish them here.</p>
+    <a class="quiet-link" href="{{@site.url}}/about/">About</a>
+</section>

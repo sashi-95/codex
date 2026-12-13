@@ -1,0 +1,14 @@
+{{!< default}}
+{{!-- The 33RD Society page. Select "Society" as the page template. Page body holds the long text;
+      tiers, prices and sign-up buttons come from Ghost's own membership settings. --}}
+{{#post}}
+<article class="page page--society {{post_class}}">
+    <header class="page__head">
+        <p class="eyebrow">Membership</p>
+        <h1 class="page__title">{{title}}</h1>
+        {{#if custom_excerpt}}<p class="page__dek">{{custom_excerpt}}</p>{{/if}}
+    </header>
+    <div class="page__body gh-content">{{content}}</div>
+</article>
+{{/post}}
+{{#if @site.members_enabled}}{{> "society"}}{{/if}}

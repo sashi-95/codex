@@ -1,5 +1,7 @@
 # Writing style — Musashi's voice
 
+> For site, newsletter and social copy, `editorial_guidelines.md` takes precedence (it adds: no emoji, no "we", no colon-led explanations, extended banned list). This file governs film narration.
+
 ## Hard rules for published copy
 - **No question marks.** Turn questions into statements of inquiry: "I wanted to know why" instead of "Why…?"
 - Avoid exclamation marks.

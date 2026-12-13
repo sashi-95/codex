@@ -1,4 +1,6 @@
-# Visual identity
+# Visual identity (films)
+
+> The website and membership palette (Ivory #F8F7F4, Carbon #111111, Deep Crimson #8A1824 …) is defined in `brand_guidelines.md`. The palette below is for film frames.
 
 ## Palette
 | Role | Color | Hex (starting point) |

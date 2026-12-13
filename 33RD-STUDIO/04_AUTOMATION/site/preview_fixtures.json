@@ -1,0 +1,121 @@
+{
+ "tiers": [
+  {
+   "name": "Member",
+   "description": "The full archive and the weekly brief.",
+   "type": "paid",
+   "active": true,
+   "visibility": "public",
+   "monthly_price": 3300,
+   "yearly_price": 33000,
+   "currency": "usd",
+   "benefits": [
+    "The weekly Intelligence Brief",
+    "Essays that stay here",
+    "Studio Diary",
+    "Behind the Creation for every film",
+    "Members-only comments",
+    "A digital membership card"
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "title": "The Weight of 33",
+   "slug": "the-weight-of-33",
+   "status": "published",
+   "custom_template": "custom-film",
+   "tags": [
+    {
+     "name": "Symbolism"
+    },
+    {
+     "name": "#film"
+    },
+    {
+     "name": "#in-production"
+    }
+   ],
+   "custom_excerpt": "A number begins to follow a person. This film follows it back, through scripture, anatomy, Freemasonry and physics, and then asks a machine what it sees.",
+   "html": "<h2>Director's note</h2><p>This is the first film of Season 01. It is in production and has not been released.</p><p>The film does not argue that thirty-three is sacred, and it does not mock anyone who feels that it is. It looks at how attention gives a number its weight, and at what happens when machines learn from that attention.</p><h2>Behind the creation</h2><p>The opening lasts exactly thirty-three seconds. The inner world of the film, a white forest crossed by threads, is made with AI tools. Every image of New York is filmed in New York.</p><p>Planned running time is thirteen minutes. Every factual claim in the film is listed with its source in the members' edition of this page when the film is released.</p>"
+  },
+  {
+   "title": "The Number Did Not Find Me",
+   "slug": "the-number-did-not-find-me",
+   "status": "published",
+   "tags": [
+    {
+     "name": "Symbolism"
+    },
+    {
+     "name": "AI Experiments"
+    }
+   ],
+   "custom_excerpt": "A free experiment on coincidence, with the code to repeat it.",
+   "html": "<p>Some people begin to see one number everywhere. On a clock. On a receipt. On the side of a train.</p><p>I wanted to know how often an ordinary number can be read as thirty-three, if I allow myself a few common ways of reading it. Two digits side by side. The sum of the digits. The sum of the parts. The difference between them. A pair read backwards.</p><p>Across three hundred thousand random dates, clock times and four-digit numbers, six such rules turn about six percent of numbers into thirty-three. Six percent sounds small. A person who glances at fifty numbers in a day has about a ninety-six percent chance of meeting thirty-three at least once.</p><p>Thirty-two appeared more often than thirty-three in every set. The number did not find me. My rules found it.</p><h2>Method</h2><p>The script uses a fixed seed and the Python standard library. The rules are a choice, and different rules give different numbers. That is the point of the experiment.</p>"
+  },
+  {
+   "title": "An Instrument",
+   "slug": "an-instrument",
+   "status": "published",
+   "tags": [
+    {
+     "name": "Creation"
+    }
+   ],
+   "custom_excerpt": "How artificial intelligence enters the work, and where it stops.",
+   "html": "<p>I use artificial intelligence the way a photographer uses a lens. It changes what I can see and how quickly I can work.</p><p>It helps me search, test, draft code and make images. It does not decide what a film is about, which sentence stays, or what I believe.</p><p>When an image is made with AI tools, I say so. When something is my interpretation, I say that too.</p>"
+  },
+  {
+   "title": "The Red Thread",
+   "slug": "the-red-thread",
+   "status": "published",
+   "tags": [
+    {
+     "name": "Symbolism"
+    }
+   ],
+   "custom_excerpt": "An old story about connection, and why it still holds.",
+   "html": "<p>In a story recorded in China during the Tang dynasty, an old man reading by moonlight carries a bag of red cord. He ties the ankles of two people who are meant to meet, and no distance can undo the knot.</p><p>In Japan the thread moved to the little finger. The story is a tradition, not a record. It still describes something I recognise in my own work. A connection is often visible only after it has held.</p>"
+  },
+  {
+   "title": "Intelligence Brief 001",
+   "slug": "intelligence-brief-001",
+   "status": "published",
+   "visibility": "paid",
+   "tags": [
+    {
+     "name": "Intelligence Brief",
+     "slug": "intelligence-brief"
+    }
+   ],
+   "custom_excerpt": "Preview fixture.",
+   "html": "<p>Preview fixture for local layout testing. The first brief is written by Musashi Ide.</p>"
+  }
+ ],
+ "pages": [
+  {
+   "title": "About",
+   "slug": "about",
+   "status": "published",
+   "html": "<p>I am Musashi Ide. I live and work in New York.</p><p>33RD is my independent label. I research, write and direct everything published here. I use artificial intelligence as an instrument, in research, in code and in image-making. The ideas, the decisions and the responsibility remain mine.</p><p>The work moves between artificial intelligence, consciousness, symbolism and the unknown. I keep a line between what is documented, what is tradition, what is my interpretation and what is art, and I mark it.</p><p>I run 33RD alone.</p><p>[MUSASHI: two to four sentences of background, only what you choose to share. Remove this line before publishing.]</p>",
+   "custom_excerpt": "Musashi Ide, writer and director, New York. 33RD is his independent label."
+  },
+  {
+   "title": "The 33RD Society",
+   "slug": "society",
+   "status": "published",
+   "custom_template": "custom-society",
+   "custom_excerpt": "The membership of 33RD.",
+   "html": "<p>The 33RD Society exists so that the work can continue on its own terms. Membership is support for one person's practice, and a place to follow it closely.</p><h2>What members receive</h2><ul><li>The Intelligence Brief, a weekly letter on artificial intelligence in practice</li><li>Essays that are published only here</li><li>The Studio Diary</li><li>Behind the Creation, the record of how each film is made</li><li>Comments on every entry</li><li>A digital membership card</li></ul><h2>How it works</h2><p>Membership is billed monthly or yearly. You can cancel from your account at any time, and you keep access until the end of the period you paid for.</p><p>Your name and email address are never published. Every member receives the same work, whatever they pay.</p>"
+  },
+  {
+   "title": "Private Sessions",
+   "slug": "private",
+   "status": "published",
+   "custom_template": "custom-private",
+   "custom_excerpt": "When you book a session with 33RD, you work directly with me.",
+   "html": "<p>A private session is ninety minutes with me, online, in English or Japanese. Sessions take place on Saturdays and Sundays.</p><p>I prepare each session myself from what you send me in advance, and I stay with the same work afterwards in a written follow-up.</p><h2>What a session can cover</h2><ul><li>How artificial intelligence fits your work, your company or your household</li><li>A personal AI workflow, built with you during the session</li><li>Creative direction for AI images and film</li><li>Instructions and templates you keep and reuse</li></ul><h2>What it is not</h2><p>It is not legal, financial or medical advice, and it is not ongoing support.</p><h2>How to request a session</h2><ol><li>Send a short request describing what you want to work on.</li><li>I read every request personally.</li><li>If the session is a good fit, I send a private booking link.</li><li>Payment confirms the date.</li><li>The session takes place online.</li><li>You receive a written follow-up.</li></ol><p>The fee is $3,000 per session.</p><p><a href=\"mailto:private@33rd.example\">Request a session</a></p>"
+  }
+ ]
+}

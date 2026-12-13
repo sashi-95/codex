@@ -1,4 +1,4 @@
-# 33RD — Independent AI Film Studio
+# 33RD — An Independent Label by Musashi Ide
 
 Cinematic English-language essays on artificial intelligence, consciousness, symbolism,
 spirituality, philosophy and human psychology. Founded and operated by Musashi Ide, New York City.
@@ -15,6 +15,11 @@ Published on YouTube; long-form companion essays on Ghost.
 | `05_ANALYTICS/` | YouTube, Ghost, revenue |
 | `06_ARCHIVE/` | Retired material |
 | `07_TEMPLATES/` | 17 reusable templates, one per production document |
+| `docs/` | Site architecture, membership, commerce, strategy (roadmap, KPI), operations (deploy, rollback, backup), QA |
+| `theme/` | Ghost theme `thirtythird` (Handlebars, CSS, minimal JS) and `routes.yaml` |
+| `tests/` | Playwright + axe QA suite for the theme (`node qa.js` against a local Ghost) |
+| `backups/` | Note only; live backups stay outside git |
+| `releases/` | Theme zips and review screenshots |
 
 ## Episode stage folders
 `01_concept` · `02_research` · `03_sources` · `04_script` · `05_storyboard` · `06_shot_list` ·

@@ -7,3 +7,9 @@ Only Musashi's explicit words in chat authorize an item. Claude records them her
 | 33-A-001 | EP001 proof of concept: Runway generation for the 33-second opening (≈60–90 s generated, Gen-4 Turbo) on one month of the Standard plan | 15 (monthly plan; verify current price) | 2026-12-13 | pending | — |
 | 33-A-002 | EP001 Experiment B: language-model number test, 3 models × 1,000 prompts via paid APIs | ≤ 5 (estimate) | 2026-12-13 | pending | — |
 | 33-A-003 | EP001 full generation (after PoC approval) — see shot list total | see `02_PRODUCTION/EP001_The_Weight_of_33/06_shot_list/shot_list.csv` | not yet requested | not requested | — |
+| 33-A-004 | Activate theme `thirtythird-0.1.0` on 33rd.ghost.io (site private) and upload routes.yaml | 0 | 2026-12-13 | pending (needs live audit + backup first) | — |
+| 33-A-005 | Connect Stripe in test mode and create the Member tier ($33/$330) | 0 | 2026-12-13 | pending | — |
+| 33-A-006 | Public launch: turn off private mode | 0 | not yet requested | not requested | — |
+| 33-A-007 | Live Stripe payments / start billing | Stripe fees | not yet requested | not requested | — |
+| 33-A-008 | First newsletter send | 0 | not yet requested | not requested | — |
+| 33-A-009 | Calendly + Stripe for Private Sessions | plan cost TBD | not yet requested | not requested | — |

@@ -1,0 +1,7 @@
+{
+  "name": "33rd-site-tests",
+  "private": true,
+  "description": "Rendering, accessibility and copy checks for the 33RD theme against a local Ghost.",
+  "scripts": { "qa": "node qa.js" },
+  "devDependencies": { "axe-core": "^4.10.0" }
+}

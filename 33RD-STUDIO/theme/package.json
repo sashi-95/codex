@@ -1,0 +1,76 @@
+{
+  "name": "thirtythird",
+  "description": "The theme for 33RD, an independent label by Musashi Ide.",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": {
+    "name": "Musashi Ide",
+    "url": "https://33rd.ghost.io",
+    "email": "contact@33rd.example"
+  },
+  "engines": {
+    "ghost": ">=5.0.0"
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "scripts": {
+    "zip": "mkdir -p ../releases && zip -r ../releases/thirtythird-$npm_package_version.zip . -x 'node_modules/*' -x '.*'",
+    "test": "npx gscan ."
+  },
+  "config": {
+    "posts_per_page": 12,
+    "image_sizes": {
+      "s": {
+        "width": 480
+      },
+      "m": {
+        "width": 960
+      },
+      "l": {
+        "width": 1600
+      },
+      "xl": {
+        "width": 2400
+      }
+    },
+    "card_assets": true,
+    "custom": {
+      "hero_video_url": {
+        "type": "text",
+        "default": "",
+        "group": "homepage",
+        "description": "Optional. Direct URL to the 33-second opening film (MP4). Leave empty to show the cover image."
+      },
+      "hero_focus": {
+        "type": "select",
+        "options": [
+          "center",
+          "left",
+          "right"
+        ],
+        "default": "center",
+        "group": "homepage",
+        "description": "Which part of the cover image stays visible on narrow screens."
+      },
+      "founder_statement": {
+        "type": "text",
+        "default": "I create what I believe deserves to exist.",
+        "group": "homepage"
+      },
+      "show_private_sessions": {
+        "type": "boolean",
+        "default": true,
+        "group": "homepage",
+        "description": "Show the Private Sessions section on the homepage."
+      },
+      "show_society": {
+        "type": "boolean",
+        "default": true,
+        "group": "homepage",
+        "description": "Show The 33RD Society section. Turn off until paid membership is ready."
+      }
+    }
+  }
+}

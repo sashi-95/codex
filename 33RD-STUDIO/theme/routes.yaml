@@ -1,0 +1,23 @@
+# 33RD routes. Upload in Ghost Admin: Settings > Labs > Routes. Keep a copy of the
+# previous routes.yaml before uploading (see docs/operations/rollback_guide.md).
+routes:
+  /:
+    template: home
+
+collections:
+  /journal/:
+    permalink: /journal/{slug}/
+    template: index
+    filter: tag:-hash-film+tag:-hash-gallery
+  /films/:
+    permalink: /films/{slug}/
+    template: films
+    filter: tag:hash-film
+  /gallery/:
+    permalink: /gallery/{slug}/
+    template: gallery
+    filter: tag:hash-gallery
+
+taxonomies:
+  tag: /topic/{slug}/
+  author: /author/{slug}/

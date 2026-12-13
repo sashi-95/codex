@@ -1,0 +1,39 @@
+{{!-- The 33RD Society invitation. Prices come from Ghost tiers, never hard-coded. --}}
+<section class="society" aria-labelledby="society-title">
+    <div class="society__inner">
+        <p class="eyebrow">The 33RD Society</p>
+        <h2 id="society-title" class="society__title">Some of my work belongs to the public.<br>Some of it remains here.</h2>
+        <div class="society__body">
+            <p>Membership supports the work directly. Members receive the weekly Intelligence Brief, essays that stay here, the studio diary, and the record of how each film is made.</p>
+            <p>Every experiment begins with my own curiosity. Every work carries my name.</p>
+        </div>
+        {{#get "tiers" filter="type:paid+active:true" limit="5" as |tiers|}}
+            {{#if tiers}}
+            <ul class="society__tiers">
+                {{#foreach tiers}}
+                <li class="tier">
+                    <p class="tier__name">{{name}}</p>
+                    {{#if description}}<p class="tier__desc">{{description}}</p>{{/if}}
+                    <p class="tier__price">{{price monthly_price currency=currency}} a month <span aria-hidden="true">&middot;</span> {{price yearly_price currency=currency}} a year</p>
+                    {{#if benefits}}
+                    <ul class="tier__benefits">{{#foreach benefits}}<li>{{this}}</li>{{/foreach}}</ul>
+                    {{/if}}
+                    {{#unless @member.paid}}
+                    <a class="quiet-button" href="#/portal/signup/{{id}}/monthly" data-portal="signup/{{id}}/monthly">Become a member</a>
+                    {{/unless}}
+                </li>
+                {{/foreach}}
+            </ul>
+            {{else}}
+            <p class="society__pending">Membership opens soon. Free subscribers receive selected essays and the first notice.</p>
+            {{/if}}
+        {{/get}}
+        {{#if @member.paid}}
+            {{> "member-card"}}
+        {{else}}
+            {{#unless @member}}
+            <p class="society__free"><a href="#/portal/signup/free" data-portal="signup/free">Receive the free letters</a></p>
+            {{/unless}}
+        {{/if}}
+    </div>
+</section>

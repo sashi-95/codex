@@ -1,0 +1,5 @@
+<nav class="pagination" aria-label="Pagination">
+    {{#if prev}}<a class="pagination__prev" href="{{page_url prev}}">Newer</a>{{/if}}
+    <span class="pagination__count">Page {{page}} of {{pages}}</span>
+    {{#if next}}<a class="pagination__next" href="{{page_url next}}">Older</a>{{/if}}
+</nav>
