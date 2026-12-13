@@ -42,6 +42,37 @@ It was not changed.
    until this is decided, or the hand-built page stops being the homepage.
 6. The `about` page still shows Ghost's default text and is published (behind the site password).
 
-## Pass 2: admin side (pending Admin API key)
-`04_AUTOMATION/site/live_audit.py` will capture drafts (the seven known drafts), settings, newsletters, offers and member count.
-The full .json export is made by the founder in Admin (Settings → Advanced → Import/Export) and kept on their computer.
+## Pass 2: admin side (2026-12-13 22:54Z, Admin API integration "33RD Studio", read only)
+Raw JSON: `backups/live-20261213T225424Z/` (git-ignored). Integration keys get 403 on `/themes/` and `/db/`.
+The full .json export still has to be made by the founder in Admin (Settings → Advanced → Import/Export).
+
+| Setting | Value |
+|---|---|
+| Active theme | `source` (Ghost default). The `33rd` page hides Source's header/footer with CSS inside an HTML card (`body:has(#label33)`) |
+| Private mode | on |
+| Stripe | not connected · paid members disabled · Portal plans: free only, Portal button off |
+| Members | 0 · signup open to all · support address `noreply` |
+| Newsletter | "33RD", active, no sender email set |
+| Offers | 0 · comments: all members · default visibility public |
+
+| Type | Slug | Status | Words | Note |
+|---|---|---|---|---|
+| page | `33rd` | published | 456 | Hand-built homepage (see pass 1) |
+| page | `about` | published | 154 | Ghost default text. Superseded by `musashi-ide` |
+| page | `musashi-ide` | draft | 143 | Founder's About |
+| page | `the-33rd-society` | draft | 180 | Observer free · Access US$9 · Founding 33. Enrollment closed |
+| page | `collaborations` | draft | 195 | "33RD ×", by inquiry |
+| page | `private-sessions` | draft | 150 | US$3,000 · 90 min · weekends online · EN/JA |
+| page | `welcome` | draft | 154 | Post-signup welcome |
+| post | `the-weight-of-33` | draft | 310 | Field Notes 001 |
+| post | `the-friday-promise` | draft | 208 | Intelligence Brief 001 |
+| post | `the-red-thread` | draft | 174 | Film Study 001, storyboard |
+| post | `the-ai-gave-the-right-answer-the-user-was-still-stuck` | draft | 423 | Essay |
+| post | `coming-soon` | draft | 25 | Ghost default feature image |
+| post | `33rd-homepage-background-1921-x-819-keep-as-draft` | draft | 0 | Holds the homepage background image (1921×819) |
+
+### Consequences for the theme (not yet applied)
+- The live drafts are the founder's current copy. The repository's preview fixtures are only stand-ins and are never pushed to the live site.
+- Navigation intent: Journal · Collaborations · Society · Private · About (`/musashi-ide/`).
+- Nothing is purchasable: Stripe is not connected. Pricing and the Ghost tier ($5/$50) must be decided before Stripe is connected.
+- The theme `thirtythird` has not been uploaded. It will first be adapted to this structure, then uploaded. Activation needs approval 33-A-004.
