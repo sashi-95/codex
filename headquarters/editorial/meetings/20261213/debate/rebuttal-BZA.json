@@ -1,0 +1,102 @@
+[
+  {
+    "topic_id": "BZA-20261213-01",
+    "response": "revise",
+    "revised_thesis": "Broadcom's fiscal Q4 results, taken from its 8-K and call transcript, show AI semiconductor revenue growing strongly with a raised outlook. Custom accelerators (XPUs) are a large share of that AI revenue, and what this means for demand mix is analysis, labeled as such. The $50B lease guarantee is dropped and not used in the title, hook or thesis.",
+    "accepted_fixes": [
+      "Drop the $50B lease guarantee from the title, hook and thesis. It rests on a single Stocktwits page and is unconfirmed; it returns only if found in the 8-K, 10-K or call transcript, and then labeled by its source.",
+      "Anchor every figure (AI revenue growth, total revenue, FY2027 AI outlook, XPU share) to the Broadcom 8-K and call transcript, and enter each in the claim ledger before production.",
+      "Label 'financing risk moves to suppliers' and 'demand shifting to custom accelerators' as hypothesis or analysis, not finding.",
+      "Add a not-investment-advice line in both JA and EN.",
+      "Verify source URLs as reachable before use; replace any unreachable one with the primary filing.",
+      "Run Broadcom and Adobe as one coordinated earnings-reaction item together with BZA-20261213-02 and BZA-14, not as separate productions."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261213-02",
+    "response": "revise",
+    "revised_thesis": "Adobe's results and guidance, as stated in its own release and call, and how the stock moved at the regular-session close. Whether investors are pricing AI disruption to software seats is an analyst hypothesis, attributed to a named source, not a finding.",
+    "accepted_fixes": [
+      "Source all Adobe figures (growth, AI-first revenue, guidance) from Adobe's earnings release, 8-K and call; drop FourWeekMBA and Journal Arta as sources.",
+      "Cite consensus only as attributed to a named outlet or vendor, with the vendor named.",
+      "Phrase the AI-disruption-to-seats idea as an analyst view with a named source, or as labeled hypothesis; retitle so it is not the premise.",
+      "Use the regular-session close, not only the after-hours move, and give the as-of time.",
+      "Fold into BZA-20261213-14 or one earnings-reaction item shared with BZA-01 and BZA-07, not three separate productions.",
+      "No Adobe logo use; text labels only."
+    ],
+    "disputed": "I keep the AI-and-seat-pricing question as the angle of the piece, but only as a labeled hypothesis. I accept that the data cannot prove it, and the title must not assert it."
+  },
+  {
+    "topic_id": "BZA-20261213-03",
+    "response": "revise",
+    "revised_thesis": "Conditional on the BOJ December Tankan released on 14 Dec, 08:50 JST, and pulled from the BOJ page: what happened to the large-manufacturers DI versus the large-non-manufacturers DI, with the September BOJ Tankan as the base. Template branches exist for up, flat and down; the thesis is written only after the actuals are pulled. The Reuters Tankan is a different survey and is stated as such.",
+    "accepted_fixes": [
+      "Fix the premise: cite the BOJ September Tankan large-manufacturers DI from the BOJ release itself. Remove the 'five-year-plus high' wording that came from the Reuters Tankan article, and state separately that the Reuters Tankan is a different survey with a different sample, timing and index values.",
+      "Make the thesis conditional with up, flat and down template branches. Publish only after the actuals are pulled from the BOJ page; the manufacturer versus non-manufacturer gap is a prediction until then.",
+      "Confirm the 14 Dec release date and time on the BOJ release calendar, not on a single search result.",
+      "Check BOJ terms of use before reproducing any chart or table; redraw originals and attribute the BOJ.",
+      "Merge BZA-20261213-04 and BZA-20261213-10 into this piece as the single Tankan franchise item, with BZA-03 as the hub.",
+      "Differentiate explicitly from the BZA-20261212-12 Tankan dashboard, which was rejected for lack of data; this piece is built on pulled BOJ data."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261213-04",
+    "response": "concede",
+    "revised_thesis": "No separate thesis. This becomes the long-run spread section inside the merged Tankan piece (BZA-20261213-03). The spread between large manufacturers and large non-manufacturers DI is computed first, and the section is retitled if the series does not show a widening gap since 2018.",
+    "accepted_fixes": [
+      "Merge into BZA-20261213-03 so there is one Tankan franchise piece, not three.",
+      "Download the series from the BOJ Time-Series Data Search and compute the spread before any thesis is written; drop 'widening gap since 2018' if the data do not show it.",
+      "Mark series breaks (the 2004 and 2022 revisions) on the chart and use a consistent enterprise-size category.",
+      "State that a DI spread measures a gap in sentiment, not in output, profit or growth.",
+      "Annotate the chart with sourced events only.",
+      "Wait for the 14 Dec release to set the endpoint; do not publish on the old endpoint.",
+      "Check BOJ reuse terms for the data before redistributing the series."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261213-05",
+    "response": "concede",
+    "revised_thesis": "No separate preview. Oracle becomes a case study inside the RPO hub piece (BZA-20261213-06) unless the fiscal Q2 report date is confirmed within the window. Any figure, including the $664B RPO and free cash flow, is taken from the filings and kept out of the title until verified.",
+    "accepted_fixes": [
+      "Confirm the Oracle fiscal Q2 report date on Oracle's investor page. If it is not in the publication window, hold the piece or merge it into BZA-06 as a case study.",
+      "Verify the $664B RPO figure in the Q1 FY27 10-Q and read free cash flow from the cash-flow statement; cut the figure from the title if it is not verified.",
+      "Do not run BZA-05, BZA-06 and BZA-12 as separate productions; BZA-06 is the hub.",
+      "Avoid duplicating Oracle capex already covered by the BZA-20261212-11 capex tracker; link to it instead.",
+      "Do not publish a preview that goes stale within hours of the report; use an evergreen RPO framing instead."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261213-06",
+    "response": "revise",
+    "revised_thesis": "Remaining performance obligations (RPO) as a disclosed metric, shown for a named list of companies from their specific filings, with a definitions column on every chart. RPO is not revenue and not a verdict on any company's customers.",
+    "accepted_fixes": [
+      "List the companies and the exact filings (10-Q or 10-K, with period) before production; add a definitions column to every chart covering cancellable versus non-cancellable, recognition timing and related-party treatment.",
+      "Retitle away from 'who is still hoping'. Present RPO as a disclosed metric, not a ranking of who has locked in customers.",
+      "Add a human cross-check of every extracted number against the filing text, and put each in the claim ledger.",
+      "State plainly that RPO does not equal revenue.",
+      "Make BZA-06 the hub of one series with BZA-20261213-05 (Oracle case study) and BZA-20261213-12 (RPO explainer); do not produce them separately.",
+      "Scope it as a one-off with its $8 estimate; any ongoing dashboard would need a separate maintenance budget and approval.",
+      "Link, not duplicate, the capex tracker."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261213-13",
+    "response": "revise",
+    "revised_thesis": "What the latest SpaceX 10-Q (Q3, with the period stated) shows about capital spending and the segments, with facts taken only from filings. Whether AI spending is growth investment or a drag is analysis, labeled as such. This is held until legal review and distinct from BZA-20261212-01.",
+    "accepted_fixes": [
+      "Use the latest 10-Q (Q3) rather than the August coverage from Axios and NPR, and state the exact period; replace the $18.4B quarterly capex with the filed figure.",
+      "Resolve the $75B versus $86B IPO size conflict in the S-1 and prospectus, or leave the number out.",
+      "Drop 'biggest IPO ever' unless sourced with a defined comparison (proceeds versus valuation).",
+      "Send to legal review for the named person; filing-based facts only, no motive or valuation-intent claims.",
+      "Note that the segment split after the xAI acquisition may reduce comparability across periods, and say so on screen.",
+      "Make it distinct from BZA-20261212-01 and note the founder's pending decision on that item.",
+      "Founder decision required before production; no likeness, logos or footage."
+    ],
+    "disputed": null
+  }
+]
