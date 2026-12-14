@@ -1,0 +1,196 @@
+[
+  {
+    "topic_id": "BZA-20261214-01",
+    "challenges": [
+      "The proposer never retrieved the December figure, so the thesis (gap versus forecast) and the hook 'was supposed to be a warning' are untested. The warning came from the Reuters poll, which is a different survey.",
+      "Search on 14 Dec found no December 2026 Tankan result. Prior-year release was 15 Dec, so the 'published today 08:50 JST' premise is itself unconfirmed.",
+      "The September +24 baseline and +21 forecast rest on secondary reports. December 2025 was +15 per Jiji, so +24 implies a large rise that needs checking against the BOJ table.",
+      "Overlaps BZA-20261213-03 (Tankan item selected yesterday)."
+    ],
+    "required_fixes": [
+      "Confirm the release date and read all four figures from the BOJ release into the claim ledger before scripting.",
+      "Drop the 'warning' hook unless the official data supports it. Keep the Reuters Tankan and BOJ Tankan clearly separate.",
+      "Redraw charts as originals. Check BOJ terms of use.",
+      "Differentiate from the 13 Dec item or merge it."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-03",
+    "challenges": [
+      "Report date is confirmed: Oracle's own release sets Q2 FY27 for 14 Dec after the close. My earlier date doubt is resolved, but results are not out so there is no story yet.",
+      "The RPO conflict is partly resolved: Oracle's Q1 release reports $664B, so the $638B figure is a preview or Zacks figure and should not be used.",
+      "Capex $28.5B and FCF of -$5.4B are still preview figures.",
+      "Overlaps BZA-20261213-05, the selected capex tracker and item 10.",
+      "Investment-advice risk."
+    ],
+    "required_fixes": [
+      "Script only after the 10-Q and press release are in the ledger. Use $664B as the prior-quarter baseline, cited to Oracle.",
+      "No consensus figures, price targets or price-reaction framing.",
+      "Add a not-advice label.",
+      "Merge with item 10 or sequence it, and state how it differs from the capex tracker."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261214-01",
+    "challenges": [
+      "Strongest sourcing in the set: one official OSC release (16 Oct 2026) that was opened and whose figures reconcile.",
+      "'Beat' says little about plan conservatism without the history of past cash reports, which the proposal rightly does not assert.",
+      "The hook 'budgeted for one year and collected another' is rhetorical and implies a surprise.",
+      "Items 06, 08, 09 and 13 share the same release."
+    ],
+    "required_fixes": [
+      "Show spending, timing effects and the General Fund balance context so that a beat is not read as a surplus.",
+      "No claim about how often the plan is beaten until earlier reports are pulled.",
+      "Produce only one cash-report lead and fold the others in as segments.",
+      "Gloss the fiscal-year mapping for JA."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261214-04",
+    "challenges": [
+      "The title says KKR pays House Foods less, but the 873 yen repurchase is by Ichibanya after share consolidation, not KKR. The framing is factually wrong and implies unfairness to named firms.",
+      "Search confirms the facts: tender at 1,250 yen, a 39.35% premium to the six-month average unaffected price as of 28 Aug 2026, board and House Foods support, buyback at 873 yen. House Foods does not tender.",
+      "The price-per-share gap is not a like-for-like comparison. The buyback price is likely tied to a different benchmark and tax treatment, so 'two prices' could mislead.",
+      "Deal value conflicts: about 169B yen per Bloomberg versus about 200B yen per DealStreetAsia. The premium to last close is reported as 3.6% or 2.7%.",
+      "The TDnet notice has not been read."
+    ],
+    "required_fixes": [
+      "Retitle on structure, for example 'Two prices, one deal: how the Ichibanya buyout is built'. Name Ichibanya as the repurchaser.",
+      "Take every figure from the company TDnet notice. Label each premium benchmark and its date.",
+      "No claims about motive or fairness. Attribute any independent-committee or fairness-opinion statements to the notice.",
+      "Avoid logos and store footage."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-08",
+    "challenges": [
+      "The 'near 160' yen level comes from a commentary snippet and is not confirmed. The proposal itself says the level must be checked on the publish date.",
+      "A winners-and-losers split is generic without company sensitivity data, and none has been pulled.",
+      "'Two Japans' risks a stereotyped dichotomy. Households and exporters overlap.",
+      "The reason it is timely is the BOJ decision, so the piece depends on the 18 Dec outcome."
+    ],
+    "required_fixes": [
+      "Cite a dated rate source for any yen level. If the rate has moved, change the title.",
+      "Include at least three named company yen-sensitivity disclosures and MOF trade data. Otherwise downgrade the piece.",
+      "No forecasting of the exchange rate.",
+      "Sequence it after the BOJ decision."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-02",
+    "challenges": [
+      "A pre-decision piece on a unanimous poll adds little. 'All 70 economists' and 'first three-hike year in 37 years' come from one aggregator and are unverified.",
+      "The floating-rate debt share, the real original analysis, has not been found.",
+      "The outcome is unknown until 18 Dec.",
+      "Reads as rate-trading commentary."
+    ],
+    "required_fixes": [
+      "Hold and rewrite after the 18 Dec decision using the BOJ statement.",
+      "Get the floating-rate share from BOJ or MOF data before asserting any burden claim.",
+      "Label forecasts as forecasts and verify the 'three hikes' claim from the BOJ rate history.",
+      "Add a not-advice label."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261214-02",
+    "challenges": [
+      "The ~$1B cumulative-through-September figure is single-source and unverified. My search found only the MTA's $518M through November 2025 and 'over $550M' for the first year, with no 2026 total.",
+      "Total cumulative 2026 revenue may not be derived from first-year figures, and the proposal's own date is inconsistent.",
+      "'Collateral for billions in bonds' and the $15B bond claim rest on a trade-press snippet. The bond structure has not been read.",
+      "Litigation status is unchecked and the topic is politically charged."
+    ],
+    "required_fixes": [
+      "Use only MTA-reported net revenue with its as-of date. Drop the $1B figure unless an MTA source confirms it.",
+      "Read the MTA official statements before describing the pledge. Keep the hook out until verified.",
+      "Check current litigation and federal status on the publish date.",
+      "Keep the tone neutral. Sequence with items 10 and 14."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-07",
+    "challenges": [
+      "Deal terms (7,824 yen, ~47.7B yen, 11 Dec to 2 Feb, Shobunsha closing 21 Dec) rest on Dealroom summaries and are unconfirmed against TDnet.",
+      "Legal terminology (minimum tender, withdrawal rights, 賛同表明) is not yet checked against the FSA text.",
+      "Using the live KKR deal as a case overlaps item 04.",
+      "Risk of reading as tendering advice."
+    ],
+    "required_fixes": [
+      "Confirm each deal's terms from its TDnet notice and name the notice.",
+      "Check legal terms against the Financial Instruments and Exchange Act and cite the provisions.",
+      "Keep KKR examples to mechanics only, not valuation.",
+      "State 'not advice on tendering' and use no dollar conversions."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261214-05",
+    "challenges": [
+      "Asked-versus-approved figures mix bases (delivery bill versus total bill; year-one revenue versus multi-year), so a 'nearly 90 percent' headline can mislead.",
+      "DPS URLs have not been opened.",
+      "Evergreen but a standard explainer, so the edge is the worked example.",
+      "The 'make-whole' effect is disputed (see item 16), so any bill-impact statement must wait."
+    ],
+    "required_fixes": [
+      "Open the DPS documents and label the basis (delivery or total bill, electric or gas, year one or three-year) on every figure.",
+      "Use ROE 9.4% versus 10.1% only if confirmed in the DPS summary.",
+      "No advice on individual bills.",
+      "Sequence with item 16 and avoid Con Edison logos."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-06",
+    "challenges": [
+      "My earlier suspicion was wrong. Search shows Micron's own FQ4 release guided Q1 to about $61.5B revenue (+/- $1.5B) and EPS around $38.15, so the guide is plausible but must be cited to Micron, not the aggregator.",
+      "The 17 Dec report date was not confirmed in search. The +158% share-price figure is unverified.",
+      "A pre-registered scorecard around a guide that was set against consensus reads as trading commentary.",
+      "Overlaps item 13 and the Oracle items."
+    ],
+    "required_fixes": [
+      "Take guidance, capex and margin from Micron's own release. Confirm the date on Micron IR.",
+      "Drop the 158% claim unless a market-data source is cited.",
+      "Publish the rubric first and score it afterwards, with no price targets or advice. Add a disclaimer.",
+      "Keep the focus on memory and avoid repeating Oracle themes."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-10",
+    "challenges": [
+      "The title asserts 'financed with other people's money' before the cash-flow statement has been read. Whether Oracle's funding is debt-led or lease-led is unknown.",
+      "Capex $28.5B, $90-95B guidance and FCF -$5.4B are preview-sourced.",
+      "Overlaps item 03, the capex tracker and the rejected RPO explainer BZA-20261213-12.",
+      "Heavy Oracle focus hides the general lesson."
+    ],
+    "required_fixes": [
+      "Soften the title to a neutral 'How to read an AI build-out's cash flow'.",
+      "Build only from the filed 10-Q. Publish after item 03, as a companion.",
+      "Keep RPO out. Add a Japanese example from a securities report for JA.",
+      "Merge with item 03 if the cost is a concern."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261214-05",
+    "challenges": [
+      "The causal link between a 3.6% sales dip and automaker collaboration is unsupported. The collaboration source is only a Just Auto teaser.",
+      "Headline numbers are inconsistent ('down 4%' versus 3.6% and 356,247 units) and come through a trade-press secondary source.",
+      "JAMA, JADA and the minicar association publish different series, and the terms of use are unchecked.",
+      "Overlaps item 15."
+    ],
+    "required_fixes": [
+      "Pull the primary series from JAMA, JADA and the minicar association and state which series is used.",
+      "Drop the causal framing. If collaboration is mentioned, tie it to named company releases.",
+      "Check JAMA terms before reusing the data. Redraw charts as originals.",
+      "Do not produce together with item 15."
+    ],
+    "verdict": "concern"
+  }
+]
