@@ -1,0 +1,44 @@
+[
+  {
+    "topic_id": "NYW-20261214-01",
+    "response": "revise",
+    "revised_thesis": "What the Office of the State Comptroller's 16 October 2026 cash report shows for tax receipts against the Division of the Budget's financial plan, shown alongside spending, timing effects and the General Fund balance so that a receipts beat is not read as a surplus. No claim is made about how often the plan is beaten until earlier cash reports are pulled. Neutral title, with the New York State fiscal-year mapping explained for JA viewers. This is the single cash-report lead. Items 06, 08, 09 and 13 are folded in as segments, not separate productions.",
+    "accepted_fixes": [
+      "Show spending, timing effects (for example payment shifts and refund timing) and the General Fund balance next to the receipts comparison. A beat is not presented as a surplus.",
+      "No claim about how often the plan is beaten until earlier OSC cash reports are pulled and entered in the claim ledger.",
+      "Drop the 'budgeted for one year and collected another' hook. Use a neutral title that does not imply a surprise.",
+      "Produce one cash-report lead only. Fold items 06, 08, 09 and 13 in as segments that reuse the same ledger entries.",
+      "Gloss the New York State fiscal-year mapping on screen and in the JA text.",
+      "Cite every figure to the OSC release in the claim ledger."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261214-02",
+    "response": "revise",
+    "revised_thesis": "A neutral explainer of congestion-pricing revenue using only MTA-reported net revenue, each figure given with its as-of date and its basis (for example, through November 2025 or first year). No cumulative 2026 total is stated unless an MTA source reports one. The piece describes the revenue pledge only after the MTA official statements have been read. No view is taken on the policy.",
+    "accepted_fixes": [
+      "Drop the ~$1B cumulative-through-September figure. It is single-source and unverified. Use only MTA-reported net revenue with its as-of date, such as the $518M through November 2025 and 'over $550M' for the first year, if confirmed on the MTA pages.",
+      "Do not derive a 2026 cumulative total from first-year figures.",
+      "Read the MTA official statements before describing any pledge or bond structure. Drop the 'collateral for billions in bonds' hook and the $15B claim until verified from those documents.",
+      "Check litigation and federal status on the publish date and state the as-of date on screen.",
+      "Keep the tone neutral, with no advocacy. Sequence with items 10 and 14 and do not duplicate their figures.",
+      "Fix the proposal's inconsistent date and put every figure in the claim ledger."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261214-05",
+    "response": "revise",
+    "revised_thesis": "An evergreen explainer of how a New York utility rate case moves from the amount a utility asks for to the amount the Department of Public Service approves. The worked example comes from the DPS documents, and every figure is labeled with its basis (delivery or total bill, electric or gas, year one or three-year). There is no headline percentage unless the bases match. No bill-impact statement is made until the make-whole dispute (item 16) is resolved.",
+    "accepted_fixes": [
+      "Open the DPS documents and label the basis on every figure: delivery or total bill, electric or gas, year one or three-year. Drop the 'nearly 90 percent' headline unless both figures share a basis.",
+      "Use ROE 9.4% versus 10.1% only if confirmed in the DPS summary. Otherwise omit it.",
+      "Make the worked example the edge of the piece, not a generic explainer.",
+      "No advice on individual bills. Make no bill-impact claim until the make-whole effect is settled.",
+      "Sequence with item 16. Avoid Con Edison logos.",
+      "Put every figure and its DPS URL in the claim ledger."
+    ],
+    "disputed": null
+  }
+]
