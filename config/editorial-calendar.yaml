@@ -50,6 +50,21 @@ entries:
   category: data_journalism
   status: selected-awaiting-founder
   target_date: '2026-12-16'
+- meeting_id: EB-20261214
+  topic_id: BZA-20261214-01
+  brand: BZA
+  title: 'Tankan Day: What Japan Inc. Actually Said (Versus What We Expected)'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-17'
+- meeting_id: EB-20261214
+  topic_id: NYW-20261214-01
+  brand: NYW
+  title: 'Beating the Plan: State Tax Receipts $7.3 Billion Above Budget Division
+    Estimates'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-17'
 scheduled_tasks:
 - id: trig_01VaxmKjh3ga3yrziBaG8jzx
   name: Daily Editorial Board meeting (06:00 ET block)

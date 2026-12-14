@@ -33,7 +33,8 @@
       "localization-director": "pass",
       "nyw-eic": "pass",
       "qa-director": "concern",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [],
     "comments": {
@@ -88,7 +89,8 @@
       "localization-director": "concern",
       "nyw-eic": "concern",
       "qa-director": "concern",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "legal/copyright flag",
@@ -141,7 +143,8 @@
       "growth-director": "pass",
       "localization-director": "pass",
       "qa-director": "pass",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "pass"
     },
     "hard_control_hits": [],
     "comments": {
@@ -195,7 +198,8 @@
       "localization-director": "pass",
       "nyw-eic": "concern",
       "qa-director": "concern",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "legal/copyright flag",
@@ -250,7 +254,8 @@
       "localization-director": "pass",
       "nyw-eic": "pass",
       "qa-director": "concern",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [],
     "comments": {
@@ -303,7 +308,8 @@
       "localization-director": "pass",
       "nyw-eic": "concern",
       "qa-director": "concern",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "legal/copyright flag",
@@ -359,7 +365,8 @@
       "growth-director": "concern",
       "localization-director": "concern",
       "qa-director": "concern",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "sensitive topic"
@@ -413,7 +420,8 @@
       "localization-director": "pass",
       "nyw-eic": "pass",
       "qa-director": "pass",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "pass"
     },
     "hard_control_hits": [
       "legal/copyright flag"
@@ -465,7 +473,8 @@
       "growth-director": "pass",
       "localization-director": "pass",
       "qa-director": "concern",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [],
     "comments": {
@@ -518,7 +527,8 @@
       "localization-director": "concern",
       "nyw-eic": "concern",
       "qa-director": "concern",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "legal/copyright flag",
@@ -574,7 +584,8 @@
       "localization-director": "concern",
       "nyw-eic": "concern",
       "qa-director": "concern",
-      "research-director": "pass"
+      "research-director": "pass",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [],
     "comments": {
@@ -627,7 +638,8 @@
       "localization-director": "pass",
       "nyw-eic": "pass",
       "qa-director": "concern",
-      "research-director": "concern"
+      "research-director": "concern",
+      "qa-director(debate)": "concern"
     },
     "hard_control_hits": [
       "legal/copyright flag"

@@ -1,0 +1,119 @@
+[
+  {
+    "topic_id": "BZA-20261214-01",
+    "response": "revise",
+    "revised_thesis": "Conditional on the BOJ December Tankan release (date and time confirmed on the BOJ release calendar): what the large-manufacturers and large-non-manufacturers DI did against the September BOJ Tankan base, with all four figures read from the BOJ release. No December result is stated until it has been read from the BOJ release. The Reuters Tankan is a different survey and is kept separate. Up, flat and down template branches exist; the thesis is written only after the actuals are pulled.",
+    "accepted_fixes": [
+      "Do not state any December Tankan result until it is read from the BOJ release; confirm the release date and time on the BOJ calendar rather than a single search result.",
+      "Read all four figures (large manufacturers and large non-manufacturers, actual and forecast) from the BOJ release into the claim ledger before scripting; re-check the September +24 and +21 baseline and the December 2025 comparison against the BOJ table, not secondary reports.",
+      "Drop the 'was supposed to be a warning' hook unless the official data supports it; the warning came from the Reuters poll, a different survey, and the two are labeled separately.",
+      "Check BOJ terms of use and redraw all charts as originals with BOJ attribution.",
+      "Merge with BZA-20261213-03 as one Tankan franchise item, or differentiate it explicitly; do not produce two Tankan pieces."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-02",
+    "response": "concede",
+    "revised_thesis": "Held until after the 18 Dec BOJ decision. Rewritten on the BOJ statement: what the BOJ decided and said, and, if the floating-rate debt share is confirmed from BOJ or MOF data, what that share implies for borrower burden. Forecasts are labeled as forecasts. No rate-trading framing.",
+    "accepted_fixes": [
+      "Hold the piece and rewrite after the 18 Dec decision using the BOJ statement; do not publish a pre-decision piece on a unanimous poll.",
+      "Obtain the floating-rate share from BOJ or MOF data before asserting any burden claim; if it cannot be found, drop the burden angle.",
+      "Verify 'all 70 economists' and 'first three-hike year in 37 years' against the poll source and the BOJ rate history; remove either claim if not confirmed.",
+      "Label every forecast as a forecast.",
+      "Add a not-investment-advice line in JA and EN."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-03",
+    "response": "revise",
+    "revised_thesis": "Oracle reports fiscal Q2 FY27 on 14 Dec after the close (per Oracle's own release). The piece is scripted only after the 10-Q and press release are in the ledger, and covers what the filed numbers show against the prior-quarter baseline. The remaining performance obligations baseline is $664B from Oracle's Q1 release. It carries no consensus figures, price targets or price-reaction framing.",
+    "accepted_fixes": [
+      "Script only after the Oracle 10-Q and press release are in the claim ledger; no story is written from the preview.",
+      "Use $664B as the prior-quarter RPO baseline, cited to Oracle's own Q1 release; do not use the $638B preview or Zacks figure.",
+      "Treat capex of $28.5B and free cash flow of -$5.4B as preview figures and replace them with filed numbers or omit them.",
+      "No consensus figures, price targets or price-reaction framing; add a not-advice label in JA and EN.",
+      "Sequence and merge with BZA-20261214-10 as a companion, and state how this differs from the BZA-20261213-05 capex tracker, linking to it instead of repeating it."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-04",
+    "response": "revise",
+    "revised_thesis": "Two prices, one deal: how the Ichibanya buyout is built. The tender offer is at 1,250 yen per share, and a separate repurchase of shares by Ichibanya at 873 yen follows share consolidation. The piece explains the structure, with each premium labeled by its benchmark and date. It makes no claim about motive or fairness and does not say KKR pays House Foods less.",
+    "accepted_fixes": [
+      "Retitle on structure, for example 'Two prices, one deal: how the Ichibanya buyout is built'; the 873-yen buyback is by Ichibanya, not KKR, and Ichibanya is named as the repurchaser.",
+      "Take every figure from the company TDnet notice and read the notice before scripting; House Foods does not tender, and the piece says so.",
+      "Reconcile the deal value (about 169B yen per Bloomberg versus about 200B yen per DealStreetAsia) against the TDnet notice; use the notice figure, or state both with attribution if the notice does not settle it.",
+      "Label each premium with its benchmark and date (for example the 39.35% premium to the six-month average unaffected price as of 28 Aug 2026), and reconcile the 3.6% versus 2.7% premium to last close from the notice.",
+      "Do not present the two per-share prices as like-for-like; explain the different benchmark and tax treatment only as stated in the notice.",
+      "No claims about motive or fairness; attribute any independent-committee or fairness-opinion statements to the notice.",
+      "Avoid logos and store footage; keep KKR examples in BZA-20261214-07 to mechanics only."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-05",
+    "response": "revise",
+    "revised_thesis": "What the primary Japanese vehicle sales series show for November, with the series named: JAMA, JADA or the minicar association. The piece makes no causal claim linking the sales change to automaker collaboration. Any collaboration is mentioned only where it is tied to a named company release.",
+    "accepted_fixes": [
+      "Pull the primary series from JAMA, JADA and the minicar association, and state which series is used; resolve the 'down 4%' versus 3.6% and 356,247 units inconsistency from the primary table.",
+      "Drop the causal framing between the sales dip and automaker collaboration; the Just Auto teaser is not enough support.",
+      "Check JAMA and JADA terms of use before reuse and redraw all charts as originals.",
+      "Do not produce together with BZA-20261214-15; choose one or merge them."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-06",
+    "response": "revise",
+    "revised_thesis": "A rubric for Micron's fiscal Q1 report, published before the report and scored afterwards. It uses guidance, capex and margin taken from Micron's own release and focuses on memory. It carries no price targets and no advice.",
+    "accepted_fixes": [
+      "Take guidance (about $61.5B revenue plus or minus $1.5B, EPS around $38.15), capex and margin from Micron's own FQ4 release, not the aggregator, and confirm each in the claim ledger.",
+      "Confirm the report date on Micron IR before scheduling; the 17 Dec date is unconfirmed.",
+      "Drop the +158% share-price claim unless a dated market-data source is cited.",
+      "Publish the rubric first and score it afterwards; no price targets or advice, with a disclaimer in JA and EN.",
+      "Keep the focus on memory, avoid repeating Oracle themes, and coordinate with BZA-20261214-13 so the two are not separate overlapping productions."
+    ],
+    "disputed": "I note the challenge's own concession that my guidance figures are plausible. I keep the pre-registered scorecard format because it commits the rubric before the result, which is the opposite of trading commentary, provided the no-advice and no-price-framing fixes apply."
+  },
+  {
+    "topic_id": "BZA-20261214-07",
+    "response": "revise",
+    "revised_thesis": "How a Japanese tender offer works: minimum tender, withdrawal rights and the board's statement of support (賛同表明), explained against the Financial Instruments and Exchange Act and illustrated by live deals. Deal terms come from each TDnet notice, and KKR examples cover mechanics only, not valuation. It is not advice on tendering.",
+    "accepted_fixes": [
+      "Confirm each deal's terms (the 7,824 yen price, the roughly 47.7B yen value, the 11 Dec to 2 Feb period and the Shobunsha closing of 21 Dec) from its TDnet notice, and name the notice on screen.",
+      "Check the legal terms (minimum tender, withdrawal rights, 賛同表明) against the Financial Instruments and Exchange Act text and cite the provisions.",
+      "Keep KKR examples to mechanics only, not valuation, and differentiate from BZA-20261214-04.",
+      "State 'not advice on tendering' in JA and EN and use no dollar conversions."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-08",
+    "response": "concede",
+    "revised_thesis": "Held until after the 18 Dec BOJ decision. How a weak yen shows up in named company disclosures and MOF trade data, with every yen level cited to a dated rate source. It makes no forecast of the exchange rate and does not split Japan into two camps. If fewer than three company sensitivity disclosures are found, the piece is downgraded.",
+    "accepted_fixes": [
+      "Cite a dated rate source for any yen level; the 'near 160' figure is unconfirmed, and the title changes if the rate has moved.",
+      "Include at least three named company yen-sensitivity disclosures and MOF trade data; otherwise downgrade the piece.",
+      "Drop the 'Two Japans' framing, since households and exporters overlap.",
+      "No forecasting of the exchange rate.",
+      "Sequence the piece after the BOJ decision."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261214-10",
+    "response": "revise",
+    "revised_thesis": "How to read an AI build-out's cash flow: operating cash flow, capex and how spending is financed, shown with the filed Oracle 10-Q as the worked example. The piece asserts no funding conclusion until the cash-flow statement and notes are read, and RPO is kept out. It adds a Japanese example from a securities report for the JA edition.",
+    "accepted_fixes": [
+      "Soften the title to a neutral 'How to read an AI build-out's cash flow'; drop 'financed with other people's money'.",
+      "Build only from the filed 10-Q; replace the preview-sourced figures (capex $28.5B, $90-95B guidance, FCF -$5.4B) with filed numbers or omit them.",
+      "Publish after BZA-20261214-03 as a companion, or merge into it if cost is a concern, and differentiate from the capex tracker.",
+      "Keep RPO out, given the rejected BZA-20261213-12 explainer.",
+      "Add a Japanese example from a securities report so the general lesson is not hidden behind Oracle."
+    ],
+    "disputed": null
+  }
+]
