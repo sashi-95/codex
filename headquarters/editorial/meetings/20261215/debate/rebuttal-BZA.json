@@ -1,0 +1,121 @@
+[
+  {
+    "topic_id": "BZA-20261215-01",
+    "response": "revise",
+    "revised_thesis": "Conditional on Oracle's Q2 FY27 press release or 8-K being opened and entered in the claim ledger: how Oracle's remaining performance obligations moved across three Oracle-reported points, Dec 2025 ($523B), Sept 2026 ($664B, Oracle's own Q1 FY27 release) and Dec 2026 (read from Oracle's release). The piece states what is new versus the 14 Dec report-card piece, carries no price-move causation and is labelled not advice in JA and EN. If the gate does not clear, the topic is dropped.",
+    "accepted_fixes": [
+      "Hard gate: open Oracle's Q2 FY27 press release or 8-K before any scripting; otherwise drop the topic.",
+      "Rebuild the table as Dec 2025 $523B, Sept 2026 $664B and Dec 2026 from Oracle's own releases; remove the Motley Fool $638B June baseline.",
+      "State explicitly what is new versus the 14 Dec Oracle report-card piece, and link to it rather than repeat it.",
+      "No price-move causation; add a not-advice label in JA and EN.",
+      "Cap model spend until the gate clears; no $12 usage before the release is read.",
+      "BZA-02 is merged into this piece (see BZA-02), so only one Oracle backlog item runs."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-02",
+    "response": "concede",
+    "revised_thesis": "Merged into BZA-20261215-01 and not produced as a separate item. A conversion-share or revenue-gap segment is included only if Oracle's own release or call transcript states the 12-month RPO conversion share and the FY27 revenue guidance; any derived figure is labelled as derived, with a note that revenue also comes from non-backlog sources.",
+    "accepted_fixes": [
+      "Verify the 12% conversion share and the $90B FY27 revenue figure against Oracle's own release or call transcript; drop them if not found.",
+      "Use the latest RPO and conversion disclosure, not the June Motley Fool figures.",
+      "Label $76.6B as derived arithmetic and explain that revenue also comes from non-backlog sources, so the gap framing is dropped.",
+      "Merge with BZA-01; run only one of the two."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-03",
+    "response": "concede",
+    "revised_thesis": "Merged into BZA-20261215-10 as one Tankan item and not produced separately. Any 'other tables' angle is kept only if a cited link between the prices or capex tables and BOJ guidance is found in BOJ material; otherwise the speculative hook about the BOJ's next move is dropped.",
+    "accepted_fixes": [
+      "Gate on the BOJ December Tankan summary being opened; quote only values from BOJ tables.",
+      "Soften the hook, or support it with a cited link between prices or capex and BOJ guidance; no speculation about the BOJ's next move.",
+      "Check the prior-meeting minutes so the piece adds new material beyond the 14 Dec Tankan selection.",
+      "Redraw all charts as originals with BOJ attribution after checking terms of use; verify the Daiwa +25 in the PDF or drop it.",
+      "Run only one of BZA-03 and BZA-10: merged into BZA-10."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-06",
+    "response": "revise",
+    "revised_thesis": "How to read a BOJ policy statement: a template applied to a real previous BOJ statement, then used on the 17-18 Dec statement (dates confirmed on the BOJ meeting schedule) and published after the 18 Dec decision. The poll is cited as expectation only, with no outcome forecast. The claim that the real news is in the sentence after the headline is shown on the past statement before it is asserted.",
+    "accepted_fixes": [
+      "Confirm the meeting dates from the BOJ meeting schedule, not secondary reports.",
+      "Apply the template to a real previous BOJ statement and publish only after the 18 Dec decision.",
+      "Cap BOJ output at two pieces across 06, 12 and 14: this item and BZA-14 run, BZA-12 is not produced.",
+      "No outcome forecast; cite the Reuters poll as expectation only, and drop the exact economist count unless confirmed from the Reuters source.",
+      "Differentiate from the 14 Dec BOJ item and link to it."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-07",
+    "response": "revise",
+    "revised_thesis": "How customer prepayments appear in Oracle's financial statements, read from Oracle's latest 10-Q: the definition, the balance sheet placement and the accounting label Oracle uses. Capex and prepayment figures are taken only from Oracle's own filings, and the piece makes no claim about who carries the risk unless a cited source supports it.",
+    "accepted_fixes": [
+      "Use Oracle's latest 10-Q for the prepayment definition and balance sheet placement; drop the Motley Fool $90-95B, $20-25B and about $70B figures.",
+      "Do not equate prepayments with deferred revenue or contract liability unless the 10-Q does so; cite the note.",
+      "Have the accounting wording QA-checked before publish.",
+      "Soften the 'changes who carries the risk' line to a sourced statement or remove it.",
+      "Differentiate from the 14 Dec capex, cash and credit item and from BZA-01; if the 10-Q does not give a distinct accounting angle, fold it into BZA-01.",
+      "Sequence after BZA-01 clears its gate; no scripting before the 10-Q is read."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-08",
+    "response": "revise",
+    "revised_thesis": "A bilingual, field-by-field map of a Japanese kessan tanshin (earnings summary), redrawn with annotations for one company chosen by a neutral rule before approval. The piece covers the structure only, cites the JPX tanshin format guidance, and implies no endorsement of the company.",
+    "accepted_fixes": [
+      "Choose the company before approval using a neutral rule (for example the largest TOPIX Core30 company by market capitalisation with a December-quarter tanshin) and record the rule in the proposal.",
+      "Confirm TDnet and JPX reproduction terms; excerpt and annotate only.",
+      "Cite the JPX tanshin format guidance for the structure claims.",
+      "Redraw the annotations instead of showing full PDF pages.",
+      "Name the differentiator as the bilingual field-by-field map, and fix the vague 'fiscal year-end cycle' wording to match the chosen company's quarter.",
+      "Drop the 'five minutes is enough' claim unless it is tested on a reader."
+    ],
+    "disputed": "The evergreen format is a deliberate choice for the schedule, not a gap: it needs no news peg, and the verdict is a pass. I accept every fix but keep the topic."
+  },
+  {
+    "topic_id": "BZA-20261215-10",
+    "response": "revise",
+    "revised_thesis": "Held until the December BOJ Tankan actual is read from the BOJ tables. Then: a ladder of forecast error for the large-manufacturers DI, with the three kinds of values on separate visual tracks: BOJ actuals, firms' own forecasts and economist forecasts. The Reuters Tankan (a different survey) is kept off the ladder. This item also absorbs BZA-03 and runs as the single Tankan piece.",
+    "accepted_fixes": [
+      "Hold until the December actual (released 14 Dec 08:50 JST) is read from the BOJ tables; no December number is stated before then.",
+      "Verify Sep +24 and +21 in the BOJ tka2609 summary and the Daiwa +25 in the PDF; drop the Daiwa figure if it cannot be confirmed.",
+      "Separate actuals, firm forecasts and economist forecasts visually; keep the Reuters Tankan off the ladder.",
+      "Run only one of BZA-03 and BZA-10: BZA-03 is merged into this item.",
+      "State what is new versus the 14 Dec Tankan selection, or drop the item if there is nothing new."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-12",
+    "response": "concede",
+    "revised_thesis": "Not produced in this cycle, because the BOJ cap of two pieces is used by BZA-06 and BZA-14. A statement-diff tool may be reconsidered later, after a dry-run on two past BOJ statements, QA of the output, confirmed BOJ terms of use and a budgeted or reused diff library.",
+    "accepted_fixes": [
+      "Cap BOJ output at two pieces across 06, 12 and 14; BZA-12 is the one not produced.",
+      "If revived: dry-run on two past statements before any live use, with a QA check of the output before posting.",
+      "Use only the BOJ official text, short quotes, with terms of use confirmed and the Japanese original as the reference.",
+      "Budget engineering time or reuse an existing diff library.",
+      "State that changed wording is not necessarily a policy change."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261215-14",
+    "response": "revise",
+    "revised_thesis": "Held until after the 18 Dec BOJ decision and kept outcome-neutral: what a quarter-point change in the policy rate (defined from the BOJ page) means for borrowers and savers, with hypotheticals labelled on screen and in text, and at least one BOJ or MoF datapoint on the loan structure in Japan. It runs as one of the two BOJ pieces alongside BZA-06.",
+    "accepted_fixes": [
+      "Label hypotheticals on screen and in text.",
+      "Add one BOJ or MoF datapoint on loan structure, such as the floating-rate share; if it cannot be found, drop the borrower-burden angle.",
+      "Keep the story outcome-neutral and update it after the 18 Dec decision; do not rely on the 1.25% to 1.5% path as a premise before the decision.",
+      "Pick at most two BOJ explainers: BZA-06 and BZA-14 run, BZA-12 does not.",
+      "Define the policy rate from the BOJ page; add a not-advice label in JA and EN."
+    ],
+    "disputed": null
+  }
+]

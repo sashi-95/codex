@@ -1,0 +1,46 @@
+[
+  {
+    "topic_id": "NYW-20261215-04",
+    "response": "revise",
+    "revised_thesis": "New York became the second state, after California's September 2026 four-year moratorium, to pause AI companion chatbots in children's toys. A statute-first reading of what bill S.9408A/A.11144B actually says: scope, definitions, enforcement and penalty, and sunset. Governor Hochul signed it on 24 November 2026 and it takes effect 90 days later. The piece does not say the market does not exist, because retailers may sell existing stock through the holidays. No 'new template' novelty claim. Neutral child-safety tone with no product-specific or company-specific allegations. The JA text renders the measure as a pause (一時停止), not a ban.",
+    "accepted_fixes": [
+      "State the signing date (24 November 2026) and the effective date (90 days after signing) on screen and in text. Drop the 'why now' framing that implied a fresh event; the story is the text and its coming effect.",
+      "Drop the 'before the market exists' headline. Do not say the market does not exist; note that retailers may sell through the holidays and that products may be on shelves.",
+      "Drop the 'new template' novelty claim. Frame as 'second state to pause', citing California's September 2026 four-year moratorium with its own source.",
+      "Cite the Governor's 24 November release and the bill text for S.9408A/A.11144B on nysenate.gov as primary sources, not only the Governor's listing page.",
+      "Confirm the $15,000/day penalty and the February 2027 date in the bill text. Check the sunset and enforcement terms there. Omit any figure the text does not confirm.",
+      "Neutral child-safety tone and no product-specific allegations. The visual uses no branded toys or characters.",
+      "Cross-state comparison only with citations. Put every figure and date in the claim ledger."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261215-08",
+    "response": "revise",
+    "revised_thesis": "A neutral side-by-side of the Office of Management and Budget and the Independent Budget Office forecasts for New York City, built only after the IBO report is confirmed to exist and both documents are read. Each figure is given with its source document, date and fiscal-year basis. The piece shows where the two forecasts diverge and by how much, and notes that line-by-line gaps between OMB and IBO are normal. Neither forecast is called wrong without an outcome check against past results. It is clearly separated from the 13 December budget-modification explainer.",
+    "accepted_fixes": [
+      "Confirm that the IBO report on the November plan exists. If it does not, use only the June FY2027 Executive Budget analysis, labelled as June with its basis, or hold the topic.",
+      "Pull every OMB and IBO dollar figure from the two documents and cite the page. Add no number until read.",
+      "Drop the 'someone is wrong by billions' and 'early warning' hook. Rewrite the hook to match the actual gap once measured, and say that gaps of this kind are routine.",
+      "Add an outcome check of past OMB and IBO forecasts against actual results before implying either is more reliable.",
+      "Cite sources for both forecasts and avoid implying either is wrong without an outcome.",
+      "Differentiate from the 13 December budget-modification explainer and earlier budget topics, with a different angle and no reused figures.",
+      "JA text glosses 独立予算局 and 市長府予算管理局, and does not equate the OMB-IBO gap with Japanese government and private forecasts."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261215-10",
+    "response": "revise",
+    "revised_thesis": "A long-form evergreen explainer of the New York State and Local Retirement System (NYSLRS) annual comprehensive financial report for the fiscal year ended 31 March 2026, built only after the report is opened. It uses exact terms: the Common Retirement Fund is run by the State Comptroller and is the pool of assets, and the report covers NYSLRS. Every fund-size, return and funded-ratio figure is cited to its page. The hook is a verified claim about holdings, for example asset allocation, replacing the 'slice of every big company' line. It is kept distinct from the statewide ACFR (NYW-11) and the 13 December state financial condition piece. No advice and no performance predictions.",
+    "accepted_fixes": [
+      "Open the ACFR before scripting. Cite the page for every fund-size, return and funded-ratio figure. Add no number until read.",
+      "Drop the 'teachers and troopers own a slice of every big company' hook, which is false as stated. Replace it with a verified claim, such as asset allocation or the share held in equities, once the report is read.",
+      "State the fiscal year (ended 31 March 2026) and separate this report from the state-wide ACFR (NYW-11) and the 13 December piece, with a different scope and no reused figures.",
+      "Use exact terms: NYSLRS for the system and report, the Common Retirement Fund for the assets managed by the Comptroller.",
+      "No investment advice and no return predictions.",
+      "JA text glosses ACFR as 年次包括財務報告書, uses 州職員退職年金基金, and does not equate the fund with 厚生年金. Generate visual plates, with no stock imagery."
+    ],
+    "disputed": null
+  }
+]
