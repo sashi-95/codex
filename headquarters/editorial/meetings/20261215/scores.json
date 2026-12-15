@@ -1,0 +1,1682 @@
+[
+  {
+    "topic_id": "BZA-20261215-01",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Oracle After the Report: What the Q2 FY2027 Filing Says About the Backlog",
+    "total_score": 67.8,
+    "scores": {
+      "monetization": 9.0,
+      "feasibility_cost": 2.5,
+      "cinematic": 9.0,
+      "audience_demand": 16.0,
+      "differentiation": 2.8,
+      "storytelling": 9.0,
+      "asset_value": 7.0,
+      "information_value": 12.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "budget",
+      "legal",
+      "repetitive",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Top CPM tech-investor audience, strong sponsor fit, premium backlog tracker potential. Release not yet retrieved; costliest item at model usage 12 though paid spend 0. Gate on opening 8-K; not-advice disclaimer.",
+      "creative-director": "A ledger line drawn over a generated server-hall plate is a good scorecard. Filing page on screen is free. The release was not retrievable, so script only after reading the 8-K. No Oracle logos. Add a not-advice label.",
+      "growth-director": "Search: no Dec 2026 results indexed yet. Oracle's Sept release gave RPO $664B, so the proposal's June $638B baseline is stale and must be updated. AI-financing demand is high in EN, medium in JA. Publish only from the filing.",
+      "localization-director": "JA angle is moderate: Oracle ties to SoftBank/OpenAI-style AI infrastructure and Oracle Japan is listed. Results land in JA morning of 15 Dec, so timing fits. Gloss RPO (残存履行義務), 設備投資, フリーキャッシュフロー. Release not opened; hold JA copy. Not investment advice in JA. EN-led.",
+      "nyw-eic": "Backlog 'bigger or just later' is a strong hook and the first-day reaction is timely. But the release was not retrieved and the sources are an announcement and a secondary article. Hold until the 8-K or press release is opened. No price-move claims. Not investment advice.",
+      "qa-director": "Release not retrieved, and it duplicates the 14 Dec 'Oracle's Report Card' selection. The baseline is wrong: it uses June, but Oracle's own Q1 FY27 release (Sept) gives RPO $664B, so the June comparison skips a quarter. Weakest assumption: that the December figure is known. At $12 it is the costliest; hold for the filing.",
+      "research-director": "Three-date RPO, capex and cash flow table from Oracle's own filings is strong, with a testable question. The release was not retrievable and the baseline is a Motley Fool article. Hold until the 8-K or release is opened. No price-move claims."
+    },
+    "est_cost_usd": {
+      "model_usage": 12,
+      "paid_generation": 0,
+      "notes": "Research-heavy; gate on retrieving the 8-K/press release."
+    },
+    "rank": 1
+  },
+  {
+    "topic_id": "BZA-20261215-02",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "The 12 Percent Problem: How Fast a Backlog Turns Into Revenue",
+    "total_score": 64.0,
+    "scores": {
+      "monetization": 8.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 12.0,
+      "audience_demand": 12.0,
+      "differentiation": 3.0,
+      "storytelling": 8.0,
+      "asset_value": 8.0,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation"
+    ],
+    "flags": [
+      "repetitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Evergreen reference chart for analysts, high CPM, newsletter and premium potential. Figures from a secondary article need Oracle confirmation; overlaps 13 Dec backlog board. Model usage 8, spend 0.",
+      "creative-director": "A tank filling through a narrow pipe is the strongest explanatory metaphor here, original vector work at near-zero cost. The 12% and $90B figures need Oracle primary wording. Derived arithmetic must be labelled. Overlaps the 13 Dec backlog board.",
+      "growth-director": "Inferred. The RPO conversion angle is a clear explainer for finance learners. Baseline is stale; search shows Sept RPO $664B and a $90B FY27 revenue floor. Overlaps -01 and the 13 Dec backlog board. Fold into -01 as a section.",
+      "localization-director": "JA angle is moderate: 受注残高 conversion is familiar to Japanese manufacturers, but RPO is not 受注残 exactly. Gloss 残存履行義務 with the difference. Derived $76.6B must be labelled 算術上の試算, not an Oracle statement. Figures from secondary article; overlaps 13 Dec and 01.",
+      "nyw-eic": "The tank-and-narrow-pipe image makes the 12% conversion share easy to grasp, and the chart is reusable. The 12% and $90B come from a secondary article, so confirm them in Oracle's text. Derived arithmetic is labelled. Overlaps the 13 Dec backlog board, so sequence it.",
+      "qa-director": "Built on a $638B June figure from Motley Fool. Oracle's own Q1 FY27 release gives $664B, and the December quarter should supersede both. The 12% and $90B come from a secondary article and the $76.6B is derived. Weakest assumption: that the stale baseline answers a December question. Rebuild from Oracle text; overlaps the 13 Dec backlog board.",
+      "research-director": "Backlog-to-revenue conversion is a sharp analytical angle, and derived arithmetic is labelled. But the 12% and the $90B come from a secondary article. Overlaps -01 and the 13 Dec backlog item. Merge into -01 if filings confirm."
+    },
+    "est_cost_usd": {
+      "model_usage": 8,
+      "paid_generation": 0,
+      "notes": "Chart only; no licensed data."
+    },
+    "rank": 2
+  },
+  {
+    "topic_id": "BZA-20261215-08",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Reading a Japanese Earnings Release (Kessan Tanshin) in Five Minutes",
+    "total_score": 61.8,
+    "scores": {
+      "monetization": 8.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 9.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.8,
+      "storytelling": 7.0,
+      "asset_value": 9.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "localization"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "pass",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Bilingual evergreen SEO, premium template potential, brokerage sponsor fit; strong asset. TDnet reproduction terms need checking, excerpt and annotate only (not blocking). Avoid implied endorsement. Model usage 7, spend 0.",
+      "creative-director": "A camera gliding over annotated PDF layers is strong, reusable and cheap. Excerpt and annotate only, and check TDnet reproduction terms. Pick a company carefully to avoid implied endorsement. Good JA and EN SEO and TikTok fit.",
+      "growth-director": "Inferred. A TDnet tanshin walkthrough is a rare bilingual SEO asset that fits the brand mission, with strong JA beginner demand and a medium EN niche. Check TDnet reproduction terms; annotate and excerpt only. Company choice must stay neutral.",
+      "localization-director": "Excellent bilingual fit: 決算短信 is a JA-native document and the foreign-reader guide has real value. Terms: 業績予想の修正, 配当予想, 連結業績, 通期. Use official 決算短信 labels exactly, and check JPX terms. Pick a company neutrally to avoid implying endorsement. Native JA script, not translation.",
+      "nyw-eic": "The unopened document is a good hook, and this is the strongest bilingual evergreen and SEO asset in the set, with a reusable template. Check TDnet terms and excerpt only. Pick the example company neutrally to avoid implied endorsement.",
+      "qa-director": "Good JA/EN primary-document skill piece with low legal risk. Weakest assumption: that TDnet allows reproducing a filing page; excerpt and annotate only, per the proposal. Pick the company on neutral criteria and disclose; avoid logos. Pair with a real, recent filing; no numbers beyond the document.",
+      "research-director": "Annotating a real TDnet tanshin builds a bilingual reusable asset with primary documents and low factual risk. No data of its own and the company is not yet chosen. Check TDnet reproduction terms; excerpt only."
+    },
+    "est_cost_usd": {
+      "model_usage": 7,
+      "paid_generation": 0
+    },
+    "rank": 3
+  },
+  {
+    "topic_id": "BZA-20261215-10",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "The Tankan Ladder: Forecast, Forecast, Actual",
+    "total_score": 61.0,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 10.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.5,
+      "storytelling": 8.0,
+      "asset_value": 7.0,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Reference chart and newsletter for macro readers, moderate-good CPM. Forecast sources are snippets; December actual not retrieved; repeats Tankan topic. Model usage 5, spend 0.",
+      "creative-director": "A literal ladder of numerals with the last rung lighting is a great reveal and cheap in code. The December actual is not retrieved, so hold until it is confirmed. Forecast sources are snippets. Keep Reuters Tankan out. Repeats the Tankan topic.",
+      "growth-director": "Search: Dec 2025 DI +15 and Daiwa +25 forecast confirmed; actual absent. Ladder chart is a distinctive visual that suits JA macro audiences. Overlaps -03 on the same dataset. Hold until the BOJ number is retrieved; combine with -03.",
+      "localization-director": "JA-native data piece. Use BOJ Japanese tables: 大企業製造業 業況判断DI, 先行き (firms' forecast). Make clear 予測 comes from the Tankan's own 先行き, and Daiwa/Resona are economists' views. Keep ロイター短観 out. Snippet sources unverified; hold until actual is read. Overlaps 03.",
+      "nyw-eic": "The four-rung ladder with a last rung that lights up is a vivid structure and a reusable chart. The December actual is missing and the forecasts are snippets. Overlaps 03. Hold until BOJ data is retrieved. Keep Reuters Tankan out of the ladder.",
+      "qa-director": "Third Tankan item in three days; the ladder mixes Resona, Reuters-related and Daiwa sources. The December actual is missing. Weakest assumption: that the 'Dec 2025 at 15' and 'Sept +24 / forecast +21' values are BOJ-table values. Reuters Tankan is a different survey. Merge with 03 and read BOJ tables first.",
+      "research-director": "A forecast-versus-actual ladder is a clean, falsifiable data frame. The December actual is not retrieved, forecasts are snippets, and a 2025 figure is mixed with 2026 values. Reuters Tankan correctly excluded. Overlaps -03; merge."
+    },
+    "est_cost_usd": {
+      "model_usage": 5,
+      "paid_generation": 0
+    },
+    "rank": 4
+  },
+  {
+    "topic_id": "NYW-20261215-04",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "A Five-Year Pause on AI Chatbot Toys: Albany Regulates Before the Market Exists",
+    "total_score": 60.5,
+    "scores": {
+      "storytelling": 8.0,
+      "asset_value": 6.0,
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 14.0,
+      "differentiation": 4.0,
+      "information_value": 10.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "concern",
+      "creative-director": "pass",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "The toy is not on the shelf, the law is: a strong hook with real JA and tech-policy appeal. The signing date and bill text are unverified. Child-safety tone needs care. Reusable as a state AI regulation template.",
+      "cfo": "Tech-policy and compliance audience gives decent CPM, LinkedIn and legal-tech sponsor fit, strong JA potential. Bill text and date unverified; child-safety tone. Model usage 1.3, spend 0. Founder decision.",
+      "creative-director": "A toy shelf dissolving into statute text is a strong, original macro conceit. Generate it with no branded toys or characters. Bill text is free to quote briefly. Few numbers, so the story is carried by the visuals.",
+      "growth-director": "Inferred. AI toys plus child safety is a strong EN and JA hook and works on short video. Few outlets read the bill text, so that is the edge. Signing date and text are unverified. Tone care needed.",
+      "localization-director": "Real JA angle: Japan's AI玩具 and キャラクター玩具 industry (Bandai, Sanrio, Takara Tomy) and the soft-law AI事業者ガイドライン give a clear contrast. Terms: AIチャットボット玩具, 一時停止 (moratorium, not 禁止). Child-safety tone careful. Verify signing date.",
+      "qa-director": "The proposer found no signing date or bill number; the source is a generic news-list page. Weakest assumption: that a five-year pause was enacted and covers what the title says. 'Regulate before the market exists' is interpretive. Read the chaptered bill first; hold until in ledger. Novel and a good JA fit if verified.",
+      "research-director": "Statute-first reading of scope, enforcement and sunset is original and bill text is a primary source. Signing date and bill number are unconfirmed. Cross-state comparison only with citations. Careful child-safety tone."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.3,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 5
+  },
+  {
+    "topic_id": "BZA-20261215-06",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "How to Read a Central Bank Decision Day: Statement, Vote, Outlook",
+    "total_score": 59.5,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 7.0,
+      "audience_demand": 16.0,
+      "differentiation": 3.0,
+      "storytelling": 7.0,
+      "asset_value": 8.0,
+      "information_value": 8.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "speculative"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Reusable on every central bank meeting; evergreen JA and EN search, brokerage and education sponsor fit. Overlaps 14 Dec BOJ item; keep to method. Model usage 7, spend 0.",
+      "creative-director": "Highlighting statement sentences against a generated night-Tokyo skyline is workable and reusable on every meeting. Use short BOJ quotes only and check terms. Visually austere. The method framing avoids forecasting. Overlaps the 14 Dec BOJ item.",
+      "growth-director": "Inferred; BOJ 17-18 Dec is the biggest scheduled event this week with the poll expecting a hike. A reusable reading order is a strong evergreen and suits JA beginners. Overlaps -12 and -14; consolidate into one BOJ package around the decision.",
+      "localization-director": "JA-native with global value. Terms: 金融政策決定会合, 政策金利 (無担保コールレート翌日物), 賛否 (vote split), 展望レポート and 総裁会見. Reading order suits beginners. Forecast poll cited as 予想 only. Decision is 18 Dec JST, so JA timing matters. Poll single-source.",
+      "nyw-eic": "A repeatable reading order for decision day is a strong evergreen asset that can be reused at every meeting. The live 18 Dec example adds timeliness. The poll is single-source and cited as expectation only. Keep it a method, not a forecast. Overlaps 12 and 14.",
+      "qa-director": "Method is evergreen, but the 17-18 Dec date and the 70-economist poll are single-source (investinglive). Weakest assumption: that a reading template adds value beyond the 14 Dec BOJ pieces. Overlaps 12 and 14. Do not state the poll as fact; use BOJ statement and the schedule; no hike-timing prediction.",
+      "research-director": "Reading-order template is helpful and reusable, with BOJ statements as primary sources. It is a generic explainer, and the poll is a single secondary source. Overlaps the 14 Dec BOJ item and -14. Moderate originality."
+    },
+    "est_cost_usd": {
+      "model_usage": 7,
+      "paid_generation": 0
+    },
+    "rank": 6
+  },
+  {
+    "topic_id": "BZA-20261215-03",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Beyond the Headline DI: What Else the December Tankan Asked Companies",
+    "total_score": 57.5,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.0,
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "information_value": 11.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "storytelling"
+    ],
+    "flags": [
+      "copyright",
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "JA investor and planner audience, LinkedIn and JA premium fit. Actual tables not retrieved; repeats 14 Dec Tankan unless angle holds. Check BOJ chart terms, redraw. Model usage 8, spend 0.",
+      "creative-director": "Tokyo tower grids dissolving into survey tables is feasible with generated plates. A cell-by-cell push-in is distinctive. Actuals were not retrieved, so the chart is empty for now. BOJ chart terms need checking; redraw. Overlaps the 14 Dec Tankan topic.",
+      "growth-director": "Search: Daiwa forecast +25 confirmed; actual not retrievable. Beyond-the-headline Tankan has JA professional demand but is a second-day follow-up and risks a repeat of 14 Dec. Capex and price DIs are the edge. Overlaps -10. Hold until BOJ tables are read.",
+      "localization-director": "JA-native with real depth. Use BOJ Japanese tables: 設備投資計画, 販売価格DI, 仕入価格DI, 雇用人員判断DI. Name 大企業製造業 and 業況判断DI consistently. Do not mix with ロイター短観. Distinguish Daiwa forecast from actual. Numbers pending; hold. Check BOJ chart terms.",
+      "nyw-eic": "The 'other tables' angle has some value, but no actuals were retrieved and it repeats the 14 Dec Tankan topic. The story is unproven until the BOJ tables are read. Redraw charts and check BOJ terms. Merge with 10 rather than run separately.",
+      "qa-director": "Actuals not retrieved; the Daiwa +25 forecast is a search snippet. Weakest assumption: that other Tankan tables hold a new story relative to the 14 Dec selection, which already used the headline. Hook 'says more about the BOJ's next move' implies a conclusion. Read BOJ tables first; redraw charts per terms.",
+      "research-director": "Going past the headline DI into capex, price and employment tables is the right depth, using official BOJ data. Actuals were not retrieved. Overlaps the 14 Dec Tankan item and -10. Redraw charts."
+    },
+    "est_cost_usd": {
+      "model_usage": 8,
+      "paid_generation": 0,
+      "notes": "Official data only."
+    },
+    "rank": 7
+  },
+  {
+    "topic_id": "BZA-20261215-12",
+    "brand": "BZA",
+    "category": "experimental",
+    "title": "Statement Diff: What Changed Between Two BOJ Statements",
+    "total_score": 57.0,
+    "scores": {
+      "monetization": 4.0,
+      "feasibility_cost": 2.5,
+      "cinematic": 9.0,
+      "audience_demand": 13.0,
+      "differentiation": 4.5,
+      "storytelling": 8.0,
+      "asset_value": 8.0,
+      "information_value": 8.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "cinematic",
+      "differentiation",
+      "feasibility_cost",
+      "information_value",
+      "monetization"
+    ],
+    "flags": [
+      "budget",
+      "copyright",
+      "legal",
+      "localization",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "cfo": "Reusable diff format for Fed and ECB, learning value, revenue indirect. Engineering time unbudgeted and speed pressure raises error risk; quote short passages per BOJ terms. Model usage 4, spend 0.",
+      "creative-director": "Two pages sliding together with glowing changed words is a distinctive, reusable format across Fed and ECB. Diff tooling is unbudgeted engineering. Quote short BOJ passages only, official English. Speed pressure risks errors and needs a QA gate.",
+      "growth-director": "Inferred. A BOJ statement diff is highly distinctive, shareable on X and Shorts, and reusable for the Fed and ECB. Decision-day timing gives a built-in audience. Engineering time is unbudgeted and speed raises error risk. Pilot with a QA gate.",
+      "localization-director": "JA angle is real: 声明文の語句の変化 matter to BOJ watchers (例: 「引き続き」). But the diff must use official JA text (声明文 in Japanese), not machine-translated English; BOJ English is a translation and differs. Short quotes only, cite terms. Speed raises error risk; QA gate. JA-first build.",
+      "nyw-eic": "A statement diff shows what moved without commentary bias, and the tooling carries over to the Fed and ECB. Quote short passages only, cite BOJ terms, and use the official English text. Needs a QA gate on speed. Engineering time is unbudgeted.",
+      "qa-director": "Speed pressure plus translation risk: a wrong highlight on a market-moving statement is a credibility event. Engineering excluded from cost. Weakest assumption: that BOJ terms permit side-by-side reproduction and that the official English is released in time. Short quotes only. Run a dry run on the previous statement first.",
+      "research-director": "A text-diff of official statements is a novel format using primary sources and little commentary bias. It carries little analysis on its own and has speed-versus-accuracy risk. Quote short passages only; check BOJ terms. Engineering unbudgeted."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0,
+      "notes": "Needs diff tooling; engineering time excluded."
+    },
+    "rank": 8
+  },
+  {
+    "topic_id": "NYW-20261215-08",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Two Forecasters, One City: Where IBO and the Mayor's Budget Office Differ",
+    "total_score": 56.8,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 8.0,
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 9.0,
+      "audience_demand": 8.0,
+      "differentiation": 3.8,
+      "information_value": 11.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Forecasters disagree is a good tension and the OMB versus IBO table is a durable reference for finance readers. The cited report is from June and unopened, so the December basis must be confirmed. Pull every dollar figure from the documents.",
+      "cfo": "Municipal-bond analysts and budget watchers suit B2B sponsors and a premium tracker idea. Dollar figures must be pulled from IBO report; December analysis unconfirmed. Model usage 1.5, spend 0.",
+      "creative-director": "A split-screen ledger with converging and diverging lines is clear and original. The figures must be pulled from the IBO and OMB documents. The baseline report is from June, so the December analysis is needed. Cheap in code.",
+      "growth-director": "Inferred. OMB-vs-IBO gap is a rare, credible angle for muni and finance readers; the audience is narrow and JA is low. Source cited is the June report, not the December one. Pull figures from the report.",
+      "localization-director": "JA angle is low. NYC's IBO vs OMB has no Japanese analogue beyond loosely 財務省 vs 内閣府 forecasts (税収見積もり) and 政府見通し vs 民間. Terms: 独立予算局, 市長府予算管理局. Needs heavy glossing. Municipal-bond readers are niche in Japan. EN-led.",
+      "qa-director": "Baseline is June 2026 IBO; the mid-December release is an assumption ('typically'), not a confirmed date. Weakest assumption: that a newer IBO analysis exists to compare with the November plan. The hook 'someone is wrong by billions' is unproven. Use figures only from reports in hand and check outcomes before framing winners.",
+      "research-director": "OMB versus IBO forecast gaps give an original, quantifiable table from primary documents. The cited report is June, not the December analysis, so the timing hook is unverified. Pull figures from the PDF; check later outcomes."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 9
+  },
+  {
+    "topic_id": "BZA-20261215-14",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "How a Rate Hike Reaches a Company: Loans, Cash and Capex",
+    "total_score": 56.7,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.2,
+      "cinematic": 8.0,
+      "audience_demand": 14.0,
+      "differentiation": 3.0,
+      "storytelling": 7.0,
+      "asset_value": 7.0,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "speculative"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Business-owner and finance-staff audience, JA first, LinkedIn authority and bank or lender sponsor fit; evergreen. Labelled hypothetical only. Overlaps 06 and 14 Dec BOJ item. Model usage 6, spend 0.",
+      "creative-director": "Coloured fluid through pipes from the central bank to factories, shops and banks is a clear, original metaphor, cheap in vector or 3D. Label the hypothetical amounts. Overlaps the 14 Dec BOJ item; keep it explanatory.",
+      "growth-director": "Inferred. Rate-hike transmission is high-interest for JA business owners and fits the BOJ week, with moderate EN. Overlaps -06 and the 14 Dec BOJ item. The worked corporate example is the edge. Best as the second part of the BOJ package.",
+      "localization-director": "JA-native and relevant: 変動金利 vs 固定金利, 短プラ, 預金金利 and 利払い負担 touch business owners directly. Use 政策金利 引き上げ transmission, and label the example as 仮の数値. Distinguish forecast (〜と予想) from decision. Hold wording until 18 Dec JST outcome. Overlaps 06; keep explanatory.",
+      "nyw-eic": "Following one quarter-point from the central bank to a borrower and a saver is a clear, practical arc for business owners. Hypothetical amounts must be labelled. No growth predictions. Overlaps 06 and the 14 Dec BOJ item, so sequence it after 06.",
+      "qa-director": "Third BOJ-themed pitch today; the 1.25% to 1.5% hike expectation is single-source. Weakest assumption: that a transmission explainer is not just generic textbook content with an invented example. Hypotheticals must be labelled; keep outcome-neutral and no loan advice. Merge with 06.",
+      "research-director": "Transmission explainer using an invented example, so no data depth. BOJ definitions are primary but the poll is a single secondary source. Overlaps -06 and the 14 Dec BOJ item. Label hypothetical amounts. Merge with -06."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 10
+  },
+  {
+    "topic_id": "BZA-20261215-07",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Customer Prepayments: When Clients Help Pay for the Data Center",
+    "total_score": 56.5,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 8.0,
+      "audience_demand": 11.0,
+      "differentiation": 3.5,
+      "storytelling": 8.0,
+      "asset_value": 7.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "LinkedIn authority for finance and AI-infrastructure readers, good CPM, evergreen. Figures secondary; verify in 10-Q, accounting nuance needs QA. Overlaps earlier capex pieces. Model usage 7, spend 0.",
+      "creative-director": "Two-way money flow between a building and a customer is clear minimal vector work, cheap to build. A labelled hypothetical example supports it. Figures come from a secondary article, so confirm them in the 10-Q. No Oracle logos.",
+      "growth-director": "Inferred. Customer prepayments as AI-capex financing is a fresh explainer on a hot theme, with EN demand above JA. Figures come from the June article; use the 10-Q. Pairs with -01, but accounting nuance needs QA.",
+      "localization-director": "JA angle is moderate: 前受金 and 契約負債 (contract liabilities) are standard JA accounting terms, so the concept lands. Gloss 顧客前受金 vs 借入 vs 増資. Oracle-centred, so add a Japanese contrast if possible. Figures from secondary article; use 10-Q. Accounting nuance needs QA. EN-led.",
+      "nyw-eic": "'The customer paid first, so the risk moves' is a clear arc and a durable explainer. The figures come from a secondary article and need the 10-Q. Accounting nuance needs QA review. Keep the hypothetical example labelled. Overlaps earlier capex pieces, so sequence it.",
+      "qa-director": "Capex $90-95B, $20-25B prepayments and $70B net come only from Motley Fool, from June; later Oracle releases may have changed them. Weakest assumption: that June capex guidance still stands after the December quarter. The prepayment-as-deferred-revenue mapping needs 10-Q support. Overlaps 14 Dec capex item. Rebuild from the latest 10-Q.",
+      "research-director": "Prepayments as contract liability is a real, differentiated explainer if tied to the 10-Q balance sheet and cash flow. Figures currently come from a secondary article. Accounting accuracy needs QA. Overlaps earlier capex pieces."
+    },
+    "est_cost_usd": {
+      "model_usage": 7,
+      "paid_generation": 0
+    },
+    "rank": 11
+  },
+  {
+    "topic_id": "NYW-20261215-10",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "The Pension Behind the State: How the Common Retirement Fund Works",
+    "total_score": 53.5,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 8.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 6.0,
+      "audience_demand": 10.0,
+      "differentiation": 3.0,
+      "information_value": 10.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Teachers and troopers owning a slice of every big company is a good frame. It is a durable long-form explainer with search value and JA investor interest. The report is unopened, so add no numbers until read. Differentiate from the 13 Dec topic.",
+      "cfo": "Investor and public-employee audience; evergreen long-form search traffic with finance sponsor fit. Report unopened and overlaps 13 Dec topic. Model usage 2.0, spend 0.",
+      "creative-director": "Ledger pans and Wall Street facades risk stock or generic imagery, so generate the plates. Report numbers give real charts once read, such as asset allocation. Long-form evergreen potential. Overlaps the 13 Dec topic.",
+      "growth-director": "Inferred. Pension-fund explainer has steady evergreen search in EN and moderate JA interest in public pensions and investors. Hook is good. Report unopened. Overlaps the 13 Dec state financial condition piece.",
+      "localization-director": "Good JA fit: GPIF and 年金積立金 are mainstream topics, so NY's Common Retirement Fund gives a clear comparison (運用, 株式保有, スチュワードシップ). Terms: 州職員退職年金基金. Do not equate it with 厚生年金. Gloss ACFR as 年次包括財務報告書. Report unread; hold figures. Strong evergreen.",
+      "qa-director": "Report unopened; the hook 'teachers and troopers own a slice' is generic and unsourced as to holdings. Weakest assumption: that the ACFR gives the ownership detail the hook implies. Overlaps 11 and the 13 Dec financial-condition explainer. Pick one ACFR piece. Add numbers only from the document, with fiscal year-end stated.",
+      "research-director": "The ACFR is a primary, data-rich source and explains an important structure. The report is unread so no numbers are supportable yet. Standard explainer originality. Differentiate from the state financial condition item."
+    },
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 12
+  },
+  {
+    "topic_id": "NYW-20261215-07",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Twelve Months of the Empire Index: A 2026 Reading in One Chart",
+    "total_score": 53.0,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 8.0,
+      "monetization": 5.0,
+      "feasibility_cost": 3.0,
+      "cinematic": 10.0,
+      "audience_demand": 8.0,
+      "differentiation": 3.0,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "budget",
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Twelve readings in one self-drawing line is a strong cinematic data piece and a reusable chart asset. Sources are official PDFs but unopened, and 12 are needed. Overlaps 06, so make it the primary. Cost is plausible.",
+      "cfo": "Reusable chart asset with finance-student and data audience; moderate CPM, no direct sponsor. Twelve PDFs of manual extraction raise labour. Overlaps 06. Model usage 1.8, spend 0.",
+      "creative-director": "A line drawing itself month by month with sub-index layers is a strong, code-built data set-piece. It is a reusable annual template. Needs 12 PDFs extracted, which is manual work. Overlaps item 06; sequence them.",
+      "growth-director": "Inferred. A year-in-one-chart series view is shareable for data audiences and reusable. It needs 12 PDFs, and some sources listed are only 3 months. Overlaps -06; merge into one data product.",
+      "localization-director": "JA angle is moderate: a year-in-one-chart suits Japanese data-minded readers, and the visual is language-neutral if labels are bilingual. Terms: 地区連銀, 構成指数 (sub-index), 新規受注, 雇用. Needs JA axis labels and 出典. Overlaps 06; schedule after it. Twelve PDFs unread.",
+      "qa-director": "Third Empire-themed pitch in two days. Sources listed are only 3 of 12 PDFs, none reached. Weakest assumption: that all twelve PDFs are retrievable and comparable; some URL patterns differ. Manual extraction cost is understated. 'Volatile series' is asserted before any data. Defer until after 06 and fold in as a chart.",
+      "research-director": "A twelve-month sub-index ledger is reusable primary data with real depth. Only three PDFs are cited and URL patterns vary, so all must be retrieved. Overlaps -06. Series view is the better of the two."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.8,
+      "paid_generation": 0,
+      "notes": "manual data extraction"
+    },
+    "rank": 13
+  },
+  {
+    "topic_id": "NYW-20261215-16",
+    "brand": "NYW",
+    "category": "experimental",
+    "title": "Albany Glossary: Twenty Budget and Policy Terms in Plain Japanese and English",
+    "total_score": 53.0,
+    "scores": {
+      "storytelling": 5.0,
+      "asset_value": 9.0,
+      "monetization": 5.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 6.0,
+      "audience_demand": 12.0,
+      "differentiation": 4.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "monetization"
+    ],
+    "flags": [
+      "localization"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "pass"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "A glossary tells little story, but it is the best reusable asset here. It is a bilingual JA/EN term bank with SEO and card-deck interactivity, and it supports other topics. Each term needs an official citation. Translation needs localisation review.",
+      "cfo": "Reusable SEO and newsletter sign-up asset for JA expatriates; sponsor fit possible (relocation, finance services). Translation review adds effort; card-deck build cost may grow. Model usage 2.0, spend 0.",
+      "creative-director": "A bilingual card-flip interface is cheap, reusable and original. It has little narrative and no data-viz. Needs JA localisation review. Motion works for Instagram teasers. Cite an official source on every card.",
+      "growth-director": "Inferred. A bilingual Albany glossary targets an underserved JA niche, supports SEO, and is reusable. Total volume is small. Translation needs localisation review. Strongest fit with the JA audience-building goal among NYW.",
+      "localization-director": "The only JA-first idea here, and a real reader need. Quality risk is terminology: use established renderings (例: 州予算局, 州会計監査官, 歳入見込み) and flag terms with no clean equivalent instead of coining. Needs native JA review, not machine translation, plus a card-length check. Cite official sources per term. Strong.",
+      "qa-director": "Useful reusable JA asset with a low legal profile. Weakest assumption: that twenty terms can each be cited to an official document and translated accurately; Japanese equivalents for Albany-specific terms are contested. Needs localisation review and a style rule for transliteration. Does not need the interactive deck to start.",
+      "research-director": "A cited bilingual glossary is a useful reusable asset, with official definitions as sources. Data depth is limited by design. Terminology must be checked by JA localisation review. Sources are unverified."
+    },
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 14
+  },
+  {
+    "topic_id": "BZA-20261215-11",
+    "brand": "BZA",
+    "category": "data_journalism",
+    "title": "The Memory Capex Ladder: What Micron Says It Will Spend",
+    "total_score": 51.0,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 10.0,
+      "differentiation": 3.0,
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "information_value": 8.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "storytelling"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Semiconductor analyst audience, LinkedIn authority, newsletter value. Aggregator capex figures pending 8-K; overlaps 04 and capex tracker. Model usage 5, spend 0.",
+      "creative-director": "Cleanroom light trails turning into rising bars are generatable and logo-free. Capex figures from the aggregator must be replaced by 8-K text. Table data supports a real chart. Overlaps item 04 and the capex tracker.",
+      "growth-director": "Inferred. Micron capex has strong EN investor interest on the AI supply chain, and JA interest runs through equipment suppliers. Figures are aggregator-sourced and the report date is unconfirmed. Overlaps -04 and -15; fold into -04.",
+      "localization-director": "JA angle is moderate: Kioxia, Tokyo Electron and Japanese materials suppliers give a hook, but only if sourced. Terms: 設備投資額, 四半期. Figures from aggregators pending 8-K. Overlaps 04 and the capex tracker. EN-led; JA short only after 8-K confirms.",
+      "nyw-eic": "A capex trajectory is a useful series, but the figures are from an aggregator and the story is plain. Overlaps 04 and the capex tracker themes. Use only 8-K and 10-K values. Merge with 04 as one Micron package.",
+      "qa-director": "The $11.5B and $25B capex figures come from Stocktwits and are unverified. Overlaps 04 and the capex tracker selected on 12 Dec. Weakest assumption: that the first-half capex guide is correctly quoted. Table must come from the 8-K and 10-K only; hold until the quarter is out. Merge with 04.",
+      "research-director": "A capex table by quarter from the 8-K and 10-K would have real depth. Current figures are from Stocktwits and the new quarter is unreported. Overlaps -04 and the capex tracker themes. Merge with -04."
+    },
+    "est_cost_usd": {
+      "model_usage": 5,
+      "paid_generation": 0
+    },
+    "rank": 15
+  },
+  {
+    "topic_id": "BZA-20261215-04",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Micron's Quarter, Read From the Filing: GAAP, Adjusted and Capex",
+    "total_score": 50.7,
+    "scores": {
+      "monetization": 7.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 6.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.2,
+      "storytelling": 6.0,
+      "asset_value": 5.0,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "cinematic",
+      "differentiation",
+      "feasibility_cost",
+      "information_value",
+      "storytelling"
+    ],
+    "flags": [
+      "legal",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Semiconductor investor audience, high CPM, timely traffic. Report date unconfirmed and snippet guidance figures implausible; risk of idle spend. Not investment advice. Model usage 6, spend 0.",
+      "creative-director": "Wafer macro must be generated, not company imagery. A guidance-versus-actual split screen is simple. Report date is unconfirmed and the aggregator guidance looks implausible. Hold until the 8-K exists. Add a not-advice label.",
+      "growth-director": "Inferred. Mega-deal rumor interests JA and EN readers, but the proposal's date for Micron's report is unconfirmed and its guidance figures are suspect. Preview coverage is crowded. Advice risk. Run only if the 8-K confirms and the date is firm.",
+      "localization-director": "JA angle is moderate: Japanese memory-related suppliers (Tokyo Electron, Advantest, Kioxia) are a hook but must be sourced. Terms: 半導体メモリ, HBM, 会計基準 vs 調整後. Report date unconfirmed and aggregator guidance suspect. Investment-advice disclaimer in JA. EN-led.",
+      "nyw-eic": "'Now we check' is a decent frame, but the report date is unconfirmed and the guidance figures are doubtful. It is also a near-repeat of the 14 Dec Micron item. Run only if the date is confirmed, from the 8-K alone. No price talk.",
+      "qa-director": "Report date unconfirmed; guidance figures come from an aggregator and a Stocktwits article. Overlaps the 14 Dec Micron Thursday selection. Weakest assumption: that the report lands this week. The $61.5B guide must cite Micron's 8-K, not social-finance pages. Not-advice label; no price-reaction claims. Publish only after the release.",
+      "research-director": "Guidance-versus-actual scorecard is sound in principle but the report date is unconfirmed and the $61.5B guidance looks implausible. Aggregator sourcing only. Investment-advice risk. Script only after the 8-K is released."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0,
+      "notes": "Only if report date confirmed."
+    },
+    "rank": 16
+  },
+  {
+    "topic_id": "NYW-20261215-15",
+    "brand": "NYW",
+    "category": "experimental",
+    "title": "Governor-Speak: A Text Analysis of a Year of Hochul Press Releases",
+    "total_score": 49.7,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 7.0,
+      "monetization": 4.0,
+      "feasibility_cost": 3.2,
+      "cinematic": 8.0,
+      "audience_demand": 8.0,
+      "differentiation": 4.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "monetization",
+      "storytelling"
+    ],
+    "flags": [
+      "legal",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "bza-eic": "Text analysis of a year of releases is a fresh experiment and a reusable dataset with good bar-race visuals. The scraping terms need clearing first, and results are interpretive. Publish the method and caveats. Moderate cost.",
+      "cfo": "Reusable dataset and data-viz appeal, but revenue unproven. Scraping terms of use need review (not blocking if titles only, within site terms). Model usage 2.5, spend 0.",
+      "creative-director": "A bar race of term frequency on dark ground is code-generated and distinctive. Scraping terms of use need checking first. Title-only counts limit depth. Avoid overreach in the interpretation. Reusable dataset and pipeline.",
+      "growth-director": "Inferred. Text-analysis bar races are distinctive and shareable with data audiences, with modest JA pull. Scraping terms must be cleared first, and interpretive overreach is a risk. Cost is the highest of the NYW set. Pilot at most.",
+      "localization-director": "Moderate JA fit: text analysis of government releases appeals to data-minded readers, and the method travels. Caution: word-frequency in English does not map to Japanese terms, so do not compare directly. Gloss 頻出語 and 報道発表資料. Scraping terms need check. Hedge interpretation (〜を示唆).",
+      "qa-director": "Scraping site terms are unchecked and the proposal calls it a hypothesis generator. Weakest assumption: that title word counts show 'changing priorities' rather than press-office habit. Interpretive overreach risk about a named official. Check terms and robots first; use titles only; publish method and caveats.",
+      "research-director": "Original corpus method and reusable dataset, but it is a hypothesis generator with interpretive overreach risk. Scraping must be checked against site terms. Title-only counts are shallow. Publish method and caveats."
+    },
+    "est_cost_usd": {
+      "model_usage": 2.5,
+      "paid_generation": 0,
+      "notes": "scripting and analysis"
+    },
+    "rank": 17
+  },
+  {
+    "topic_id": "NYW-20261215-06",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Empire State Survey December: What Manufacturers Upstate and Downstate Say",
+    "total_score": 49.3,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "monetization": 6.0,
+      "feasibility_cost": 4.8,
+      "cinematic": 8.0,
+      "audience_demand": 8.0,
+      "differentiation": 2.0,
+      "information_value": 8.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "A monthly factory-mood read suits a data series and a newsletter product. But the December release is unconfirmed and the proposal says no numbers until then. Hold copy until the PDF is opened. Pair with 07 rather than running both.",
+      "cfo": "Recurring monthly newsletter data product for trader and business audience; good CPM and LinkedIn fit. Hold copy until December PDF is opened. Model usage 1.2, spend 0.",
+      "creative-director": "Diffusion-index bars with a monthly sweep are templatable and cost almost nothing. December figures are unconfirmed, so prebuild and fill after reading the NY Fed PDF. Redraw charts rather than copying them.",
+      "growth-director": "Inferred. Empire survey is wire-commodity data, and the December figure is unconfirmed. It already ran as a topic on 14 Dec. Works as a fast X post once the PDF is read. Overlaps -07. Hold.",
+      "localization-director": "JA finance readers know 日銀短観 and regional Fed surveys, so comparison is natural. Gloss 拡散指数 and note the Empire index is a net share, not a 業況判断DI. Use 製造業景況指数. December result unconfirmed; hold JA copy until the PDF is read. Overlaps 07.",
+      "qa-director": "Near duplicate of 14 Dec Empire State item, which drew concerns on unconfirmed data. The December release and figures are unconfirmed and the proposal admits conflicting results. Weakest assumption: that the release is out and its numbers are known. Publish only after the official PDF is read; do not run alongside 07.",
+      "research-director": "Official NY Fed survey is a strong source class, but the December release is unconfirmed and the cited PDF is the November one. Monthly index recap is modest. Hold until the PDF is opened; fold with -07."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.2,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 18
+  },
+  {
+    "topic_id": "BZA-20261215-15",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "GAAP Versus Adjusted: Why One Company Has Two Profit Numbers",
+    "total_score": 49.0,
+    "scores": {
+      "monetization": 6.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 7.0,
+      "audience_demand": 10.0,
+      "differentiation": 2.5,
+      "storytelling": 6.0,
+      "asset_value": 7.0,
+      "information_value": 6.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Evergreen retail-investor SEO with good CPM and brokerage fit. Snippet figures look unusual and need 8-K confirmation; avoid implying misreporting at a named company. Model usage 6, spend 0.",
+      "creative-director": "A figure splitting into two mirrored columns is a clean teaching visual, easy in code. The snippet figures look unusual and are unverified, so use a reconciliation table from the real 8-K. Do not imply misreporting by the named company.",
+      "growth-director": "Inferred. GAAP vs adjusted is crowded, with steady EN beginner search. Snippet figures look implausible and the named company risks an implied misreporting claim. Publish only if the 8-K reconciliation is read. Overlaps -04.",
+      "localization-director": "JA angle is moderate: 非GAAP vs 会計基準 (日本基準/IFRS/米国基準) is a known theme, and Japanese firms use 調整後営業利益 and 事業利益. Terms: 調整表 (reconciliation). Snippet figures look implausible; do not publish until 8-K confirms. Avoid implying misreporting. EN-led, with a Japanese example.",
+      "nyw-eic": "'Two profit numbers' is a good hook, and reading a reconciliation table is a durable skill. But the snippet figures look unusual and are unverified. Do not publish unless the 8-K confirms them. Avoid implying misreporting by a named company.",
+      "qa-director": "Snippet figures (GAAP net income $37.70B, $32.87 EPS, adjusted guide $38.15) are unverified and look like mixed periods or measures. Weakest assumption: that the snippet reflects the 8-K. Naming Micron as an example of GAAP/adjusted divergence may imply misreporting; proposal acknowledges. Use the 8-K reconciliation only.",
+      "research-director": "Generic GAAP versus adjusted teaching. The snippet figures ($37.70B net income, $32.87 EPS) look implausible and are unverified. The 8-K reconciliation table is a good primary source, but the piece lacks timing. Risk of implying misreporting."
+    },
+    "est_cost_usd": {
+      "model_usage": 6,
+      "paid_generation": 0
+    },
+    "rank": 19
+  },
+  {
+    "topic_id": "NYW-20261215-11",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "How to Read a State Annual Financial Report (ACFR) Without an Accounting Degree",
+    "total_score": 48.5,
+    "scores": {
+      "storytelling": 5.0,
+      "asset_value": 7.0,
+      "monetization": 6.0,
+      "feasibility_cost": 3.5,
+      "cinematic": 7.0,
+      "audience_demand": 8.0,
+      "differentiation": 2.5,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "pass",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "A how-to-read guide has modest narrative drive, but the audited-versus-budget angle gives tension. It is a strong reusable literacy asset for Zendesk and search. Documents are unopened. It overlaps 10 and the 13 Dec topic, so sequence them.",
+      "cfo": "Evergreen finance-literacy search traffic suits accounting-software and education sponsors, reusable template. Overlaps 10 and 13 Dec explainer; differentiate. Model usage 2.0, spend 0.",
+      "creative-director": "Annotated document close-ups are cheap and a good teaching format. Use public state PDFs. The visuals are austere, with few set-pieces. Overlaps the 13 Dec financial-condition explainer. A reusable how-to-read template.",
+      "growth-director": "Inferred. How-to-read-financial-reports is a crowded genre with a steady beginner audience. The real-document walkthrough helps a little. Overlaps -10 and the 13 Dec explainer; bundle as one ACFR piece.",
+      "localization-director": "Moderate JA value: comparison with 有価証券報告書 and Japanese national accounts (国の財務書類, 地方公会計) is natural. Terms: 包括的年次財務報告書 (ACFR), 財政状態計算書 / 純資産, 活動計算書. US government accounting is accrual-based, unlike Japan's cash-based budgets. Overlaps the 13 Dec piece.",
+      "qa-director": "Sound evergreen with an official primary document, low legal risk, no figures asserted. Weakest assumption: that 'the audited number versus the budget number' contrast is findable in the ACFR without a hand-built reconciliation. Differentiate from the 13 Dec condition explainer and 10; open the PDF first.",
+      "research-director": "Primary documents are available and a walkthrough is useful, but the how-to format is generic. Documents unread. Overlaps the pension ACFR item and the 13 Dec condition explainer. Could merge with -10."
+    },
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 20
+  },
+  {
+    "topic_id": "NYW-20261215-01",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Day One of Legal Sales in Manhattan: What the Dispensary Opening Tests",
+    "total_score": 47.5,
+    "scores": {
+      "storytelling": 9.0,
+      "asset_value": 6.0,
+      "monetization": 4.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 8.0,
+      "audience_demand": 9.0,
+      "differentiation": 2.0,
+      "information_value": 5.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "repetitive",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "veto",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "QA veto",
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "One storefront as a policy test is a clear hook. The release is unread and the source is a listing page. Cannabis ad policies limit platform reach, and Japanese relevance is modest. Perishable after the event. Read the release before drafting.",
+      "cfo": "Strong NY interest and retail-real-estate fit, but cannabis content is restricted on major ad platforms and limits sponsors. Release not yet read. Model usage 1.5, paid spend 0, within USD 0 limit. Founder decision.",
+      "creative-director": "Dusk storefront must be generated or illustrated; no real shop, signage or brand footage. Licence-timeline typography is cheap. Release unread, little data to chart. Cannabis ad policies limit platform reach.",
+      "growth-director": "Search: the Governor's 29 Dec Manhattan first-sale announcement and Housing Works opening are dated 2022. The 2026 claim may be a stale listing mistaken for new news. Verify the date from the primary release first. If real, EN local demand is good; JA is weak. Founder decision.",
+      "localization-director": "JA angle is moderate to thin. Japan treats cannabis as strictly illegal, with 大麻取締法 and the recent 使用罪 amendment, so tone must be neutral and non-promotional. Use 成人向け大麻 (adult-use), not 解禁 alone. Warn Japanese travellers that US legality does not apply to them. Primary release unread. EN-led.",
+      "qa-director": "Core premise is false for 2026. Search shows the 29 December Manhattan (Housing Works) first adult-use sale was announced 21 Dec 2022 and happened 29 Dec 2022. The listing is stale or mis-dated, so 'Day One' and 'why now' are unsupportable. Weakest assumption: that the date is a 2026 event. Veto; re-scope as an anniversary only if wanted.",
+      "research-director": "Licence-rule and rent-exposure mapping could be useful, but only a news listing is cited and the release is unread. No sales data exists yet. Needs OCM rules and the announcement text. Cannabis ad-policy risk."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "text and stock/own graphics"
+    },
+    "rank": 21
+  },
+  {
+    "topic_id": "BZA-20261215-09",
+    "brand": "BZA",
+    "category": "evergreen",
+    "title": "Why Every Company Has a Different Year: Fiscal Calendars Explained",
+    "total_score": 46.8,
+    "scores": {
+      "monetization": 4.0,
+      "feasibility_cost": 4.8,
+      "cinematic": 9.0,
+      "audience_demand": 10.0,
+      "differentiation": 2.0,
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "information_value": 5.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "nyw-eic": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Top-of-funnel short-form awareness, low RPM, little sponsor fit; low differentiation. Cheap, own vector graphics, model usage 4, spend 0. Fiscal year-ends must come from 10-Ks.",
+      "creative-director": "Concentric calendar wheels rotating out of sync is an elegant, fully original code animation. Perfect for Shorts, Reels and TikTok. Year-end dates must come from 10-Ks. Low data depth but a strong template. Reusable.",
+      "growth-director": "Inferred. Fiscal-calendar explainers are a crowded beginner genre with steady search and good short-form fit in both languages. The proposal itself notes low differentiation. Year-end dates must come from 10-Ks. A top-of-funnel asset, not a lead.",
+      "localization-director": "Good JA/EN fit: 3月決算 vs 5月決算 is common knowledge for JA investors, and the comparison error is real. Terms: 決算期, 第2四半期, 会計年度 vs 暦年. Careful: Japan's 'FY2026' means the year starting April 2026; Oracle labels differently. Take dates from filings. Low differentiation.",
+      "nyw-eic": "The calendar-wheels visual is neat and fits top-of-funnel shorts. Differentiation is low, though. Fiscal year-end dates must come from 10-Ks, not inference. Fine as a short companion to 01 and 08.",
+      "qa-director": "Low differentiation, as the proposal admits. Weakest assumption: the thesis states year-end dates by inference from reporting quarters ('fiscal year ends in May'); must come from 10-Ks. Oracle's year ending 31 May is right but unsourced in the file. Micron 'late summer' is vague. Fold into a short, not a lead.",
+      "research-director": "Beginner explainer with low differentiation, as the proposal admits. Fiscal year-end facts are checkable from 10-Ks, but nothing original. Useful only as a short graphic. Cited sources are an IR date notice and a press release."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 22
+  },
+  {
+    "topic_id": "NYW-20261215-05",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Hochul at the Abundance Conference: Can Albany Build Faster?",
+    "total_score": 46.8,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 5.0,
+      "monetization": 5.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 6.0,
+      "audience_demand": 9.0,
+      "differentiation": 2.8,
+      "information_value": 9.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "pass",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "Who signs the permit is a decent line, but keynotes are rhetoric and the transcript is unopened. The commitment-versus-measure checklist is reusable. Overlaps the 13 Dec housing topics. Proceed only if concrete commitments are found.",
+      "cfo": "Developer and real-estate B2B audience suits construction and proptech sponsors. Transcript unopened; overlaps housing topics. Model usage 1.4, spend 0.",
+      "creative-director": "A commitment checklist over a generated construction time-lapse works, but avoid stock footage and the governor's likeness. The checklist is the real asset and is reusable. Transcript unopened. Overlaps housing topics.",
+      "growth-director": "Inferred. Abundance is a live policy theme with developer and urbanist readers; JA pull is weak. Commitment-versus-enacted checklist is a decent edge. Transcript not opened. Adjacent to the 13 Dec permits piece.",
+      "localization-director": "Moderate JA fit: Japan's 規制緩和, 建築確認 and 人手不足 in construction give a contrast, and the 'abundance' movement is little known in Japan. Gloss as 「豊かさ(アバンダンス)」政策 with a short explanation, not a literal translation. Permitting terms: 許認可, 調達. Transcript unread. EN-led.",
+      "qa-director": "Transcript unopened, and the 13 Dec housing tracker plus the 14 Dec housing/rent topics already crowd this lane. Weakest assumption: that a speech holds checkable commitments rather than rhetoric. The 'who signs the permit' hook implies a finding not yet made. Run only if at least three concrete, dated commitments are found.",
+      "research-director": "Commitment-versus-enacted-measure check is a good frame, but the transcript is unread and no enacted measures are identified. Currently a news-listing citation. Overlap risk with housing items."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.4,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 23
+  },
+  {
+    "topic_id": "NYW-20261215-02",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "After Stewart-Cousins: Who Runs the State Senate Now",
+    "total_score": 46.7,
+    "scores": {
+      "storytelling": 7.0,
+      "asset_value": 4.0,
+      "monetization": 3.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 5.0,
+      "audience_demand": 11.0,
+      "differentiation": 3.2,
+      "information_value": 9.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "pass",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Succession rules can carry a story, but the death dates conflict and the source is an unopened listing. Successor speculation is a tone risk. Low JA value and perishable. Verify dates and conference rules, and keep it factual.",
+      "cfo": "Institutional credibility value, but a political death and succession topic is brand-unsafe for sponsors. Date conflict between sources adds rework. Model usage 1.2, spend 0. Founder decision.",
+      "creative-director": "Chamber architecture needs generated plates; no real likenesses or funeral footage. A succession diagram is easy but static. Recent death calls for restraint. Death date conflicts between sources.",
+      "growth-director": "Inferred, no search. Albany insiders care; general EN reach is modest and JA is near zero. Rule-of-succession explainer is a modest edge. Death-date conflict between sources must be resolved. Tone risk; founder decision.",
+      "localization-director": "JA angle is low: state Senate leadership succession has little Japanese pull. Terms: 多数党院内総務, 州上院. Recent death requires 追悼 tone and exact dates, and the 26/27 Nov conflict must be resolved. Avoid successor speculation. EN/LinkedIn only; no JA adaptation.",
+      "qa-director": "Death is corroborated: governor releases and several outlets confirm her death on 26/27 Nov 2026, with lying in state on 9 Dec and the funeral on 11 Dec. Weakest assumption: that the succession rules can be sourced from conference rules, not press. Say 'reported' on the date discrepancy; no successor guesses; respectful tone. The hook 'a gavel changes hands' is too light.",
+      "research-director": "Succession-rule explainer is legitimate, but the death date conflicts between listings (26 vs 27 Nov) and no conference rules are cited. Successor speculation must be excluded. Tone and accuracy risk is high."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.2,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 24
+  },
+  {
+    "topic_id": "BZA-20261215-05",
+    "brand": "BZA",
+    "category": "current_news",
+    "title": "Toyota Industries: Verifying a $42 Billion Buyout Report",
+    "total_score": 45.3,
+    "scores": {
+      "monetization": 3.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 4.0,
+      "audience_demand": 13.0,
+      "differentiation": 3.8,
+      "storytelling": 7.0,
+      "asset_value": 4.0,
+      "information_value": 6.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "legal",
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag",
+      "sensitive topic"
+    ],
+    "comments": {
+      "cfo": "Single weak source and possible non-story; revenue only if confirmed. Named companies need legal review before any publication (not yet blocking, research only). Cheap: model usage 4, spend 0.",
+      "creative-director": "A live confirmed or unconfirmed checklist is clever but minimal. No Toyota logos, vehicles or factory footage. A single weak source means no data to chart. Named companies require legal review. Verification is the story.",
+      "growth-director": "Inferred. A verify-the-rumor story on a famous Japanese group has strong JA appeal and builds trust. Single weak source means it may be a non-story. Named companies need legal review. Publish only if TDnet confirms; otherwise a short X note.",
+      "localization-director": "Strongest JA interest but riskiest: Toyota group restructuring, 豊田自動織機 TOB, and 親子上場 are active JA stories. Single Russian-wire source; publishing unverified buyout figures about named firms risks 風評. Use 〜と報じられた only with TDnet confirmation. Check 適時開示 first. Dollar figure doubtful. Hold until filed.",
+      "nyw-eic": "Verifying a rumour as the story is a good trust move, and the checklist visual is clean. But the only source is a single weak outlet, named companies raise legal risk, and it may be a non-story. Research only. Publish nothing until TDnet confirms.",
+      "qa-director": "One obscure outlet, with a $42B figure that conflicts with what I recall of the 2025 Toyota Industries take-private structure; it may be a rehash of an old deal. Weakest assumption: that this is new 2026 news. Naming Toyota entities on an unverified figure is risky. Hold; verify on TDnet and write nothing until confirmed.",
+      "research-director": "Verification-first is honest, but the sole source is a single obscure outlet with a $42B claim and an unsupported Seven&i link. Risk of amplifying an unfounded report about named firms. Run only if TDnet confirms; otherwise drop."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0,
+      "notes": "Research only until confirmed."
+    },
+    "rank": 25
+  },
+  {
+    "topic_id": "NYW-20261215-12",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "The Financial Control Board: The Oversight Body Few New Yorkers Know",
+    "total_score": 43.5,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 6.0,
+      "monetization": 3.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 6.0,
+      "audience_demand": 7.0,
+      "differentiation": 3.5,
+      "information_value": 8.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "pass",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "pass",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "A rescue-era board still in the room is an intriguing hook for a history-plus-policy explainer. Evergreen value is decent. Sourcing is only a Comptroller remarks page, so statutory and historical claims need primary documents. Own graphics only.",
+      "cfo": "Niche civic and history audience, low CPM, no sponsor fit. Own graphics only, cheap. Historical claims need sourcing. Model usage 1.8, spend 0.",
+      "creative-director": "A typographic history sequence from own graphics is feasible. Avoid archival photos or footage with unclear licensing. Historical claims need sources. Timeline visuals are fine but data-light.",
+      "growth-director": "Inferred. The little-known oversight board hook gives curiosity and history appeal, but the audience is local and narrow, with low JA. The August remarks are old as a news peg. Overlaps budget explainers.",
+      "localization-director": "JA angle is moderate to thin. Japan's closest parallel is 財政再建団体 (Yubari 2007) and 地方財政健全化法, which can make a vivid contrast. Terms: 財政管理委員会 (not 財政統制). Historical claims need sources. 1975 crisis background must be glossed. EN-led with optional JA short.",
+      "qa-director": "A neglected topic with statutory, checkable facts. Weakest assumption: that the 'still watches the books' claim matches the board's current status (control vs review periods) in law; verify against state statute, not the remarks alone. Do not invent history. Own graphics only; no archival photos.",
+      "research-director": "Civic-history explainer supported by one OSC remarks page. Statute and history are not yet sourced. No new analysis and the timing hook is five months old. Low data depth."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.8,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 26
+  },
+  {
+    "topic_id": "NYW-20261215-03",
+    "brand": "NYW",
+    "category": "current_news",
+    "title": "Schumer 2028: What an Open Senate Seat Means for New York's Money Politics",
+    "total_score": 43.2,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 4.0,
+      "monetization": 3.0,
+      "feasibility_cost": 4.2,
+      "cinematic": 4.0,
+      "audience_demand": 12.0,
+      "differentiation": 2.5,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "sensitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "concern",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "The two-years-away repositioning hook is thin. The analysis is speculation framed as questions, and the statement text is unconfirmed. Partisan risk is high with little data asset. Hold unless a sourced funding angle emerges.",
+      "cfo": "Partisan political framing limits ad and sponsor fit; LinkedIn authority only. Speculation labelling needed. Cheap: model usage 1.0, spend 0. Founder decision.",
+      "creative-director": "Capitol imagery tends to default to stock or news footage, so generate it instead. No data to chart and the content is speculative. A typographic film is cheap but thin. Likely better as text.",
+      "growth-director": "Inferred. Schumer name draws EN clicks and some JA interest, but political commentary is crowded. Statement not yet read. Speculative framing cuts differentiation. Founder decision.",
+      "localization-director": "JA angle is moderate: Japanese readers follow Schumer as Senate Democratic leader, and the US-Japan relationship matters. Use 民主党上院院内総務 and 2028年に引退表明. Partisan framing needs neutral JA rendering. Do not read his decision as policy signalling to Japan. Primary text unread. EN-led.",
+      "qa-director": "Statement text not opened; the thesis on federal funds and campaign capital is largely speculation. Weakest assumption: that a retiring senator's exit measurably changes funding competition two years out. The hook 'repositioning starts now' implies named actors are maneuvering. Attribute only the statement; partisan-framing check; no candidate naming.",
+      "research-director": "Thesis admits uncertain effects; the analysis is a set of questions. Statement text is unread and no funding data is cited. Partisan framing risk. Low originality unless federal-funding roles are sourced."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.0,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 27
+  },
+  {
+    "topic_id": "NYW-20261215-13",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "Restore New York: How a State Grant Turns Vacant Buildings Into Housing",
+    "total_score": 42.3,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 5.0,
+      "monetization": 4.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 6.0,
+      "audience_demand": 7.0,
+      "differentiation": 2.8,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "cinematic",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "copyright",
+      "localization",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "legal/copyright flag"
+    ],
+    "comments": {
+      "bza-eic": "Eighty million and a boarded-up block is a visual hook, but outcome data may be thin and the announcement is unverified. Local focus gives low JA value. Needs programme rules and award data from primary sources before it can proceed.",
+      "cfo": "Local-government and developer audience with some real-estate sponsor fit, but low JA demand. Outcome data may be thin; announcement date unverified. Model usage 1.4, spend 0.",
+      "creative-director": "Before-and-after building transitions depend on real building imagery. Use only public-domain or own images, or generated illustration. Award data may be thin. Instagram suits it, but the visuals are hard to source cheaply.",
+      "growth-director": "Inferred. Local-government niche with no JA pull. Grant explainers are common and outcome data may be thin. Visual before-and-after suits Instagram, with a low discovery ceiling. Announcement date unverified.",
+      "localization-director": "JA angle is real but thin: 空き家問題 and 地方の中心市街地活性化 are strong Japanese themes, so a contrast on vacant-building conversion works. Terms: 空き家, 用途転換. Grant programme itself is niche. Announcement date unverified. Avoid implying equivalence with 補助金. EN-first.",
+      "qa-director": "The tenth round of $80M is unverified and undated; outcome data may not exist. Weakest assumption: that 'whether it works is measurable' with public data. Before-and-after imagery needs genuine public-domain or own footage. Treat as a programme explainer until awards and results are read.",
+      "research-director": "Programme outcomes could be measurable, but only a news listing is cited and the announcement is unverified. Award data may be thin. Programme-rules review alone is low originality."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.4,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 28
+  },
+  {
+    "topic_id": "NYW-20261215-09",
+    "brand": "NYW",
+    "category": "data_journalism",
+    "title": "Do State Audits Get Fixed? Scoring Follow-Up Recommendations",
+    "total_score": 40.5,
+    "scores": {
+      "storytelling": 6.0,
+      "asset_value": 5.0,
+      "monetization": 3.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 6.0,
+      "audience_demand": 6.0,
+      "differentiation": 3.0,
+      "information_value": 7.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "sensitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [
+      "sensitive topic"
+    ],
+    "comments": {
+      "bza-eic": "Seven recommendations, three fixed is a crisp hook, but the sample is tiny and the full list is unread. Accountability tracking could be a repeatable template. Low JA value. Expand the sample before claiming any pattern.",
+      "cfo": "Compliance and accountability readers; trust asset, low CPM, no clear sponsor. Small sample and audit list incomplete. Model usage 1.2, spend 0.",
+      "creative-director": "Checklist ticks over document scans are simple and legible. Use public OSC excerpts only, and redraw them. The sample is small, so the chart will be sparse. Suits Shorts or cards better than long video.",
+      "growth-director": "Inferred. Niche accountability audience, no JA pull. Scorecard concept is fresh, but the sample is small and the batch is from October. Suits an X thread or Zendesk post, not a lead.",
+      "localization-director": "JA angle is low: Japan's 会計検査院 follow-up (是正措置の状況) is a loose parallel, but Japanese readers have no stake in NY state IT audits. Terms: 州会計監査官, 勧告 (recommendations), 実施済み/一部実施. Small sample must be hedged. EN/Zendesk-led only.",
+      "qa-director": "Evidence is one October audit (3 implemented, 4 partial) and the proposal admits a small sample. Weakest assumption: that the batch gives an 'agencies get audits fixed' rate. The hook risks reading one IT audit as a verdict on the state. Pull the full batch and earlier ones before any title; name agencies only as the audit does.",
+      "research-director": "Tabulating follow-up audit outcomes is a sound accountability frame from OSC primary documents. One batch gives a small sample and only one audit is described. Need the full list; no rate claims beyond the batch."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.2,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 29
+  },
+  {
+    "topic_id": "BZA-20261215-13",
+    "brand": "BZA",
+    "category": "experimental",
+    "title": "Filing-First Shorts: Three Numbers, 30 Seconds, Page on Screen",
+    "total_score": 39.7,
+    "scores": {
+      "monetization": 3.0,
+      "feasibility_cost": 4.5,
+      "cinematic": 6.0,
+      "audience_demand": 8.0,
+      "differentiation": 2.2,
+      "storytelling": 5.0,
+      "asset_value": 6.0,
+      "information_value": 5.0
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value",
+      "monetization",
+      "storytelling"
+    ],
+    "flags": [
+      "localization",
+      "repetitive",
+      "speculative",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "cfo": "pass",
+      "creative-director": "concern",
+      "growth-director": "concern",
+      "localization-director": "concern",
+      "nyw-eic": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "cfo": "Zero-cost pilot with learning value; revenue indirect, low short-form RPM. No analytics baseline connected. Resembles rejected 14 Dec evidence-label idea; keep scope small. Model usage 4, spend 0.",
+      "creative-director": "A filing page zooming to the highlighted figure is simple and cheap in vertical. It is similar to the evidence-label idea rejected on 14 Dec. Value is the experiment, not the visuals. Keep it a pilot. Screen-capture only, no licensed footage.",
+      "growth-director": "Inferred. A retention test is useful for growth learning, but there are no analytics to measure it, and it is a near-repeat of the evidence-label idea rejected on 14 Dec. Standalone shorts have weak discovery. Defer until analytics are connected.",
+      "localization-director": "JA angle is moderate: 出典を画面に出す is valued by JA audiences, but US filings (10-K) and TDnet pages differ in layout and language. Use a Japanese 決算短信 example in at least one test. Short on-screen JA labels are needed. Similar to rejected evidence-label idea; keep pilot scope.",
+      "nyw-eic": "'Every number comes with its page' fits the claim ledger, but this is a meta-format with little story and resembles the 14 Dec evidence-label proposal. No analytics baseline exists. Pilot on already-verified figures only. Keep the scope small.",
+      "qa-director": "The proposal itself notes similarity to the 14 Dec evidence-label idea, which was a rejected pitch. Weakest assumption: that a retention test can be read without baseline analytics, which are not connected. It depends on confirmed filing numbers from other pieces. Defer until analytics exist.",
+      "research-director": "Retention pilot, not an information product. No baseline analytics are connected and no evidence base exists. Resembles the rejected 14 Dec evidence-label idea. Value arises only from measured results."
+    },
+    "est_cost_usd": {
+      "model_usage": 4,
+      "paid_generation": 0
+    },
+    "rank": 30
+  },
+  {
+    "topic_id": "NYW-20261215-14",
+    "brand": "NYW",
+    "category": "evergreen",
+    "title": "Caucus 2026: A Primer on What Albany Will Fight About in January",
+    "total_score": 38.5,
+    "scores": {
+      "storytelling": 4.0,
+      "asset_value": 4.0,
+      "monetization": 4.0,
+      "feasibility_cost": 4.0,
+      "cinematic": 5.0,
+      "audience_demand": 9.0,
+      "differentiation": 2.0,
+      "information_value": 6.5
+    },
+    "missing_dimensions": [],
+    "low_confidence": [
+      "audience_demand",
+      "differentiation",
+      "information_value"
+    ],
+    "flags": [
+      "localization",
+      "repetitive",
+      "weak-evidence"
+    ],
+    "verdicts": {
+      "bza-eic": "concern",
+      "cfo": "pass",
+      "creative-director": "pass",
+      "growth-director": "pass",
+      "localization-director": "concern",
+      "qa-director": "concern",
+      "research-director": "concern"
+    },
+    "hard_control_hits": [],
+    "comments": {
+      "bza-eic": "An agenda primer lacks narrative drive. The guide is unopened and its edition is unconfirmed, as in the prior meeting's similar item. It goes stale once the session starts. Drop unless the guide proves current and rich.",
+      "cfo": "Newsletter growth and civic newcomers; low CPM, no sponsor. Seasonal, time-limited value before January session. Guide unopened. Model usage 1.4, spend 0.",
+      "creative-director": "A calendar sweep into agenda cards is clean and cheap. It is mostly typography, with no data-viz. Works as an Instagram card set or a newsletter. Guide unread, so the five questions are not yet fixed.",
+      "growth-director": "Inferred. Session-preview primers have seasonal EN interest, and the newsletter fit is good. The Comptroller guide is unread and the format is a generic primer. Pairs with -16; the hook depends on -02.",
+      "localization-director": "JA angle is low: a state legislative session primer is niche for Japanese readers, with only a loose parallel to 通常国会 and 予算案. Guide unread and session start unverified. Terms: 州議会, 会期. Recommend EN newsletter only, or fold into the glossary (16).",
+      "qa-director": "The guide is unopened, and the same idea was flagged on 14 Dec as a near-repeat of a rejected Comptroller-report digest. Weakest assumption: that 'Caucus 2026' exists and is neutral. Session start date unverified. Drop unless the document is opened and a distinct angle exists; JA value low.",
+      "research-director": "Summary of an issues guide with no analysis of its own. Guide unread, edition and date unconfirmed. Session date needs verification. Low originality; useful only as a short card format."
+    },
+    "est_cost_usd": {
+      "model_usage": 1.4,
+      "paid_generation": 0,
+      "notes": ""
+    },
+    "rank": 31
+  }
+]
