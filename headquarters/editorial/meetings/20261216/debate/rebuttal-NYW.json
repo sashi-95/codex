@@ -1,0 +1,59 @@
+[
+  {
+    "topic_id": "NYW-20261216-01",
+    "response": "revise",
+    "revised_thesis": "The New York City Comptroller's capital debt report of 1 December 2026 projects how much room remains under the City's debt limit, and the projected room is smaller at the end of the path than at the start. This is the Comptroller's projection, not a ceiling on borrowing, not a forecast of actual borrowing and not a default or fiscal-stress signal. Every figure on screen is labelled as the Comptroller's projection with the report date and an as-of date, and only figures traced to that report page are used. A one-line comparison with the prior-year report (44.4B falling to 26.9B by July 2028) shows this is an annual series, not a new crisis. The 'spending its headroom' hook and the credit-card metaphor are dropped.",
+    "accepted_fixes": [
+      "Concede that QA could not corroborate the FY2027 figures. Use only figures from the 1 December Comptroller capital debt report that the proposer opened, with page references in the claim ledger, and state the as-of date. Do not publish any number that cannot be traced to that page.",
+      "Quote the 45.1B, 24.9B, 22.8B and 14.9% / 15.0% figures only after each is confirmed on the report page. Any figure that fails confirmation is cut from the script and the visual.",
+      "Label every figure on screen as the Comptroller's projection, with the as-of date.",
+      "Remove 'spending its headroom' and the credit-card-limit metaphor. State explicitly that this is not a default signal.",
+      "Add a one-line comparison with the FY2026 report (44.4B to 26.9B by July 2028) so the story is a year-over-year series, not a new-crisis framing.",
+      "Describe the 22.8B state-change item only in the report's own words, with its effective date. If the report does not say whether it is added capacity or a change in exemption rules, leave it out.",
+      "Keep the projection-versus-limit distinction in the JA text and avoid wording that reads as default risk."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261216-02",
+    "response": "concede",
+    "revised_thesis": "A definitions-first explainer of how the New York City debt limit and the Transitional Finance Authority exemption are described in the City Charter, the State Constitution and the Comptroller's report. It runs only after NYW-01 is approved and published, and it does not repeat NYW-01's figures. It explains terms, not the cause of any projected movement. The 22.8B change is mentioned only if at all in the report's own words. Any statement of the TFA exemption rules is held until a person with legal or municipal-finance background has reviewed it.",
+    "accepted_fixes": [
+      "Cite the Charter and State Constitution text and the full Comptroller report for the debt limit and the TFA rules, not only the press release.",
+      "Do not state the 153.9B limit or 108.8B counted debt until each is confirmed in the full report.",
+      "Sequence after NYW-01. No shared figures; this piece focuses on definitions (GO bonds versus TFA future tax secured bonds).",
+      "Drop the thesis that the debt limit and TFA rules 'explain' the 22.8B movement. Describe that change only in the report's own words.",
+      "Have a reviewer with legal or municipal-finance background check the TFA exemption wording before production.",
+      "If a second statutory source cannot be found, hold the topic."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261216-03",
+    "response": "revise",
+    "revised_thesis": "The New York City Comptroller's storefront vacancy dashboard (updated 24 November 2026) shows 11.32% citywide for Q3 2026 and 13.12% in Manhattan. The piece explains the Comptroller's definition of 'vacant' on screen, uses the dashboard series only, and makes no causal claim about rents. 'Storefront' appears in every title and thumbnail so it is not confused with the 12 December residential rental-vacancy piece. The 'near 20% in five neighborhoods' line, named neighborhoods, the Queens trend and the small-business net -205 are used only if confirmed in the dashboard or release. There is no footage of real shops and no implication that individual businesses are failing.",
+    "accepted_fixes": [
+      "Confirm the five neighborhoods and their rates from the dashboard or release and cite the as-of date. Drop the line if it cannot be confirmed.",
+      "Confirm 'Queens rising most since 2023' against the dashboard series, or remove it.",
+      "Explain the Comptroller's vacancy definition on screen and attribute it to the Comptroller, not to independent counts.",
+      "Keep 'storefront' in every title and thumbnail to separate it from the 12 December rental-vacancy piece.",
+      "Present the -205 small-business net change as an aggregate figure, with no individual businesses named and no failure narrative.",
+      "Run NYW-15 only after this piece, not in parallel. Use generated or code-built visuals and no footage of real shops.",
+      "No rent causality; keep to the dashboard methodology."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261216-11",
+    "response": "revise",
+    "revised_thesis": "Hold until newsletter No. 119 is opened and the geography, index and period of each series are recorded. The piece then compares only like with like, or labels each figure with its geography (citywide rents versus Manhattan sale prices). The title no longer says rents and sale prices are 'pulling apart' unless the two series share a basis. The piece must state what it adds to the 12 December vacancy and 14 December rent coverage; otherwise it is deferred to a later slot. The pied-a-terre estimate is cut or isolated with its own source and carries no causal claim.",
+    "accepted_fixes": [
+      "Concede the comparison risk. Open newsletter No. 119 and record the geography, index and period of every series before charting. Cite the page for each figure, including rents +5.8% and roughly 40% since October 2019.",
+      "Retitle so each figure carries its geography, or compare like with like. Drop 'pulling apart' if the bases differ.",
+      "Concede the overlap: this would be the third housing-rent piece in five days. State the new angle against the 12 and 14 December pieces, or defer the topic to a later slot.",
+      "Drop the pied-a-terre estimate (563M, 7,489 properties), or show it separately with its own source and no causal link to rents or prices.",
+      "Treat the newsletter as the Comptroller's analysis and attribute it to the Comptroller. Look for the underlying data release for the headline figures."
+    ],
+    "disputed": null
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "topic_id": "BZA-20261216-01",
+    "response": "revise",
+    "revised_thesis": "Conditional on Accenture's Oct 1 Q4 FY26 results release or 8-K being opened and entered in the claim ledger: what Accenture's own guidance range of $18.95B to $19.60B (a $650 million range, arithmetic) does and does not tell us before the Dec 17 results. Guidance alone does not measure enterprise AI demand; GenAI bookings are used only if Accenture discloses them. Published once, before the 8:00 a.m. ET Dec 17 release, as a pre-registered test, or else switched to the post-results version, never both. No consensus figures.",
+    "accepted_fixes": [
+      "Cite Accenture's Oct 1 results release or 8-K for the guidance, including the local-currency growth range and FX assumption; the 2% to 6% and about 1% headwind figures from secondary sources are unverified and are dropped unless confirmed in the release.",
+      "State on screen that revenue guidance does not measure AI demand; tie the test to GenAI bookings only if Accenture discloses them.",
+      "Drop the 'what it is really betting on' framing.",
+      "Publish before the Dec 17 release or switch to the post-results version; do not publish both.",
+      "Remove the $19.36B consensus figure; use only company-published data.",
+      "Share assets and templates with BZA-12 and BZA-13-style experiments rather than paying twice.",
+      "Every figure is read from the primary release before publication; the CME secondary page and the date announcement are not figure sources."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-02",
+    "response": "revise",
+    "revised_thesis": "Conditional on Nike's Q1 FY27 press release being opened and every figure entered in the claim ledger: three pre-registered metrics and their thresholds, written down and published before the Dec 17 after-close release, to check what Nike's own results say about its turnaround. The Pace programme is described in Nike's words and attributed as the company's framing, not adopted as our lens. Nike figures (revenue, gross margin, Converse, Nike Direct, Pace savings, outlook wording) are unverified until read from the primary release. This is the single Nike piece; BZA-13 is not run in parallel.",
+    "accepted_fixes": [
+      "Open the Nike Q1 release and confirm every figure and the outlook wording before production; nothing in the proposal is shown on screen until then.",
+      "Pre-register the three metrics and thresholds in the draft and publish before the release, so the test cannot be adjusted after the fact.",
+      "Use only company-published figures; no consensus numbers.",
+      "Attribute the Pace 'operating-model overhaul' wording to Nike and keep our own framing separate.",
+      "Decide that this is the Nike piece and BZA-13 is not run in the same cycle.",
+      "Stagger from BZA-01 so two earnings-day pieces do not compete for the same slot."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-03",
+    "response": "revise",
+    "revised_thesis": "Japan's October 2026 exports, from the customs tables: about 11.77 trillion yen, +20.5% y/y, a record and the 14th straight gain. The piece shows the base effect as arithmetic only, not a forecast, and notes that imports also rose 21.6% and that price effects are part of the nominal figure. No weak-yen causal claim unless customs or Reuters states it. Scheduling follows the customs release calendar for the November print.",
+    "accepted_fixes": [
+      "Correct September to the customs table figure (resolve 16.5% versus 16.7%) and confirm the 11,765,501M yen and 9,708,885M yen figures against the customs tables before publication.",
+      "Confirm the November release date on the customs calendar and schedule around it; drop the 'what the November print must beat' hook if the print lands before publication.",
+      "Remove the weak-yen causal claim unless Reuters or customs states it; mention the price effect and the import rise.",
+      "Present the base effect as arithmetic, not a forecast.",
+      "Drop the chip-equipment +49.7% figure unless it is read from the customs tables; a secondary analysis site is not a source."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-04",
+    "response": "concede",
+    "revised_thesis": "Held. No production until the Cabinet Office second-preliminary GDP table and the MOF corporate-statistics release are opened. If cleared: what the second-preliminary GDP revision says about capex, shown as a hypothesis ('did companies keep building?') and not a conclusion, with GDP capex and MOF corporate capex kept apart because their bases differ. The BOJ link is stated only as 'expected, not decided'. All figures (-0.8% annualised, capex +1.8% q/q, external demand -0.7 pt) are unverified news-summary numbers until read from the primary tables.",
+    "accepted_fixes": [
+      "Open the Cabinet Office second-preliminary table and the MOF release and cite both before drafting.",
+      "Label the capex-resilience claim as a hypothesis in the title or subhead.",
+      "Keep the BOJ link as 'expected, not decided'; a hike to 1.5% is a market expectation, not a fact.",
+      "State the difference between GDP capex and MOF corporate capex when pairing them, or do not pair them.",
+      "Hold production and spend ($4 model usage) until the primary tables are opened."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-05",
+    "response": "revise",
+    "revised_thesis": "TSMC's November 2026 revenue as reported in its Dec 10 filing: NT$561.91B, -4.3% m/m, +63.5% y/y; January to November NT$5,047.52B (+45.3%); October NT$586.89B is the 2026 peak. The value is the 11-month series chart built from TSMC's own monthly releases. The report gives no reason for the m/m decline, and the piece says so on screen; the 'heartbeat' image is a visual only and implies no cause. All figures are in NT$, not USD.",
+    "accepted_fixes": [
+      "Cite the TSMC 6-K as the sole source for every number, and state NT$ not USD on screen.",
+      "State on screen that the report gives no reason for the m/m decline.",
+      "Build the 11-month series from TSMC's own monthly releases, not from aggregators or Chinese-language outlets.",
+      "Confirm the source URLs in the 6-K before production, since the proposal sources are flagged unreachable.",
+      "Split with BZA-10: BZA-05 leads on TSMC; BZA-10 does not use the TSMC print as its lead."
+    ],
+    "disputed": "Low differentiation of the print is accepted, but the series chart is the product, not the headline number, and the verdict is a pass. I accept every fix and keep the topic."
+  },
+  {
+    "topic_id": "BZA-20261216-07",
+    "response": "revise",
+    "revised_thesis": "Conditional on each SoftBank notice being opened: a table of the financing instruments SoftBank has announced (bridge loans, senior notes), with amounts, dates and the stated use of proceeds, set beside SoftBank's disclosed OpenAI investment tranches. The wording matches what the notices say; if they do not map funds to tranches, the piece does not claim that they fund them. No amounts are stated before the notices are read. The Haas board appointment and the Arm link are dropped. If nothing is new versus the Dec 12 meeting coverage, the topic is dropped.",
+    "accepted_fixes": [
+      "Open each SoftBank notice and tabulate tranche amounts, dates and stated funding use before approval; notice URLs are unverified.",
+      "Replace 'how SoftBank pays' with wording that matches the notices if they do not map funds to tranches (for example, 'what SoftBank has said about its financing').",
+      "Drop the Haas and Arm angle; no implication of a conflict of interest that the sources do not allege.",
+      "Check the Dec 12 minutes and state what is new; if nothing is new, drop the item.",
+      "Every figure is read from the primary notice before publication; none are carried over from secondary reports."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-10",
+    "response": "revise",
+    "revised_thesis": "An evergreen explainer of three separate ledgers that an AI buildout touches: foundry revenue, cloud contract backlog (RPO) and customer cash flow. Each is shown as its own measure, with a visible note that the links between them are conceptual and not causal. Oracle RPO and free cash flow are shown only after the Oracle release is opened, with fiscal-period labels; the fall in RPO is shown as it is and not smoothed into a rising-demand story. TSMC is not the lead (BZA-05 leads). Visuals are generated or code-built only. Spend is capped at the template-animation estimate.",
+    "accepted_fixes": [
+      "Open the Oracle release and cite RPO and FCF with fiscal-period labels before any number is shown; the $638B and $664B figures are unverified until then.",
+      "Label every link between nodes as conceptual and add a visible 'not causal' note.",
+      "Show the RPO decline as reported and do not pair it with an 'AI demand keeps rising' claim.",
+      "Use only generated or code-built visuals; no third-party footage.",
+      "Cap spend at the template-animation estimate rather than the $8 model-usage figure.",
+      "State what is new versus the Dec 14 and Dec 15 Oracle pieces and link to them; if nothing is new, drop the item.",
+      "Do not lead with the TSMC print; the TSMC number, if used, links to BZA-05."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261216-15",
+    "response": "revise",
+    "revised_thesis": "How to read a merger-arbitrage deal spread, taught with a clearly labelled hypothetical: the spread is the market's rough estimate of the odds and timing of closing, and it also reflects financing cost, dividends and the downside price if the deal fails. At most one verified live deal is used as an example, with the company filing as the source. Verizon-Fidium is removed (no traded target), and Maeda Road-Subaru Enterprise is removed (tender offer for a majority-owned subsidiary). The Samsung-Modexus deal is not used unless it is verified against a company or regulator filing. The piece is educational and not a trading recommendation.",
+    "accepted_fixes": [
+      "Use a labelled hypothetical for the lesson, and at most one verified live deal as an example, sourced to the company filing.",
+      "Remove Verizon-Fidium from the examples, since it has no traded target or per-share price.",
+      "Remove Maeda Road-Subaru Enterprise as a teaching case.",
+      "Verify the Modexus deal against a company or regulator filing before any use; its terms are unverified until then.",
+      "Add a prominent not-advice note in JA and EN, and list what else drives the spread (financing cost, dividends, downside price).",
+      "State that a simple spread is a simplification and not a pure probability measure."
+    ],
+    "disputed": null
+  }
+]
