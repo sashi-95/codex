@@ -124,6 +124,28 @@ entries:
   category: data_journalism
   status: selected-awaiting-founder
   target_date: '2026-12-20'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-05
+  brand: NYW
+  title: '84.1% Full, $333.71 a Night: Why New York Leads the Nation in Hotels and
+    Still Trails 2019'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-03
+  brand: NYW
+  title: '21,793 Fewer Students: NYC''s Steepest School Drop Since the Pandemic'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-01
+  brand: NYW
+  title: 'No Raise on January 1: How New York''s Minimum Wage Off-Ramp Switched On'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
 scheduled_tasks:
 - id: trig_01VaxmKjh3ga3yrziBaG8jzx
   name: Daily Editorial Board meeting (06:00 ET block)

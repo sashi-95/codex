@@ -1,0 +1,127 @@
+[
+  {
+    "topic_id": "NYW-20261218-01",
+    "response": "revise",
+    "revised_thesis": "New York's statewide minimum wage will not rise on 1 January 2027, because the indexing schedule's off-ramp was triggered. The piece states the trigger exactly as the governor's own documents word it: an employment measure (total non-farm employment), not an inflation condition. The governor's proposal to refine the off-ramp, with new rates effective 1 March, is shown as pending and conditional on Legislature approval. The piece gives both sides of the off-ramp dispute as attributed positions and does not give a verdict. All rates come from the governor's page and the October 2026 memo, and none are used until read. NYW-08 (the off-ramp explainer) is absorbed as a section, so only one piece runs.",
+    "accepted_fixes": [
+      "Concede the trigger was mis-described. Replace 'inflation-indexing formula with an off-ramp clause' with the governor's own wording of the employment-based trigger.",
+      "Production is blocked until the governor's page and the October 2026 memo are opened. Take every rate ($17/$16 and $17.60/$16.55 included) and the trigger text from them. Home care aide wording is used only if the page says it.",
+      "Drop 'for the first time in years' and 'by design'. Neither is sourced and the second reads as a verdict.",
+      "Show the 1 March change as a proposal that needs the Legislature, not as a scheduled raise.",
+      "Attribute the contested positions (EPI and ALIGN opposed, governor proposing a change) and take no side.",
+      "Cap at one piece. NYW-08 becomes a section of this piece."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-02",
+    "response": "revise",
+    "revised_thesis": "The MTA board approved its financial plan, and the plan assumes fare and toll revenue growth of about 4% in some years. That is the plan's assumption, not a decision on any fare increase, which would need its own board action. The piece runs only if the budget size, the vote and the revenue assumption can be taken from MTA's own budget document or board record. NYW-11 is merged in as a sidebar and not produced separately. The piece must add an angle that the 14 December congestion-pricing piece did not cover.",
+    "accepted_fixes": [
+      "Concede $22.9B is not established. Resolve the 2026 vs 2027 budget-size mismatch from MTA's own document or board materials before any number is used. A Railway Age PDF is not a primary source.",
+      "Confirm the 11-1 vote on an MTA board record or two independent outlets. Otherwise drop the vote count.",
+      "Replace 'The fare increase is inside it, waiting for its own vote' with a statement of the plan's revenue assumption, labelled as an assumption. Add no prediction of board action.",
+      "Read the plan before using the 4% figure and its years. Get the legal distinction between approving a financial plan and approving a fare increase correct.",
+      "Merge NYW-11 as a sidebar. Produce one piece.",
+      "Add one distinct angle relative to the 14 December congestion-pricing and 13 December budget-modification explainers, and state it in the brief. If none can be found, hold the topic."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-03",
+    "response": "revise",
+    "revised_thesis": "New York City's public-school enrollment has been falling for more than a decade. The State Comptroller's report puts the decline at about 187,000 students, or 19%, from 2013-14 to 2025-26, public schools only. The piece quotes the one-year figure (21,793) only after it is traced to an exact page or table and school year. The report points to declining births and migration among the explanations, and it also notes that homeschooling has risen fourfold and that counts of students with disabilities and English language learners have risen. Every figure carries its years and its population (public only or all sectors). The 81,506 all-sector decline (2020-21 to 2025-26, public, charter and private) goes in a separate, dated panel and is not used to argue for or against 'flight'.",
+    "accepted_fixes": [
+      "Concede 21,793 must be traced. Quote it only with its exact page or table and school year. If it cannot be located in the opened report, drop it and lead with the 187,000 / 19% figure.",
+      "Concede the hook 'Mostly, they were never born' is a causal claim. Replace it with 'the report points to' wording drawn from the report's own explanation, and mention the homeschooling and student-need complications.",
+      "Label every figure with its years and population. Do not set the one-year public drop, the 12-year public decline and the all-sector 81,506 side by side without those labels.",
+      "Keep the 81,506 all-sector figure in a separate, clearly dated panel, and do not use it to argue 'not flight'.",
+      "Chalkbeat's ~23,000 figure is preliminary and its link is unopened. Include it only if opened, and label it preliminary against the report's audited numbers.",
+      "Drop 'steepest since the pandemic' unless a comparison table of one-year drops from the report is shown on screen."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-04",
+    "response": "revise",
+    "revised_thesis": "A short companion to NYW-03 showing that, in the State Comptroller's report, enrollment drops by about 5% on average between grade 5 and grade 6. It is a count of enrolled students and does not say where students went. The report's separate figure, that sixth-grade classes are about 15% smaller than kindergarten classes, is shown as a different measure. The pandemic-era single-year cohort drop of 13% stays on the visual as a caveat. Every frame carries the source stamp and year range.",
+    "accepted_fixes": [
+      "Concede 'leak' and 'where students leave the system' imply a destination the report does not state. Retitle to 'grade 5 to grade 6 enrollment drops by about 5% on average'.",
+      "Keep the report's 13% pandemic-era caveat on the visual so the 'biggest exit' reading is not implied.",
+      "Show the 5% grade 5-to-6 step and the 15% sixth-grade-vs-kindergarten gap as separate measures, and make the title match the first.",
+      "State on screen that enrollment counts also reflect transfers, retention, census timing and charter or private moves.",
+      "Run as the short companion to NYW-03, not as a standalone long-form, and publish it so it does not compete with NYW-03 at the same hour.",
+      "Put a source stamp and year range on every Instagram and TikTok frame so the caveats survive cropping."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-05",
+    "response": "revise",
+    "revised_thesis": "The State Comptroller's report on New York City's hotel market finds that, adjusted for inflation, average daily rate and RevPAR still trail 2019. The title and every on-screen mention say 'inflation-adjusted' next to ADR and RevPAR. The piece does not suggest that occupancy or visitor volume is below 2019 and notes that domestic visitors are at 98.7% of 2019. It quotes the report's own deflator and base year and its own real-terms figures. It cites the report as State Comptroller Report 6-2027 with the publication month from the cover. NYW-06 hotel-employment material is a short section of this piece.",
+    "accepted_fixes": [
+      "Add 'inflation-adjusted' next to ADR and RevPAR in the title and on screen. Do not imply the hotel market is weaker than 2019 overall.",
+      "State the deflator and base year exactly as the report gives them.",
+      "Quote the report's real-terms figures and do not compute our own.",
+      "Cite as State Comptroller Report 6-2027 with the publication month from the cover. Resolve the July 2026 file name against the October 2026 cover and use the cover date.",
+      "Fold NYW-06 into a short section. No standalone NYW-06 piece, so the cap of two on this report is respected."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-07",
+    "response": "revise",
+    "revised_thesis": "In the Comptroller's annual financial report release, special-education due-process spending rose from $1.14B to $2.36B, about 2.07 times, while rental assistance rose about 40%, from $1.34B to $1.88B. Both grew faster than total expenditure growth of 7.0%. The line-item definitions and comparison years are confirmed in the full ACFR before production. The piece makes no forecast about the January preliminary budget. The 'fourth straight year' surplus claim is kept only if the ACFR supports it.",
+    "accepted_fixes": [
+      "Concede the 'two line items that doubled' title is false for rental assistance. Retitle to 'Special-education disputes doubled; rental assistance rose 40%'.",
+      "Remove 'small' from the hook. Both items exceed $1 billion.",
+      "Open the full ACFR and confirm what DOE due-process spending covers, whether rental assistance is the same category across years, and which years are compared. The opened source so far is a press release only.",
+      "Reconcile the 40.5% in the release with the dollar figures (about 40.3% computed) and cite the release's figure with its rounding.",
+      "Support 'fourth straight year' from the ACFR or remove it.",
+      "Drop the claim that these cost drivers 'shape the January preliminary budget'. It is an unsourced forward claim.",
+      "Add one line separating this from the 15 December ACFR use and the 16 December rainy-day piece, or shorten the piece to a short."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-09",
+    "response": "revise",
+    "revised_thesis": "The State Comptroller reports that the New York City pension funds returned about 13% for the fiscal year, and estimates that the outperformance cuts required city contributions by $4.302 billion through FY2031. The piece says that is the Comptroller's estimate and gives its basis from the release. It says which funded-ratio measure the 96.1% uses, actuarial or market. The MWBE manager allocation appears in its own panel as disclosure only, with no performance comparison and no link to the 13% return. The new angle against the 15 and 16 December pension pieces is the effect on city contributions. If that is not enough, the piece is cut to a newsletter item.",
+    "accepted_fixes": [
+      "Reconcile the 14.45 vs 14.48 billion emerging-manager figure against both releases, or omit it.",
+      "State that the $4.302 billion savings is the Comptroller's estimate, and give its basis (relative to the 7.0% assumption, gross or net of smoothing) as the release does.",
+      "Present the MWBE allocation as disclosure only, in its own panel. The release gives no performance for those managers, so say nothing that implies they drove the return.",
+      "State the funded-ratio measure behind 96.1%.",
+      "Explain in the brief what is new compared with the 15 and 16 December pension pieces and the 17 December $307.4B idea. If the 'good return' angle is all that is new, shorten to a newsletter item.",
+      "Handle the diversity-program content neutrally, with no advocacy wording."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-10",
+    "response": "concede",
+    "revised_thesis": "Held. The topic does not run until the CBRE report is opened and the 11.1% is matched to a named table row, and the 19.3% is traced to the ACFR statistical section with its vacancy measure, date and data owner. If it does run, it is retitled to a definitions question, 'Which office vacancy number answers which question', and quotes neither value until both are verified. If the CBRE number cannot be matched, it is dropped and the piece is at most a definitions note.",
+    "accepted_fixes": [
+      "Concede the 11.1% is a snippet from an unopened CBRE edition and may be availability, a submarket or a different quarter. The 'both appear in print' framing may rest on a misreading.",
+      "Do not run until the CBRE report is opened and the 11.1% is matched to a named table row. Otherwise drop the CBRE number.",
+      "Trace the 19.3% to the ACFR source: which vacancy measure, which date (fiscal year-end or calendar quarter) and whose data.",
+      "Retitle to a definitions question and drop 'Is Manhattan 11% empty or 19% empty?'. Do not quote both values until verified.",
+      "Add one line separating this from the 12 December commercial real estate piece and the 17 December storefront-vacancy item. If it adds nothing, drop it."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261218-14",
+    "response": "concede",
+    "revised_thesis": "Downgraded to a short or web explainer and held until sources are read. It explains the standard ULURP steps from official City Planning material and shows the announced faster review lane as 'announced', with its legal basis, effective date, district list and the party that counts 4,400 homes all taken from the governor's 9 December release and the mayor's October release. It states what those pages say and implies no approval guarantee.",
+    "accepted_fixes": [
+      "Concede both official pages were unopened, so the 90-day lane, 12 districts, 1 January 2027 start and 4,400 homes are snippet-level claims. Open the governor's 9 December release and the mayor's October release before production.",
+      "Confirm the legal basis (rule, law or pilot), the effective date and the district list. If the lane is not in force on 1 January, say so.",
+      "Confirm whether 4,400 refers to the 90-day lane or to environmental-review changes, and who counts it. Do not tie them together in the title unless the pages do.",
+      "Soften the thesis to what the pages state. Drop 'the bottleneck being shortened is process, not permits' and 'the fastest way to build housing may be a shorter calendar', which are opinion.",
+      "Downgrade from the $3 long-form to a short or web explainer until sources are verified.",
+      "Add one line separating this from the 13 December permits tracker and the 17 December housing items."
+    ],
+    "disputed": null
+  }
+]
