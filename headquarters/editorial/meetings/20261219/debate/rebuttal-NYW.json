@@ -1,0 +1,86 @@
+[
+  {
+    "topic_id": "NYW-20261219-01",
+    "response": "revise",
+    "revised_thesis": "Held until the Census tables are opened. The only confirmed New York figures are Vintage 2025: 20,002,427 on 1 July 2025, +0.01% on the year, and -1.0% (201,269) since the 2020 Census. If a Vintage 2026 New York line is published, the piece uses only Census table figures and labels domestic migration, international migration and natural change as estimates with margins. If it is not published, the piece is retitled as a Vintage 2025 explainer or dropped. The 2020 base issue (Cornell's analysis of about 820k more counted than estimated) is mentioned once. The piece makes no claim about why people moved. NYW-11 (methods) is a sidebar and does not run separately.",
+    "accepted_fixes": [
+      "Concede that no Vintage 2026 New York line was found. No 2026 claim is made until the Census state table and methods statement are opened. If the line is not published, retitle as a Vintage 2025 explainer or drop.",
+      "Concede that the national claims (record-low growth, 17 states plus DC losing population) rest on Stateline and OPB snippets. Take them from Census tables or omit them.",
+      "Use only Census table figures. Label the three flows as estimates and give the margins.",
+      "Mention the contested 2020 base once and attribute it to Cornell's analysis. Drop any claim that the three-flow split measures the size of New York's loss.",
+      "Drop the wealth-migration and tax-flight frame. Census components show movement, not motive.",
+      "Fold NYW-11 in as a sidebar and do not run it separately.",
+      "Check the claim ledger for the 'Census items ran 17 and 18 Dec' statement. Remove it if the ledger does not support it, and add one line separating this from the earlier wealth-migration explainer."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261219-02",
+    "response": "revise",
+    "revised_thesis": "The piece states exactly what each figure covers, using the Comptroller's own wording: the $1.5B exempt amount and the $3B figure are kept as separate numbers and not read as one threshold change. It adds the Division of the Budget's stated rationale as an attributed position. It implies no wrongdoing and makes no claim about audit effects unless a specific audit is cited. It glosses the State Comptroller against Japan's Board of Audit in one line, as framing only.",
+    "accepted_fixes": [
+      "Concede the $3B and $1.5B may describe different mechanisms. Quote the OSC wording for each, keep them separate, and do not call the $3B 'unbid' spending unless OSC says so.",
+      "Add the Division of the Budget rationale, attributed, so the piece does not rest on one advocacy-adjacent source.",
+      "Remove the audit-effect claim unless an audit is cited.",
+      "Retitle away from 'Who checks the contract?' so it does not imply wrongdoing.",
+      "Gloss Comptroller vs Japan's Board of Audit in one line and cut the random-contract and local autonomy law comparison.",
+      "Add one line on why the story matters now, since it is about half a year old, or hold the topic."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261219-03",
+    "response": "revise",
+    "revised_thesis": "Rebuilt around a timeline that separates what has happened from what is projected. State sources say about 450,000 New Yorkers lost Essential Plan coverage on 1 July 2026, and about 1.3M kept coverage. If the OSC July release confirms that, the piece is retitled and the 'cliff after SFY 2028' framing is dropped. Any later projection, for example around the end of the five-year waiver term in December 2028, appears only as a projection with the assumption it depends on named. The piece runs only if the OSC release and the state notice are opened and agree on who, how many and when. It shows no faces or identifiable people.",
+    "accepted_fixes": [
+      "Concede the 450,000 may be a past event and that the 'projected cliff after SFY 2028' title may be wrong. Open the OSC release and the state notice before any number is used.",
+      "If the 450,000 already lost coverage on 1 July 2026, retitle and rebuild the piece. Do not run the 'projected' framing.",
+      "Show a timeline that separates completed events from projected ones, with the date and source for each.",
+      "Label every projection as a projection and name its assumption (1332 waiver, federal funding, end of term in Dec 2028). Drop the 'covered today vs projected loss' hook that treats both as equally certain.",
+      "Concede that the link between the July OSC release and the 450,000 is unconfirmed. If the release does not contain the figure, cite the state source instead and say so.",
+      "Because this is a health-coverage topic during open enrollment, add a line directing readers to the official state enrollment source. No faces or identifiable people.",
+      "Cap reuse of the OSC July release at two pieces."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261219-04",
+    "response": "concede",
+    "revised_thesis": "Held. The $6.4B figure is State Comptroller DiNapoli's August 2026 remarks to the Financial Control Board (more than $6.4B of underbudgeted FY2027 expenses 'not included at this time last year'), not an NYC Comptroller or City Hall figure, and it ran on 14 December. The topic does not run unless one line can state a new angle over the 14 December piece. Otherwise it is dropped or moved to January with new data from the preliminary budget. If it does run, the NYC Comptroller's figures ($8.8B FY2028 gap, $10B FY27 gap) are kept separate, the hook is rewritten as two separate forecast lines (revenue estimate and cost estimate) and not as a contradiction, and the chart shows only categories the remarks name.",
+    "accepted_fixes": [
+      "Concede the repetition. State in the brief, in one line, what is new since 14 December. If there is nothing, drop it or move it to January with new data.",
+      "Attribute the $6.4B to State Comptroller DiNapoli's August 2026 remarks to the Financial Control Board. Do not blend it with the NYC Comptroller's figures.",
+      "Rewrite the hook as two forecast lines, revenue estimate and cost estimate. Drop the 'revenue beats forecast, so why is the budget short' paradox.",
+      "Chart only named categories. No waterfall segments unless the remarks publish them. Verify the $122B to $127.7B baseline against the remarks before showing it.",
+      "Retitle so it is not close to the remarks' wording 'not included at this time last year'.",
+      "Drop the speculative January preliminary-budget reuse from the plan."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261219-06",
+    "response": "revise",
+    "revised_thesis": "The State Comptroller's December 2026 report says towns may pay for upkeep of abandoned cemeteries, and that 517 towns reported cemetery revenue and/or spending for FY2024. That figure covers all cemetery activity and does not measure abandoned-cemetery cost. The piece is retitled to what the report shows, town cemetery revenue and spending, with the abandoned-cemetery obligation presented as a separate, qualitatively described item unless the report gives a count or amount. Spending and revenue are shown as different town counts, and no net cost or cause is inferred. Imagery is abstract and respectful, with no real cemeteries or identifiable graves.",
+    "accepted_fixes": [
+      "Concede the title conflates general cemetery budgets with abandoned ones. Read the report PDF, separate abandoned-cemetery obligations from all cemetery spending, and retitle to what the data shows.",
+      "Concede that the 508 spending, 149 revenue and $5.1M figures come from a release. Verify each against the report PDF, or drop it.",
+      "Chart only counts and amounts that the report states. Mark revenue and spending coverage as different town counts, and do not present them as a net cost, since revenue can sit in separate funds.",
+      "Infer no causes.",
+      "Use generated, abstract, respectful imagery. Do not name real cemeteries or show graves.",
+      "Keep the Japan unclaimed-graves analogy as a short line of framing only."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261219-10",
+    "response": "revise",
+    "revised_thesis": "A program-level ladder of New York's federal funding ranks, labelled FY2024 on screen, with the statement that a rank reflects program size, formula design and population and not policy outcomes or fair treatment. The piece includes no 'your commute' hook, and highways is treated as its own program line apart from transit. It does not repeat the headline balance figure from the earlier piece on the same OSC release. The Japan allocation-tax comparison is either sourced and presented as framing only, or dropped.",
+    "accepted_fixes": [
+      "Label the data FY2024 on screen and state that rank reflects program design, not policy outcomes. Do not use an 'unfair treatment' reading.",
+      "Remove the commute hook, or tie it only to the highways line.",
+      "Source the Japan allocation-tax comparison and describe the structural difference (central grants vs a federal-state balance), or drop it.",
+      "Keep to program-level ranks and do not repeat the headline balance figure from the earlier piece on the same OSC release."
+    ],
+    "disputed": null
+  }
+]
