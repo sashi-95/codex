@@ -1,0 +1,14 @@
+{
+  "keyframe": {
+    "tool": "generate_image",
+    "task_id": "e4c4d286-d076-4980-96a6-c96338ea008d",
+    "ratio": "21:9",
+    "size": "2K",
+    "prompt": "A quiet white birch forest in winter fog, photographed on 35mm film with a long lens. The palette is ivory, bone white, pale grey and soft charcoal, with no blue cast. Thin trunks rise out of frame in irregular vertical rhythm, and their bark shows fine black marks. Between the trunks, at chest height, hang a few taut sewing threads in muted colours: faded ochre, slate blue, dusty rose, sage and graphite. Each thread runs from one trunk to another, so the threads form a sparse web of connections between the trees. One single thread is deep crimson, sharper and closer to the lens than the rest, and it crosses the frame from left to right and leaves the right edge. There are no people. Soft, overcast, directionless light, generous negative space, and a still, contemplative mood. There is fine film grain and a shallow depth of field, so the distant trees dissolve into mist. Restrained and minimal, like a frame from an independent art film. No text, no logos and no lens flare."
+  },
+  "clip": {
+    "tool": "generate_video",
+    "duration_s": 10,
+    "prompt": "One continuous, very slow dolly forward through the misty white birch forest, at walking pace or slower and perfectly steady. As the camera advances, new muted coloured threads appear between the trunks one by one, each pulled taut from one tree to another, until the sparse web becomes dense and quietly intricate. The connections multiply without hurry. The single deep crimson thread stays closest to the lens, and in the final seconds it slides out of the right edge of the frame while the camera keeps moving. Fog drifts gently. There are no people, no text, no cuts, no flashes and no glow. Fine 35 mm film grain, soft overcast light, and an ivory and pale grey palette. Sound: wind through bare branches, the faint creak of bark and the soft tension of thread, with no music."
+  }
+}

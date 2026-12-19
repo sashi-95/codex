@@ -1,0 +1,136 @@
+{{!< default}}
+{{!-- 33RD homepage, v0.2. Editorial copy lives in Ghost, never here:
+      Design > Theme settings (hero, current issue, footer), tag descriptions (journal threads),
+      page excerpts (Society, Collaborations, Private) and Ghost tiers (membership).
+      Every section is skipped when its content does not exist. --}}
+
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero__media">
+        {{#if @custom.hero_video_url}}
+            <video class="hero__video" data-hero-video muted loop playsinline preload="metadata"
+                   poster="{{#if @site.cover_image}}{{#match @site.cover_image "~" "static.ghost.org"}}{{asset "images/placeholder-forest.svg"}}{{else}}{{img_url @site.cover_image size="xl"}}{{/match}}{{else}}{{asset "images/placeholder-forest.svg"}}{{/if}}">
+                <source src="{{@custom.hero_video_url}}" type="video/mp4">
+            </video>
+        {{else}}
+            {{!-- Ghost's stock cover (static.ghost.org) is treated as "no cover": the forest placeholder shows instead. --}}
+            {{#if @site.cover_image}}{{#match @site.cover_image "~" "static.ghost.org"}}
+            <img class="hero__image" src="{{asset "images/placeholder-forest.svg"}}" alt="" fetchpriority="high">
+            {{else}}
+            <img class="hero__image"
+                 srcset="{{img_url @site.cover_image size="m"}} 960w, {{img_url @site.cover_image size="l"}} 1600w, {{img_url @site.cover_image size="xl"}} 2400w"
+                 sizes="100vw" src="{{img_url @site.cover_image size="xl"}}" alt="" fetchpriority="high">
+            {{/match}}{{else}}
+            <img class="hero__image" src="{{asset "images/placeholder-forest.svg"}}" alt="" fetchpriority="high">
+            {{/if}}
+        {{/if}}
+    </div>
+    <div class="hero__text">
+        {{#if @custom.hero_kicker}}<p class="hero__kicker">{{@custom.hero_kicker}}</p>{{/if}}
+        <h1 id="hero-title" class="hero__title">{{@site.title}}</h1>
+        {{#if @custom.hero_byline}}<p class="hero__label">{{@custom.hero_byline}}</p>{{/if}}
+        {{#if @custom.hero_intro}}<p class="hero__intro">{{@custom.hero_intro}}</p>{{/if}}
+        {{#get "posts" limit="1" order="featured desc, published_at desc" filter="tag:-hash-gallery" as |lead|}}
+            {{#if lead}}<a class="hero__issue" href="#issue">{{#if @custom.current_issue_label}}{{@custom.current_issue_label}}{{else}}Latest{{/if}} <span aria-hidden="true">&darr;</span></a>{{/if}}
+        {{/get}}
+    </div>
+</section>
+
+{{#get "posts" include="tags" limit="1" order="featured desc, published_at desc" filter="tag:-hash-gallery" as |lead|}}
+{{#foreach lead}}
+<section class="issue" id="issue" aria-labelledby="issue-title">
+    <p class="eyebrow">{{#if @custom.current_issue_label}}{{@custom.current_issue_label}}{{#if primary_tag}} <span aria-hidden="true">/</span> {{/if}}{{/if}}{{#primary_tag}}{{name}}{{/primary_tag}}</p>
+    <h2 id="issue-title" class="issue__title"><a href="{{url}}">{{title}}</a></h2>
+    <p class="issue__excerpt">{{#if custom_excerpt}}{{custom_excerpt}}{{else}}{{excerpt words="40"}}{{/if}}</p>
+    {{#if @custom.issue_note}}
+    <div class="issue__note">
+        <p class="eyebrow">Field note</p>
+        <p>{{@custom.issue_note}}</p>
+    </div>
+    {{/if}}
+</section>
+{{/foreach}}
+{{/get}}
+
+{{#get "tags" filter="slug:[intelligence-brief,consciousness-symbols,film-studies]" limit="3" as |threads|}}
+{{#if threads}}
+<section class="threads" aria-labelledby="threads-title">
+    <p class="eyebrow">The journal <span aria-hidden="true">/</span> Three threads</p>
+    <h2 id="threads-title" class="threads__title">Inside 33RD</h2>
+    <ul class="threads__list">
+        {{#foreach threads}}
+        <li class="thread">
+            <h3 class="thread__name"><a href="{{url}}">{{name}}</a></h3>
+            {{#if description}}<p class="thread__desc">{{description}}</p>{{/if}}
+        </li>
+        {{/foreach}}
+    </ul>
+    <a class="quiet-link" href="{{@site.url}}/journal/">The journal</a>
+</section>
+{{/if}}
+{{/get}}
+
+{{#get "posts" include="tags" filter="tag:hash-film" limit="1" order="published_at desc" as |films|}}
+{{#foreach films}}
+<section class="featured-film" aria-labelledby="film-title">
+    <a class="featured-film__link" href="{{url}}">
+        <figure class="featured-film__media">
+            {{#if feature_image}}
+            <img srcset="{{img_url feature_image size="l"}} 1600w, {{img_url feature_image size="xl"}} 2400w" sizes="100vw"
+                 src="{{img_url feature_image size="xl"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}" loading="lazy">
+            {{else}}
+            <img src="{{asset "images/placeholder-forest.svg"}}" alt="" loading="lazy">
+            {{/if}}
+        </figure>
+        <div class="featured-film__text">
+            <p class="eyebrow">33RD Films{{#has tag="#in-production"}} <span aria-hidden="true">&middot;</span> In production{{/has}}</p>
+            <h2 id="film-title" class="featured-film__title">{{title}}</h2>
+            {{#if custom_excerpt}}<p class="featured-film__excerpt">{{custom_excerpt}}</p>{{/if}}
+            <p class="featured-film__credit">Directed by Musashi Ide</p>
+        </div>
+    </a>
+</section>
+{{/foreach}}
+{{/get}}
+
+{{#get "posts" include="tags" filter="tag:hash-gallery" limit="5" order="published_at desc" as |works|}}
+{{#if works}}
+<section class="gallery-strip" aria-labelledby="gallery-title">
+    <header class="section-head">
+        <h2 id="gallery-title" class="section-head__title">Gallery</h2>
+        <a class="section-head__more" href="{{@site.url}}/gallery/">All works</a>
+    </header>
+    <div class="gallery-strip__row">
+        {{#foreach works}}
+        <a class="work" href="{{url}}">
+            {{#if feature_image}}<img src="{{img_url feature_image size="m"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}" loading="lazy">{{/if}}
+            <span class="work__title">{{title}}</span>
+        </a>
+        {{/foreach}}
+    </div>
+</section>
+{{/if}}
+{{/get}}
+
+{{#if @custom.show_society}}{{#if @site.members_enabled}}{{> "society"}}{{/if}}{{/if}}
+
+{{#get "pages" filter="slug:collaborations" limit="1" as |collab|}}
+{{#foreach collab}}
+<section class="teaser" aria-labelledby="collab-title">
+    <p class="eyebrow">By inquiry</p>
+    <h2 id="collab-title" class="teaser__title"><a href="{{url}}">{{title}}</a></h2>
+    <p class="teaser__body">{{#if custom_excerpt}}{{custom_excerpt}}{{else}}{{excerpt words="40"}}{{/if}}</p>
+</section>
+{{/foreach}}
+{{/get}}
+
+{{#if @custom.show_private_sessions}}
+{{#get "pages" filter="slug:private-sessions" limit="1" as |priv|}}
+{{#foreach priv}}
+<section class="teaser teaser--private" aria-labelledby="private-title">
+    <p class="eyebrow">By appointment</p>
+    <h2 id="private-title" class="teaser__title"><a href="{{url}}">{{title}}</a></h2>
+    <p class="teaser__body">{{#if custom_excerpt}}{{custom_excerpt}}{{else}}{{excerpt words="40"}}{{/if}}</p>
+</section>
+{{/foreach}}
+{{/get}}
+{{/if}}

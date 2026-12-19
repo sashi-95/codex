@@ -1,0 +1,216 @@
+[
+  {
+    "topic_id": "NYW-20261218-05",
+    "challenges": [
+      "Strongest proposal on the shortlist: the State Comptroller report was opened and the figures are internally consistent (84.1% x $333.71 is about $280.7; 52.4M + 12.5M is about 65M).",
+      "The headline 'still trails 2019' is true only for inflation-adjusted ADR and RevPAR; the report's text says occupancy and visitors are not described as below 2019 in the same way, and domestic visitors are at 98.7% of 2019. A reader can take the title to mean the hotel market is weaker than 2019 overall.",
+      "The inflation adjustment is the report's own deflator, not ours; the proposal does not say which price index or base year it uses.",
+      "Source file name says July 2026 while the cover says October 2026; the proposal flags this but the citation must be unambiguous.",
+      "NYW-06 is a second use of this report (cap of two); it should be a section of this piece, not a separate long-form."
+    ],
+    "required_fixes": [
+      "Title and on-screen text must say 'inflation-adjusted' next to ADR and RevPAR; do not imply occupancy or visitor volume is below 2019.",
+      "State the deflator and base year as given in the report, and cite it as State Comptroller Report 6-2027 with the publication month from the cover.",
+      "Do not compute our own real-terms figures; quote the report's.",
+      "Fold NYW-06 hotel-employment material into a short section, not a standalone piece."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261218-03",
+    "challenges": [
+      "The 21,793 figure is not mine to dismiss: the intelligence file lists it as 'last year lost 21,793' from the opened Comptroller report. My web search confirmed 187,000 / 19% (2013-14 to 2025-26) and the 81,506 K-12 all-sector decline (2020-21 to 2025-26) but did not surface 21,793 in indexed text, so it could not be independently re-confirmed. It must be traced to a table or sentence in the report.",
+      "Three different numbers (21,793 one-year public drop; ~187,000 over 12 years; Chalkbeat's ~23,000 preliminary 2026-27 drop) measure different periods and populations. A title citing 21,793 beside a thesis citing 187,000 invites confusion; the Chalkbeat link is unopened and preliminary.",
+      "The 81,506 figure covers public + charter + private for 2020-21 to 2025-26, a different base from the 187,000 public-school figure over 2013-14 to 2025-26. Using it to argue 'not flight' mixes bases.",
+      "Hook 'Mostly, they were never born' is a causal claim; the proposal's own risks say not to attribute cause beyond the report. The report mentions homeschooling up fourfold and rising student-with-disability and ELL counts, which complicate a pure births story.",
+      "Does 'steepest since the pandemic' compare one-year drops? Needs a stated comparison table."
+    ],
+    "required_fixes": [
+      "Quote 21,793 only with its exact page/table and school year; label each figure with years and population (public only vs all sectors).",
+      "Replace the hook with a report-supported statement (for example the report's own explanation of declining births and migration) or hedge it as 'the report points to'.",
+      "Treat Chalkbeat's ~23,000 as preliminary and unopened; include only if opened, and label preliminary vs audited.",
+      "Keep the 81,506 all-sector figure in a separate, clearly dated panel."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261218-01",
+    "challenges": [
+      "Web search shows the governor's page exists and states the statewide rate will not change on January 1, 2027, and that Hochul proposes legislation to refine the off-ramp with new rates effective March 1 if the Legislature approves. The core claim is therefore supported, but our own fetch of the page failed and the $17/$16 and $17.60/$16.55 figures have not been read by us.",
+      "The proposal says an 'inflation-indexing formula with an off-ramp clause' is the cause. Reporting says the trigger was a jobs measure (total non-farm employment, with private education, hospitality and retail jobs down slightly); it was not described as an inflation condition. The description of the trigger must be exact.",
+      "Hook 'for the first time in years' is unverified; the earlier indexing schedule was new, so 'first time' may be misleading.",
+      "Political framing: the off-ramp is contested (EPI and ALIGN oppose it; the governor wants to change it). 'By design' in the hook sounds like a verdict.",
+      "Home care aides 'still step up' is from a snippet and needs the governor page.",
+      "Overlap risk with NYW-08 (explainer on the same off-ramp)."
+    ],
+    "required_fixes": [
+      "Open the governor page and the governor's October 2026 memo on minimum wage rates before production; take all rates and the trigger wording from them.",
+      "State the trigger as the governor's document states it (employment measure), not as an inflation formula.",
+      "Drop 'first time in years' and 'by design' unless sourced; present the March 1 proposal as pending and conditional on the Legislature.",
+      "Cap at one piece; absorb NYW-08 as a section."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261218-10",
+    "challenges": [
+      "Only the 19.3% is from an opened source. The 11.1% is a snippet from a CBRE September edition the proposer could not open and says was labelled inconsistently; it may be availability, a submarket or a different quarter.",
+      "The framing 'both appear in print' presumes both are measuring Manhattan office vacancy. If 11.1% is not the same metric, the headline mismatch is an artefact of our reading and the piece would be built on a misreading.",
+      "The ACFR 19.3% line should be traced to the ACFR statistical section: which vacancy measure, which date (fiscal year-end June 30 vs a calendar quarter), and whose data (possibly a broker's).",
+      "Hook 'Is Manhattan 11% empty or 19% empty?' implies a conflict when the whole thesis is that definitions differ; confusing.",
+      "Overlap with the 12 Dec commercial real estate piece and the 17 Dec storefront-vacancy item."
+    ],
+    "required_fixes": [
+      "Do not run until the CBRE report is opened and the 11.1% is matched to a named table row; otherwise drop the CBRE number.",
+      "Trace the 19.3% to the ACFR source and date.",
+      "Retitle to a definitions question (for example 'Which vacancy number answers which question') without quoting both values until verified."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261218-01",
+    "challenges": [
+      "The December 18 BOJ outcome is not confirmed. My search returned nothing on a December 2026 decision (only 2025 material), so I could not verify whether the rate was changed. Intelligence on 17 Dec said a hike to 1.5% was widely expected; that is a forecast, not an outcome.",
+      "The cited primary sources are January 2026 pages, not December ones; the thesis is a wording diff against a statement that has not been opened.",
+      "Third BOJ item in a week; 14 and 15 Dec already ran hike pieces, a statement diff and a decision-day how-to. A wording diff against January 2026 is a weak baseline (a November/October 2026 baseline or the prior meeting would show the actual change).",
+      "Hook 'which one changed today?' is untestable until the text is open.",
+      "Time pressure: a decision-day piece loses its value if produced after the day, while publishing before verification is a risk."
+    ],
+    "required_fixes": [
+      "Open the December 18 statement on boj.or.jp and diff it against the immediately preceding statement, not January 2026.",
+      "State the outcome only from the BOJ statement; no forecasts or market-reaction claims.",
+      "Merge BZA-15 (document timeline) into this item as a sidebar; no separate BOJ piece.",
+      "Confirm the Summary of Opinions date (Dec 28) on the BOJ schedule page."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261218-04",
+    "challenges": [
+      "Search confirms the headline figures through secondary outlets: exports +11.5%, imports +27.5%, deficit about 1.22 trillion yen, seventh straight monthly deficit, and consensus about 602 billion yen. However, the customs link is unverified for us and the proposal's 15.1% median forecast and October's 20.5% were not confirmed.",
+      "Hook 'Record exports' is not supported: exports rose 11.5%, a slowdown, and coverage does not say record. 'Deficit more than doubled what economists expected' is roughly right (1.22T against about 0.60T) but is paired with the unsupported 'record'.",
+      "The proposal describes a figure published 'Dec 16' while its customs link is the 8 Dec first-20-days release; the right source is the MOF/Customs full-month release.",
+      "Imports driver: coverage attributes the surge to energy costs; the proposal says 'which categories drove imports' without stating this. Attribution must come from the customs tables.",
+      "Data are provisional and not seasonally adjusted, as the risks say; a 27.5% import jump needs a base-effect check (the year-ago month was a surplus).",
+      "16 Dec ran a Japan export piece; this must add the import side or be redundant."
+    ],
+    "required_fixes": [
+      "Replace the hook; remove 'record exports'.",
+      "Verify every number against the MOF/Customs November release and cite it, not StockAnalysis or Business Today.",
+      "Label data as provisional and unadjusted; give the year-ago base.",
+      "Take the import driver from the customs commodity tables.",
+      "Keep BZA-08 and BZA-12 as clearly separate follow-ups, or drop them."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261218-06",
+    "challenges": [
+      "The FSA and JPX pages are unverified and I did not test the July 2026 finalization; the effective date was not found. A governance code 'revision built for growth investment' is the proposer's reading, not a quoted statement of purpose.",
+      "'Center of gravity moved from checking boxes to spending money well' is interpretive and dramatic; the code text may not support it.",
+      "Close to 17 Dec cross-shareholdings and PBR proposals; the 17 Dec minutes show a PBR item escalated for legal and a cross-shareholdings item rejected, so the series risk is cumulative.",
+      "Legal-adjacent: a principle-by-principle summary for IR and legal teams could be read as compliance guidance.",
+      "Public comment count (147) is a search snippet."
+    ],
+    "required_fixes": [
+      "Open the FSA document and quote the revised principles; derive the thesis only from the revised text and a 2021 comparison.",
+      "Confirm the effective date and the public-comment figure.",
+      "Retitle neutrally and drop the 'center of gravity' hook unless the text says it.",
+      "Add 'not legal advice'; avoid recommending actions.",
+      "Link, do not reprint, the code text."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261218-04",
+    "challenges": [
+      "Second proposal on the same opened report as NYW-03; the cap of two is respected but the two will compete for the same audience on the same day.",
+      "Cohort attrition between 5th and 6th grade measures enrollment counts, which also reflect transfers, retention, census timing, and charter or private moves. 'Leak' and 'Where students leave the system' imply a destination the report does not state.",
+      "The 5% grade 5-to-6 step and 15% smaller sixth-grade classes versus kindergarten are different measures; the title suggests the first, the thesis states both.",
+      "The pandemic 13% single-year cohort drop was larger, so 'the biggest exit' hook is only true in average terms.",
+      "Instagram and TikTok formats can strip caveats."
+    ],
+    "required_fixes": [
+      "Retitle without 'leak' or 'leave'; say 'grade 5 to grade 6 enrollment drops by about 5% on average'.",
+      "Keep the report's pandemic-era 13% caveat on the visual.",
+      "Run as the short companion to NYW-03, not as a standalone long-form.",
+      "Source stamp and year range on every frame."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261218-07",
+    "challenges": [
+      "Title says 'two line items that doubled' but rental assistance rose 40.5% (and $1.34B to $1.88B computes to about 40.3%), so the title is false for one of the two. Only special education due-process ($1.14B to $2.36B, about 2.07x) roughly doubled.",
+      "'Two small line items' in the hook: both exceed $1 billion; 'small' is misleading.",
+      "The comparison periods and definitions (what DOE 'due-process spending' covers, whether rental assistance is the same category across years) are not verified in the full ACFR; the opened source is a press release.",
+      "The assertion that these items 'grew faster than the whole budget' is true on the figures cited (7.0% total expenditure growth), but 'the cost drivers shape the January preliminary budget' is an unsourced forward claim.",
+      "Surplus 'fell for a fourth straight year' is not in the opened release as far as the proposal says.",
+      "ACFR already used 12/15; 16 Dec had a rainy-day piece."
+    ],
+    "required_fixes": [
+      "Retitle: e.g. 'Special-education disputes doubled; rental assistance rose 40%'.",
+      "Remove 'small' from the hook.",
+      "Confirm line-item definitions and comparison years in the full ACFR before production.",
+      "Support the 'fourth straight year' claim from the ACFR or remove it.",
+      "Reconcile the 40.5% with the dollar figures and cite the release's number with its rounding."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261218-09",
+    "challenges": [
+      "Both Comptroller releases were opened, so figures are traceable, but the proposal admits an unreconciled 14.45 vs 14.48 billion emerging-manager figure.",
+      "The claim that outperformance 'cuts required contributions by $4.302 billion through FY2031' needs precise wording: is it an estimate by the Comptroller, gross or net of smoothing, and is it relative to the 7.0% assumption alone.",
+      "Repeats the pension theme: 15 Dec state pension explainer, 16 Dec NYCERS item, and a 17 Dec $307.4B pension idea shortlisted but not selected. The city funds angle may be new; the 'good return' angle is not.",
+      "Combining a performance story and an MWBE allocation in one piece risks implying a link between MWBE managers and the 13% return; the release gives no performance for them.",
+      "Flagged sensitive: diversity programs are politically contested.",
+      "Calling the funds '96.1% funded' needs the measure (actuarial vs market)."
+    ],
+    "required_fixes": [
+      "Reconcile or omit the 14.45/14.48 figure.",
+      "State that the contribution savings are the Comptroller's estimate and its basis.",
+      "Present the MWBE allocation as disclosure only, in its own panel; no performance comparison.",
+      "State the funded-ratio measure.",
+      "Explain what is new compared with the 15 and 16 Dec pension pieces, or shorten to a newsletter item."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261218-14",
+    "challenges": [
+      "Both official pages were unopened; the 90-day lane, 12 districts, January 1, 2027 start and 4,400 homes all come from snippets. The proposal's own text says 'are said to move about 4,400 homes'.",
+      "'Eligible affordable-housing rezonings' and the legal status of the lane (rule, law, pilot?) are not established; a ULURP explainer built on a lane that may not be in force on January 1 would be wrong.",
+      "The 4,400 homes figure may refer to environmental-review changes, not to the 90-day lane; the title ties both together.",
+      "'The bottleneck being shortened is process, not permits' is an interpretation.",
+      "$3 long-form on unopened sources is premature; 17 Dec ran housing items (cost burden, supply) and 13 Dec ran a permits tracker.",
+      "Hook 'the fastest way to build housing may be a shorter calendar' is an opinion claim."
+    ],
+    "required_fixes": [
+      "Open the governor's December 9 release and the mayor's October release; confirm the legal basis, effective date, district list and who counts 4,400.",
+      "Keep the explainer on standard ULURP steps (from official city planning material) and show the new lane as 'announced' until the rule text is read.",
+      "Soften the thesis to what the pages say; no implied approval guarantee.",
+      "Downgrade to a short or web explainer until sources are verified."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261218-02",
+    "challenges": [
+      "The plan PDF and amNY were unopened; the proposer admits that search results conflicted on the 2026 versus 2027 budget size, so $22.9B is not established.",
+      "The 11-1 vote is from a single secondary outlet; the vote is not in the intelligence file as confirmed.",
+      "'About 4% annual fare and toll revenue growth in 2027 and 2029' is from the plan the proposer has not read; the thesis that the budget builds in a fare hike is plausible but needs the document. Whether an 'approval' of a financial plan equals approving fare increases is a legal distinction that must be correct.",
+      "Hook 'The fare increase is inside it, waiting for its own vote' overstates certainty about future board action.",
+      "Overlaps NYW-11 (a short on the same vote; combine) and the 14 Dec congestion-pricing and 13 Dec budget-modification explainers.",
+      "The PDF is hosted by a trade publisher (Railway Age), not by the MTA."
+    ],
+    "required_fixes": [
+      "Get the figure from MTA's own budget document (or board materials) and resolve the 2026 vs 2027 mismatch before any number is used.",
+      "Verify the 11-1 vote on an MTA board record or two independent outlets.",
+      "Phrase the fare assumption as the plan's assumption, not as a decision.",
+      "Merge NYW-11 as a sidebar; do not produce both.",
+      "Add a distinct angle relative to 14 Dec congestion pricing."
+    ],
+    "verdict": "concern"
+  }
+]

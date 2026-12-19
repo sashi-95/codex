@@ -1,0 +1,72 @@
+[
+  {
+    "topic_id": "NYW-20261213-01",
+    "response": "revise",
+    "revised_thesis": "Neutral working title, final title set after the data are pulled. The question is what the latest published NYPD data show for citywide shootings and murders and for subway crime over a multi-month window, with the as-of date on screen. A rise in transit crime is stated only if the data support it over several months. This is merged with NYW-14 as one subway analysis (NYW-14 is the data core), and NYW-10 is sequenced as a CompStat explainer segment, not a separate production.",
+    "accepted_fixes": [
+      "Pull the NYPD CompStat and transit datasets before scripting. Use the latest month actually published (November if available) with its as-of date.",
+      "Drop 'Rougher Subways'. Use a neutral title. State a rise only if it holds over a multi-month window, not a one-month blip.",
+      "Merge with NYW-14 into one deliverable with one subway rate analysis. Fold NYW-10 in as an explainer segment or sequence it after.",
+      "Show a 'preliminary data, subject to revision' caveat on screen, and note definitional shifts in the transit series.",
+      "The NY1 article is a lead only, not a source for any figure.",
+      "Check EN and JA text so nothing implies a safety recommendation. No fear or complacency framing."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261213-03",
+    "response": "revise",
+    "revised_thesis": "What the Office of the State Comptroller's report says about New York's balance of payments with the federal government, in the report's own wording, for its stated fiscal year. The piece explains the method and what the measure leaves out. It does not argue that any state subsidises another. No 'flipped' claim is made unless the report states it.",
+    "accepted_fixes": [
+      "Open the OSC report itself. Quote its method and figures, and put each number in the claim ledger. The press release is a lead only.",
+      "Add a limits section covering what the measure leaves out, how federal spending is attributed (for example Medicaid, procurement, retirement), the fiscal year, and comparison to other states only if the report gives it.",
+      "Use the report's exact wording for the title. Drop 'The Return of the Negative Balance' if it is not the report's wording. Neutral tone, no advocacy.",
+      "Check the date and whether a newer OSC report exists.",
+      "Keep distinct from NYW-04 and NYW-15, with no shared charts or figures."
+    ],
+    "disputed": "The why-now is generic, as QA says. We hold that federal budget uncertainty is a legitimate evergreen hook, but we accept it is not time-sensitive and can be scheduled flexibly."
+  },
+  {
+    "topic_id": "NYW-20261213-09",
+    "response": "revise",
+    "revised_thesis": "A catalog of announced New York State FY27 tech-sector commitments (semiconductors, chip design, quantum), separating state dollars, tax incentives and private pledges. Figures come from the enacted budget and financial plan, ESD board documents and company releases. The governor's release is labeled an official claim. A 'promised vs delivered' comparison is made only if a delivered-jobs source is found.",
+    "accepted_fixes": [
+      "Add primary sources: the enacted budget bill and financial plan, Empire State Development board documents, and company releases.",
+      "Table separates state dollars, tax incentives and private pledges. No single mixed total.",
+      "Source delivered-jobs figures, or reframe as a catalog with no 'promised vs delivered' claim.",
+      "Label the governor's release as an official claim, not independent verification.",
+      "Note where FY27 commitments are multi-year, matched by private funds, or tied to earlier programs such as Micron.",
+      "Gate the $6 spend on locating the enacted appropriation and the delivered-jobs source.",
+      "Drop the 'strong JA interest' rationale unless evidenced."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261213-12",
+    "response": "revise",
+    "revised_thesis": "A neutral permit trend piece on housing permits in New York City for a stated as-of period. Permits are a leading indicator, not completions. A comparison with an official housing target is made only if the target is found in a primary document and cited. No blame is assigned and no 'permits vs promises' framing is used.",
+    "accepted_fixes": [
+      "Find the official housing target in a primary document and cite it. If not found, retitle to a neutral permit trend and drop the target comparison.",
+      "State the as-of period. Do not frame it as a full-year total before December data exist.",
+      "Say on screen that permits are not completions, that counts are lumpy, and that policy deadlines and prior rule changes affect timing.",
+      "Run extraction QA on the DOB Open Data series for duplicate job numbers and unit-count revisions.",
+      "No blame on Mayor Mamdani or any named official. Explain the definitional caveats.",
+      "Gate the $7 spend on locating the target. No production spend until then."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261213-14",
+    "response": "revise",
+    "revised_thesis": "The data core of the merged NYW-01 subway piece. It first runs a feasibility check on whether NYPD transit crime and MTA ridership can be aligned by period and geography. If they can, counts and rates are shown side by side with stated dates and confidence caveats. If they cannot, the proposal is dropped and NYW-01 runs on counts alone.",
+    "accepted_fixes": [
+      "Run a feasibility check on the data join before any production spend. Drop the rate view if the two series cannot be aligned.",
+      "Use the official NYPD transit-crime file and MTA ridership data with stated dates. Do not use the NY1 article as a source.",
+      "Report counts and rates side by side. A rate may rise, fall or stay flat, and the title is set after the result.",
+      "Drop the 'More crimes, or just more riders?' hook. No fear framing.",
+      "Combine with NYW-01 as one deliverable, with NYW-10 as an explainer segment.",
+      "Do not treat one month of change as a trend."
+    ],
+    "disputed": null
+  }
+]

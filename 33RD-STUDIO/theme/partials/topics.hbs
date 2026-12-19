@@ -1,0 +1,7 @@
+<nav class="topics" aria-label="Journal sections">
+    <ul>
+        {{#get "tags" filter="visibility:public" order="name asc" limit="12" as |topics|}}
+            {{#foreach topics}}<li><a href="{{url}}">{{name}}</a></li>{{/foreach}}
+        {{/get}}
+    </ul>
+</nav>

@@ -36,6 +36,123 @@ entries:
   category: data_journalism
   status: selected-awaiting-founder
   target_date: '2026-12-15'
+- meeting_id: EB-20261213
+  topic_id: BZA-20261213-03
+  brand: BZA
+  title: 'Tankan Monday: Reading Japan Inc.''s Mood in Real Time'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-16'
+- meeting_id: EB-20261213
+  topic_id: BZA-20261213-06
+  brand: BZA
+  title: 'The Backlog Board: Contracted Revenue Across AI Infrastructure'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-16'
+- meeting_id: EB-20261214
+  topic_id: BZA-20261214-01
+  brand: BZA
+  title: 'Tankan Day: What Japan Inc. Actually Said (Versus What We Expected)'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-17'
+- meeting_id: EB-20261214
+  topic_id: NYW-20261214-01
+  brand: NYW
+  title: 'Beating the Plan: State Tax Receipts $7.3 Billion Above Budget Division
+    Estimates'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-17'
+- meeting_id: EB-20261216
+  topic_id: NYW-20261216-01
+  brand: NYW
+  title: 'The Borrowing Ceiling: New York City''s Debt Room Shrinks From $45.1B to
+    $24.9B'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-19'
+- meeting_id: EB-20261216
+  topic_id: BZA-20261216-05
+  brand: BZA
+  title: 'TSMC''s Monthly Heartbeat: November NT$561.9B, Up 63.5%, Down 4.3% on October'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-19'
+- meeting_id: EB-20261216
+  topic_id: BZA-20261216-10
+  brand: BZA
+  title: 'The AI Supply Chain on One Map: From Wafer to Contract to Cloud'
+  category: evergreen
+  status: selected-awaiting-founder
+  target_date: '2026-12-19'
+- meeting_id: EB-20261216
+  topic_id: NYW-20261216-11
+  brand: NYW
+  title: 'Rents Up 5.8%, Manhattan Home Prices Down Over 1%: A Market Pulling Apart'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-19'
+- meeting_id: EB-20261217
+  topic_id: NYW-20261217-09
+  brand: NYW
+  title: 'Wall Street''s Tax Bill: $26.3B to the State, $7.8B to the City'
+  category: evergreen
+  status: selected-awaiting-founder
+  target_date: '2026-12-20'
+- meeting_id: EB-20261217
+  topic_id: NYW-20261217-07
+  brand: NYW
+  title: 'Nominal vs Real: How NYC Retail Sales Can Be Up 23% and Still Below 2019'
+  category: evergreen
+  status: selected-awaiting-founder
+  target_date: '2026-12-20'
+- meeting_id: EB-20261217
+  topic_id: NYW-20261217-01
+  brand: NYW
+  title: 'Four Futures for New York City: The Comptroller''s First Scenario Stress
+    Test'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-20'
+- meeting_id: EB-20261217
+  topic_id: NYW-20261217-03
+  brand: NYW
+  title: '39.3% of New York Households Are Cost-Burdened: A Map of Housing Strain
+    by County'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-20'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-05
+  brand: NYW
+  title: '84.1% Full, $333.71 a Night: Why New York Leads the Nation in Hotels and
+    Still Trails 2019'
+  category: data_journalism
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-03
+  brand: NYW
+  title: '21,793 Fewer Students: NYC''s Steepest School Drop Since the Pandemic'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
+- meeting_id: EB-20261218
+  topic_id: NYW-20261218-01
+  brand: NYW
+  title: 'No Raise on January 1: How New York''s Minimum Wage Off-Ramp Switched On'
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-21'
+- meeting_id: EB-20261219
+  topic_id: NYW-20261219-01
+  brand: NYW
+  title: Where Does New York Land in the Census's Vintage 2026 Population Estimates?
+  category: current_news
+  status: selected-awaiting-founder
+  target_date: '2026-12-22'
 scheduled_tasks:
 - id: trig_01VaxmKjh3ga3yrziBaG8jzx
   name: Daily Editorial Board meeting (06:00 ET block)

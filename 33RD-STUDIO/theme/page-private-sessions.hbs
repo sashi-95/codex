@@ -1,0 +1,13 @@
+{{!< default}}
+{{!-- Applied automatically to the page with slug "private-sessions". The request form is an external
+      form or a mailto link placed in the page body; no payment is taken on this page. --}}
+{{#post}}
+<article class="page page--private {{post_class}}">
+    <header class="page__head">
+        <p class="eyebrow">By appointment</p>
+        <h1 class="page__title">{{title}}</h1>
+        {{#if custom_excerpt}}<p class="page__dek">{{custom_excerpt}}</p>{{/if}}
+    </header>
+    <div class="page__body gh-content">{{content}}</div>
+</article>
+{{/post}}

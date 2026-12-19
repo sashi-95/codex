@@ -1,0 +1,200 @@
+[
+  {
+    "topic_id": "NYW-20261217-09",
+    "challenges": [
+      "Wall Street tax dependence was the lead on 12 Dec (the $90B question, bonus season) and 13 Dec (revenue anatomy), and the Dec 16 NYSE Q3 item overlapped it. The 'tax-transmission' angle is a reframe, not new information.",
+      "'The dependence is deepening' is interpretive. Rising profits (+51.3%) raise the tax take; they do not by themselves show a rising share of the budget. No share-of-revenue series is offered.",
+      "$26.3B and $7.8B are comptroller estimates (SFY vs CFY, different fiscal years). The $49.2B bonus pool and $246,900 average are 2025 figures, so mixing years in one hook risks a misleading composite.",
+      "Not tested by my web searches: the Oct 6 release was marked reachable by the proposer, so I did not re-verify the figures."
+    ],
+    "required_fixes": [
+      "Label every figure with its fiscal year and as an estimate. State SFY 2025-26 vs CFY2026 in the script.",
+      "Replace 'dependence is deepening' with a computed share-of-tax-revenue figure from the release, or drop it.",
+      "Run it as a short chart-led piece or sidebar tied to NYW-14, not a second long-form Wall Street explainer.",
+      "Add one line separating this from the 12/13 Dec and 16 Dec items."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261217-07",
+    "challenges": [
+      "'About 1% below in inflation-adjusted terms' depends on which deflator and base period the Comptroller used; the 2019-20 base is ambiguous. If the script re-derives the real number with a different CPI, it will not match the source.",
+      "Retail jobs -14.4% (49,588) and the vacancy rate (6.3% vs 5.1%) come from different time points and should not be fused into one 'recovery' verdict.",
+      "Holiday-season framing is a hook, not evidence; the data is from an Oct 1 release.",
+      "Adjacent to the Dec 16 storefront vacancy item (11.32%); the vacancy line risks duplicating it."
+    ],
+    "required_fixes": [
+      "Quote the Comptroller's deflator and base period and do not recompute the real figure unless the method is shown.",
+      "Date-stamp each statistic (sales period, jobs period, vacancy quarter).",
+      "Cut or minimise the vacancy segment and link rather than repeat the Dec 16 item.",
+      "Keep the explainer on nominal vs real; do not add a retail-health verdict."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261217-01",
+    "challenges": [
+      "'For the first time ... has never published its own nightmares' is contradicted by public record. The Comptroller's May 21, 2026 AI report already laid out five scenarios (with probabilities), built on Moody's national scenarios, and earlier tariff scenario work exists. The hook is false as written.",
+      "'Downside risk exceeds upside' is not verified. Coverage (amNY, City & State via search) says the report models four alternatives from rapid growth to a prolonged downturn and assigns no probabilities. The report's actual conclusion is unconfirmed.",
+      "Both primary pages returned 403 to the proposer. Search coverage reports baseline +36,000 jobs in 2027, brief recession as the scenario Levine called most likely (~102,000 jobs lost, $9.3B less tax revenue over four fiscal years), and a prolonged downturn at ~190,000 jobs and $19.2B. These come from a single outlet and are not primary.",
+      "Mapping scenarios to budget lines (securities tax, labor, reserves) is the proposer's own inference and must be marked as such.",
+      "The 16 Dec board rejected NYW-20261216-09 (annual outlook) because only secondary sources existed; the same condition still holds."
+    ],
+    "required_fixes": [
+      "Remove 'first time' and 'never published its nightmares'. Rewrite the hook around what the four scenarios are and what each costs.",
+      "Open the full report before any script; quote scenario definitions, jobs and revenue numbers directly. Production blocked until then.",
+      "Mark the budget-line mapping as analysis or inference.",
+      "Report 'no probabilities assigned' and Levine's brief-recession comment accurately, without implying a forecast.",
+      "Do not claim downside outweighs upside unless the report says so."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261217-03",
+    "challenges": [
+      "Shares one opened release (Dec 7 DiNapoli) with NYW-04, so running both gives two long pieces from one source. Search coverage confirms 39.3% cost-burdened households (2025) and 20.7% severely burdened, and that at least 35% of renters in every county are burdened (2024).",
+      "The hook '28 counties with more than half of renters' did not appear in the coverage I found, so it remains unverified. The title promises a county map, but the county tables have not been pulled.",
+      "Mixed reference years (2024 renter data vs 2025 household data). A single headline number can blur this.",
+      "A county map is data-heavy; without the report's table the proposal is a statewide stat dressed as a map."
+    ],
+    "required_fixes": [
+      "Pull the county table from the full report and confirm the '28 counties' count before any production.",
+      "Label years on every number; do not put 2024 renter and 2025 household figures in one sentence.",
+      "If the county data is not usable, fold the burden stats into NYW-04 as a segment and drop this as a standalone item.",
+      "Avoid ranking or naming counties as 'worst' beyond what the report states."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261217-04",
+    "challenges": [
+      "Core figures check out in coverage of the Dec 7 release: about 530,000 units added 2015-2025 (6.5% vs 10% nationally), households up more than 630,000, a gap of roughly 100,000, 33rd among states, and units per household down 2.1%.",
+      "'Evergreen' is generous: the framing is tied to one release and the Hochul housing-agenda debate. 76.6% price growth needs its period and measure stated.",
+      "'Building more is not enough' implies a policy conclusion; the release's finding is that growth was too slow ('slow housing growth deepens affordability'). The title nearly inverts the source's message.",
+      "Units vs households is a simple ratio that omits vacancy, second homes and household formation effects; avoid causal language."
+    ],
+    "required_fixes": [
+      "Retitle so it does not contradict the source, e.g. state that supply growth lagged household growth.",
+      "State the period for the 76.6% price figure and what it measures.",
+      "Add a caveat that units-minus-households is a rough gap, not a measured shortage.",
+      "Make this the lead of the housing cluster, with NYW-03 reduced to a segment or short."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261217-08",
+    "challenges": [
+      "Weakest assumption: that the 5.9% 'long-term expected return' is a promise. It is an actuarial assumption; calling it a 'promise' in the title is rhetorical and could mislead readers into thinking benefits depend on it directly.",
+      "Fund value at Sept 30, 2026 is estimated and unaudited, per the proposer's own risk note. Quarterly return figures (0.66%, 6.82% over six months) may not be reconcilable with the stated allocation without the source tables.",
+      "The NYCERS cyber link is a different system (city vs state fund) and should not be conflated.",
+      "'A fund the size of a small country' is a vague comparison; avoid unverifiable GDP comparisons."
+    ],
+    "required_fixes": [
+      "Say 'assumed rate of return' rather than 'promise' in title and script.",
+      "Show allocation percentages as of the stated date and mark values as estimates.",
+      "Do not tie the state fund to the NYCERS vendor incident beyond a one-line distinction.",
+      "Drop the 'small country' line or source it."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261217-14",
+    "challenges": [
+      "The 21% share of NYC private wages is from the State Comptroller's August 12 report; its definition (securities industry, wages basis, year) must be quoted. The '19% before the pandemic' baseline year is unspecified.",
+      "'Raising exposure of the city budget to market shocks' is inference: a wage share is not a revenue share. Wages in the industry may be taxed very differently from the wage share.",
+      "Heavy overlap with NYW-09 (same theme, different release). Running both in one cycle is repetitive after the 12/13 Dec Wall Street coverage and the Dec 16 NYSE item.",
+      "Pairing the $23.4B cumulative FY2028-30 gap with this share implies causation; the proposer says to avoid it but the 'December report scenarios' framing invites it."
+    ],
+    "required_fixes": [
+      "Quote the exact definition and baseline year for 21% and 19%.",
+      "Replace 'raising exposure' with 'data suggests' or remove the budget inference.",
+      "Merge into NYW-09 as the chart segment rather than a separate production.",
+      "Check the 207,400 jobs figure against the Oct 6 release (2025) and label it."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261217-05",
+    "challenges": [
+      "Core claim (TSE Mar 2023 request to prime and standard companies to address cost of capital and share price) is documented, and the proposal correctly says 'request, not rule'. But the thesis says it 'explains much of Japan's buyback and restructuring activity', which is a causal claim with no cited data.",
+      "The JPX URL is unverified (verified_reachable false); wording from a Japanese policy document needs checking in the JP original and the official English version.",
+      "The Prime/Standard scope must be stated precisely; the request applied to Prime and Standard, with Growth market handled separately, and later disclosure follow-ups (e.g. the list of companies disclosing) exist but are not cited.",
+      "Strong fit with evergreen demand, but the board has already covered take-privates and METI guidelines on 16 Dec (rejected/escalated); do not blur TSE vs METI."
+    ],
+    "required_fixes": [
+      "Remove or soften 'explains much of' to 'is widely cited as a driver', and cite any figure used (e.g. JPX disclosure counts).",
+      "Open the JPX page and quote the request text accurately in both languages before drafting.",
+      "State market scope exactly and distinguish the TSE request from the METI takeover guidelines.",
+      "Do not name companies unless from filings."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261217-04",
+    "challenges": [
+      "Weakest assumption: that bookings, backlog and RPO can be compared by simple definition without data. The proposal says definitions will be copied from filings, but the sources listed are an SEC 10-K reading guide and a Q1 FY26 Accenture release; there is no software (RPO) or builder (backlog) source named.",
+      "'Different chance of turning into cash' is a claim that needs conversion data. Accenture's bookings are not contractually committed revenue, whereas RPO is; the proposal avoids rates but the hook implies it.",
+      "Accenture's year-ago bookings were $20.9B (Q1 FY26), and search shows Q4 FY26 bookings of $22.17B; the topic should not use today's unreleased Q1 FY27 figures.",
+      "Heavily tied to the Oracle RPO coverage of 13-15 Dec and the Dec 16 supply-chain piece; check not repetitive.",
+      "Cost $3 is the highest tier in the batch for a definitions table."
+    ],
+    "required_fixes": [
+      "Add primary sources for RPO (an SEC filer's revenue note) and backlog (a construction or defence filer) before approval.",
+      "Do not state or imply conversion rates unless the filings give them.",
+      "Name one company per term, each cited to its own filing, and no consensus or analyst figure.",
+      "Trim the production to a definitions-table asset; hold the spend at or below $2."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261217-02",
+    "challenges": [
+      "The headline '$5.0B vs $6.2B' is unverified: the proposer never opened the December report and the figures came from search summaries. My search found no December source for a $5.0B Comptroller FY2028 gap. It did show the city-stated FY2028 gap at $6,273M in a January 2026 document and the Comptroller's June figure of $8.8B, so the December numbers may be a misreading or a different year or definition.",
+      "The stated 'direction change as revenues beat forecasts' is a cause not supported by an opened source.",
+      "Gap definitions differ across offices, dates and with or without risk adjustments, so a '$1.2B disagreement' may compare unlike things.",
+      "The proposal's own chart mixes Aug (opened) and Dec (unverified) values.",
+      "Overlaps with NYW-01 (same report) and NYW-15, so it risks being the third item from one document."
+    ],
+    "required_fixes": [
+      "Do not advance until the December report is opened and both gap figures are located with their stated fiscal year and definition.",
+      "If the figures cannot be confirmed, drop the topic or reduce it to a footnote in NYW-01.",
+      "Cite the cause of any change only if the report states it.",
+      "Do not run it separately from NYW-01 in the same cycle."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261217-03",
+    "challenges": [
+      "Weakest assumption: that the full-month November release is out today. The first-20-days release (Dec 8) exists, but my search found no full-month November 2026 release yet; the date is unconfirmed.",
+      "The premise that the gap between the 20-day estimate and the full month is 'little-told' is unsupported; the two series are not directly comparable (20-day is a partial period with year-on-year comparison of the same days), so a naive gap is not a finding.",
+      "The board shortlisted but did not select the export topic on Dec 16, and Dec 16 BZA-03 was already about the November print; this is a repeat unless the new print adds a finding.",
+      "No figures are given in the proposal, so there is nothing to check yet."
+    ],
+    "required_fixes": [
+      "Hold until the full-month release is published and opened; use a conditional go/no-go.",
+      "Explain the comparability between 20-day and full-month figures before presenting a 'gap'.",
+      "Treat as a data-asset tab or an X post, not a long-form piece.",
+      "Reference the Dec 16 export item explicitly."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261217-02",
+    "challenges": [
+      "Results are not out: my search found no Q2 FY27 release (Q1 FY27 only), so there is nothing to analyse yet. The proposal tests 'whether the margin rebuild started' against a Q1 FY27 gross margin of 42.8% (up 60 bps, driven by warehousing and logistics, per Nike's Q1 release as returned by search). The year-ago 40.6% (-300 bps, tariffs) is confirmed.",
+      "A repeat: the Dec 16 BZA-02 'Nike After the Reset' was escalated for legal/copyright and sensitivity. This is the same event with a new label, and the Dec 16 board did not clear it.",
+      "'Pace plan' and 'rebuild' are Nike's framing; a gross-margin rise does not show the plan works, as Q1 gains were attributed to logistics, not Pace.",
+      "Earnings-night timing (after the close) makes accuracy the main risk, and sources are all unreachable for the proposer.",
+      "Trademark and logo use, and short quotes from the release or call, need a policy."
+    ],
+    "required_fixes": [
+      "Do not produce or publish until the Q2 FY27 release is opened; no figure to appear before that.",
+      "Do not attribute margin changes to Pace or tariffs unless the release does.",
+      "Use typography-only graphics, no logos, and quote only short release phrases.",
+      "Decide whether this or BZA-11 (the margin ladder) is the one Nike piece; do not run both.",
+      "Add 'not investment advice' as a standing line."
+    ],
+    "verdict": "concern"
+  }
+]

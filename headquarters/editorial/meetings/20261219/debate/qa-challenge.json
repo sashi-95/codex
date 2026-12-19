@@ -1,0 +1,201 @@
+[
+  {
+    "topic_id": "NYW-20261219-01",
+    "challenges": [
+      "Search found no published Census Vintage 2026 New York line. The only confirmed figures are Vintage 2025: 20,002,427 on 1 July 2025, +0.01% on the year, -1.0% (201,269) since the 2020 Census. The proposal's premise that Vintage 2026 tables exist and can be split into three flows is unverified.",
+      "Both sources are unopened. The national claims (record-low growth, 17 states plus DC losing population) rest on Stateline and OPB snippets, not Census tables.",
+      "Cornell's analysis says the 2020 base is contested (about 820k more counted than estimated), so a three-flow split can mislead about the size of New York's loss.",
+      "The wealth-migration frame invites motive inference ('tax flight'). Census components show movement, not why people moved.",
+      "I could not confirm the 'Census items ran 17 and 18 Dec' claim from the 17 and 18 Dec minutes. Neither ranked list has a Census topic. Check the ledger. NYW-11 is a source-level duplicate."
+    ],
+    "required_fixes": [
+      "Open the Census Vintage 2026 state tables and methods statement. If New York's line is not published, drop the topic or retitle it as a Vintage 2025 explainer.",
+      "Use only Census table figures. Label domestic migration, international migration and natural change as estimates with margins.",
+      "Mention the 2020 base issue once. Make no claim about why people moved.",
+      "Fold NYW-11 (methods) into this piece as a sidebar. Do not run it separately.",
+      "Avoid duplicating the earlier wealth-migration explainer."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261219-02",
+    "challenges": [
+      "Search confirms the core terms across the SEC 6-K, Axios, Boston Globe and others: $128 cash per share (about $10.1B equity), one non-tradeable CVR of up to $14 (about $1.1B), 48% premium to the $86.44 close on 3 Nov 2026. The $11.2B vs $11.3B conflict is rounding: $10.1B plus $1.1B is about $11.2B, and $142 per share is about $11.3B. The proposal must not present it as a discrepancy.",
+      "Misleading-visual risk: the creative plan shows the CVR dotted outline 'filling at milestones'. Reports describe a single $14 payment on the first of certain regulatory milestones (an NDA or BLA, including accelerated approval). Staged filling would misstate the structure.",
+      "The Wall Street Journal's reported ~$130 per share is described as including a CVR. Treat it as a reported figure, not a price walk, unless the 6-K or WSJ text supports it.",
+      "The 6-K is unopened in the proposal, so the CVR trigger wording, financing terms (new debt with committed bridge) and EPS dilution guidance are unverified. Cash plus CVR is the economically sensitive part and the likeliest place for an error.",
+      "BZA-06 is a second item on the same deal. Merge it here or run only one."
+    ],
+    "required_fixes": [
+      "Open the 6-K and quote the CVR trigger and payment terms verbatim. Quote $10.1B, $1.1B and $11.2B together so the total is internally consistent.",
+      "Draw the CVR as a single contingent block, not a staged fill.",
+      "Take dilution and financing statements only from AstraZeneca filings, labelled as company statements.",
+      "Make no efficacy or stock-direction claims. Use no logos or drug imagery.",
+      "Merge BZA-06's reference-price walk into this piece as one section."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261219-03",
+    "challenges": [
+      "Possible date and framing error. State sources and news coverage found by search (state health department, ABC7, WAMC, Becker's) say about 450,000 New Yorkers lose Essential Plan coverage on 1 July 2026, with roughly 1.3M keeping coverage. The title implies a future cliff after SFY 2028. Unless the July OSC release states a separate, later 450,000 projection, the figure may be a past event.",
+      "Search found no July 2026 OSC report with 450,000. The only DiNapoli item found is Dec 2025, using different figures (about 150,000 Essential Plan, 950,000 combined). The proposal's source-to-claim link is unconfirmed.",
+      "The hook sets 'covered today' against a projected loss as if both were certain. Federal-funding assumptions (the 1332 waiver, the end of the five-year term in Dec 2028) are unchecked.",
+      "This is the third use of the July OSC release, a cluster-risk flag raised earlier.",
+      "Health-coverage topic. A wrong date or count could cause real reader harm in open enrollment."
+    ],
+    "required_fixes": [
+      "Open the OSC release and the state notice. State exactly who lost coverage, who is projected to lose it and on what dates, with a timeline separating completed from projected.",
+      "If the 450,000 already lost coverage in July 2026, retitle and rebuild the piece. Do not run the 'projected' framing.",
+      "Label projections as projections and name the assumption each depends on. Show no faces or identifiable people.",
+      "Cap reuse of the OSC July release at two pieces."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261219-04",
+    "challenges": [
+      "Repetition: the $6.4B figure already ran on 14 Dec. Search shows the line is State Comptroller DiNapoli's remarks to the Financial Control Board (August 2026): in FY2027 alone more than $6.4B of underbudgeted expenses 'not included at this time last year'. The proposal title ('not in last year's budget') is close to that wording.",
+      "Attribution risk: the figure belongs to the State Comptroller, not the NYC Comptroller or City Hall. The NYC Comptroller (Levine) separately cites an $8.8B FY2028 gap and a $10B FY27 gap. Do not blend sources.",
+      "The 'revenue beats forecast, so why is the budget short' hook implies a contradiction. These are two separate forecast lines (revenue estimate vs cost estimate), not a paradox.",
+      "No per-category split is published, so a waterfall chart risks invented segments. Only the $122B to $127.7B bridge is cited, and it is unchecked against the remarks.",
+      "The proposal does not explain what is new since 14 Dec, and January preliminary-budget reuse is speculative."
+    ],
+    "required_fixes": [
+      "State in one line what new angle this adds over 14 Dec. If none, drop it, or move it to January with new data.",
+      "Attribute $6.4B to State Comptroller DiNapoli's Aug 2026 remarks and keep the NYC Comptroller figures separate.",
+      "Chart only named categories. Verify the $122B and $127.7B baseline in the remarks.",
+      "Rewrite the hook as two forecast lines, not a contradiction."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261219-01",
+    "challenges": [
+      "The decision outcome is unverified. Search shows markets priced about 96.8% for a hike from 1.25% to 1.50% on 18 Dec and one market-news headline implies a 1.50% hike, but no BOJ statement or vote count was found. The title already asserts 'The BOJ at 1.5%'.",
+      "The 2026 rate path in sources is inconsistent: one result says a July 31 statement kept the rate around 1.25% (with a defeated proposal), while others say September raised it to 1.25% (7-2). Another result puts a June hike at 1%. A statement diff needs a verified baseline.",
+      "BOJ items ran almost daily 12 to 18 Dec, including 15 Dec statement diff, how-to and hike coverage. BZA-20261218-01 on the same topic was escalated. The proposal does not say what a wording diff adds.",
+      "Market-moving, sensitive subject. Secondary summaries should not carry rate or vote claims.",
+      "'What secondary coverage adds' invites quoting media, which creates a copyright dependency."
+    ],
+    "required_fixes": [
+      "Open the BOJ statement, preferably the Japanese original, and confirm the rate and vote split. Do not run any rate claim until then.",
+      "Retitle without a number until verified.",
+      "Compare only the quoted sentences of the two official statements, with a source line. Quote briefly. Do not reproduce secondary coverage.",
+      "No forecasts, no yen or stock direction, no Ueda likeness.",
+      "State the new angle over the 15 Dec piece or defer."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261219-10",
+    "challenges": [
+      "Rank is not value: first in rental assistance and 49th in highways may reflect program size, formula design and population, not policy choice. The ladder invites an 'unfair treatment' read.",
+      "FY2024 data is dated. 'What NY gets' should not read as current.",
+      "The 'your commute' hook overreaches because highways and transit are separate program lines.",
+      "The Japan allocation-tax comparison is unsourced, and the structures differ (central grants vs federal-state balance). Same OSC release as the earlier negative-balance piece, so repetition risk is moderate."
+    ],
+    "required_fixes": [
+      "Label the data FY2024 on screen and state that rank reflects program design, not policy outcomes.",
+      "Remove the commute hook or tie it only to the highways line.",
+      "Treat the Japan comparison as framing with a source, or drop it.",
+      "Keep to program-level ranks and do not repeat the headline balance figure."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261219-05",
+    "challenges": [
+      "The Tokyo November figures conflict across sources. One says Tokyo core CPI 2.9% (up from 2.6%), another gives all-items 2.8% unchanged and core-core 2.5% from 2.6%, and the 2.8% may be a mislabeled 2025 print. The proposal's 2.9% is unverified.",
+      "Search found no nationwide November 2026 CPI. It was scheduled for 18 Dec, the BOJ day. The premise cannot be tested without it.",
+      "A nowcast claim needs a long official series. Tokyo is a single-city sample with different weights (housing, utilities), so close tracking over 12 to 24 months may not generalise.",
+      "Tokyo CPI has already been covered. The new angle is the gap test, which depends entirely on data not yet pulled."
+    ],
+    "required_fixes": [
+      "Pull the Statistics Bureau series for Tokyo (ward area) and nationwide core CPI, 24 months. Cite release dates.",
+      "Report the gap between the two series with a stated sample and caveats. Make no prediction.",
+      "Use the nationwide November print only after the official release is opened.",
+      "Do not run until official data is in hand."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261219-11",
+    "challenges": [
+      "Search supports the yen anchor: USD/JPY around 161 to 162 in mid-December (161.47 on 2 Dec, 161.68 after a Fed move, below 162 on 16 Dec). Levels vary by outlet and by day, so a title fixed at 161 or 161.40 dates quickly.",
+      "The exporter's disclosed sensitivity is not chosen. The proposal assumes a company reports an assumed rate and per-yen profit sensitivity. If the company does not, the 'how an exporter hedges' story becomes generic.",
+      "Weak-yen content ran earlier, so repetition is a risk.",
+      "Hedging tools (forwards, options, natural hedges) can read as financial advice, and examples could be mistaken for the named company's actual hedges."
+    ],
+    "required_fixes": [
+      "Drop the price anchor from the title, or use a dated MOF or BOJ reference rate.",
+      "Pick one company with a published assumed rate and sensitivity, and cite the results presentation. Label hedging examples illustrative.",
+      "State the new angle over the earlier weak-yen ledger.",
+      "Add a not-advice line."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261219-13",
+    "challenges": [
+      "A maturity table alone does not show who feels a rate hike first. Floating share, swaps and refinancing terms matter, and the proposal does not say they will be included.",
+      "No company is chosen and no filing is opened, so the 'same hike, two companies' frame is untested.",
+      "Naming two listed firms invites credit judgments or implied distress. Selection must be neutral.",
+      "EDINET text is Japanese. Translation of the debt and bond schedule terms needs QA, and company logos or screenshots could carry reuse terms."
+    ],
+    "required_fixes": [
+      "Choose two companies by a stated neutral rule (for example, sector and size) before drafting. Take every number from the filing and cite the page.",
+      "Include floating-rate share and hedging, or state that they are omitted and why.",
+      "No credit or stock judgments. Use no logos.",
+      "Run Japanese-to-English terminology QA before publishing."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261219-02",
+    "challenges": [
+      "The $3B figure may be read as 'unbid' spending, while $1.5B is exempt. The two numbers may describe different mechanisms, and the title implies a single threshold change.",
+      "The half-year-old story gives weak urgency, and the proposal asserts that effects are visible in audits without a cited audit.",
+      "Single advocacy-adjacent source with no Division of the Budget rationale. The framing 'Who checks the contract?' can imply wrongdoing.",
+      "The Japan comparison (random contracts, local autonomy law) is only framing and adds explanatory load."
+    ],
+    "required_fixes": [
+      "State exactly what the $1.5B and $3B figures cover, with the OSC wording, and keep them separate.",
+      "Add the Division of the Budget rationale and imply no wrongdoing.",
+      "Remove any audit-effect claim unless an audit is cited.",
+      "Gloss Comptroller vs Japan's Board of Audit in one line."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261219-09",
+    "challenges": [
+      "The 2.9% and 2.5% figures come from unopened secondary pages and conflict across sources (see BZA-05). Use a published month taken from the Statistics Bureau.",
+      "The hook 'which one the BOJ watches' is interpretive. The BOJ cites several measures and underlying inflation, not one number, and core-core is not the BOJ's named target.",
+      "Many explainers already exist, so differentiation is low. The definitions differ from US 'core', and the proposal must say so."
+    ],
+    "required_fixes": [
+      "Take the definitions from the Statistics Bureau, and the BOJ's wording from its statement or outlook report, quoted exactly.",
+      "Use one published month with all three figures from the same release.",
+      "Reword the hook so it does not imply a single real number.",
+      "Add the note on US core vs Japan core-core."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261219-06",
+    "challenges": [
+      "Search shows the State Comptroller's December 2026 report says towns may pay for upkeep of abandoned cemeteries and that 517 towns reported cemetery revenue and/or spending for FY2024. It does not show that the 517 or 508 figures are abandoned-cemetery costs. The title (abandoned properties) conflates general cemetery budgets with abandoned ones.",
+      "The report PDF is unread. The proposal's 508 spending / 149 revenue counts and the $5.1M revenue figure come from a release, so the mechanism is unverified.",
+      "Spending from far more towns than revenue does not show net cost. Revenue can sit in separate funds.",
+      "Tone and imagery: cemetery visuals risk disrespect or identifiable graves, and real cemeteries must not be named."
+    ],
+    "required_fixes": [
+      "Read the report PDF. Separate abandoned-cemetery obligations from all cemetery spending, or retitle to what the data shows.",
+      "Chart only counts and amounts the report states, and mark revenue and spending coverage as different town counts.",
+      "Infer no causes. Use generated, abstract, respectful imagery with no real cemeteries or graves.",
+      "A short Japan analogy (unclaimed graves) is framing only."
+    ],
+    "verdict": "pass"
+  }
+]

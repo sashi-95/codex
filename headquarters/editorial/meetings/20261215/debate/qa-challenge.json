@@ -1,0 +1,194 @@
+[
+  {
+    "topic_id": "BZA-20261215-01",
+    "challenges": [
+      "Core claim depends on a release no one has opened; a web search on 15 Dec still surfaced no Q2 FY2027 release, only the Q2 FY2026 ($523B RPO) and Q1 FY2027 (Sept 2026, RPO $664B) releases.",
+      "The proposal's baseline is June ($638B, via Motley Fool), but Oracle's own Q1 FY27 release gives $664B, so a June-to-December comparison skips a quarter and would mislead.",
+      "Duplicates the 14 Dec Oracle report-card selection; 'new development' rests on a release not yet read.",
+      "At $12 model usage it is the costliest item for a story with zero verified facts."
+    ],
+    "required_fixes": [
+      "Hard gate: open Oracle's Q2 FY27 press release or 8-K before any scripting; otherwise drop.",
+      "Rebuild the table as Dec 2025 $523B, Sept 2026 $664B and Dec 2026 from Oracle's own releases; remove the Motley Fool baseline.",
+      "State what is new versus the 14 Dec piece.",
+      "No price-move causation; not-advice label; cap spend until the gate clears."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261215-02",
+    "challenges": [
+      "The 12% conversion share and $90B FY27 revenue figure come from a June Motley Fool article, not Oracle text. Search confirms Oracle guided FY27 revenue of at least $90B, but the 12% figure is still unverified.",
+      "The $76.6B result is derived arithmetic; a 12% share of the June RPO is stale now that RPO is $664B (Sept), and the next 12-month share may differ.",
+      "Comparing 12-month RPO conversion with a full-year revenue target mixes two different things (RPO is not all of revenue); the 'gap' framing can mislead.",
+      "Overlaps the 13 Dec backlog board and BZA-01."
+    ],
+    "required_fixes": [
+      "Verify 12% and $90B against Oracle's own release or call transcript; drop it if not found.",
+      "Use the latest RPO and conversion disclosure, not June.",
+      "Label $76.6B as derived and explain that revenue also comes from non-backlog sources.",
+      "Merge with BZA-01 or run only one of them."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261215-08",
+    "challenges": [
+      "Evergreen with no live news peg, and 'Japan's fiscal year-end earnings cycle' is vague: the December quarter is not a year-end cycle for most firms.",
+      "The company to annotate is undecided, and the choice can imply endorsement. TDnet reproduction terms are unchecked.",
+      "Low differentiation: kessan tanshin guides exist in JA and EN.",
+      "Claim that five minutes is enough has no test."
+    ],
+    "required_fixes": [
+      "Pick the company before approval, with a neutral selection rule. Excerpt and annotate only, after confirming TDnet/JPX terms.",
+      "Cite the JPX tanshin format guidance for the structure claims.",
+      "Redraw the annotations rather than showing full PDF pages.",
+      "Name the differentiator, e.g. a bilingual field-by-field map."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261215-10",
+    "challenges": [
+      "The ladder cannot be finished: the Dec 2026 actual (released 14 Dec 08:50 JST) was not retrievable in search. The thesis is about forecast error and has no punchline without it.",
+      "The rungs mix a Dec 2025 actual (15), a Sep 2026 actual (+24), firms' own forecast (+21), and a Daiwa forecast taken from a snippet. They are different kinds of values on one ladder.",
+      "The Reuters Tankan (December +23, down from +27) is a different survey and must stay off the ladder.",
+      "Repeats the 14 Dec Tankan selection, and BZA-03 uses the same data."
+    ],
+    "required_fixes": [
+      "Hold until the December actual is read from BOJ tables.",
+      "Verify Sep +24 and +21 in the BOJ tka2609 summary, and the Daiwa +25 in the PDF.",
+      "Separate actuals, firm forecasts and economist forecasts visually.",
+      "Run only one of BZA-03 and BZA-10, or merge them."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261215-04",
+    "challenges": [
+      "The proposal says no precise signing date. Search shows signing on 24 Nov 2026 (S.9408A/A.11144B). The 'why now' is three weeks old.",
+      "Headline 'before the market exists' looks wrong: reports say the law takes effect 90 days after signing and retailers may sell through the holidays, which implies products are on shelves.",
+      "'New template' overstates novelty: California signed a four-year moratorium in Sept 2026, so NY is the second state, not the first.",
+      "Sources cite only the Governor's listing page, not the bill text. Details such as the $15,000/day penalty and the Feb 2027 date need primary confirmation."
+    ],
+    "required_fixes": [
+      "Cite the governor's 24 Nov release and the bill text on nysenate.gov, and state the signing and effective dates.",
+      "Change the framing to 'second state to pause'. Do not say the market does not exist.",
+      "Check the sunset and enforcement terms in the text.",
+      "Neutral child-safety tone, no product-specific allegations."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261215-06",
+    "challenges": [
+      "The 70-economist Reuters poll is cited through a single aggregator (investinglive) as expectation; other reports describe the hike as near-certain after BOJ signalled to the government, so 'expected' is safe but the exact count is unverified.",
+      "The meeting dates 17-18 Dec are supported by secondary reports, not the BOJ calendar.",
+      "Overlaps the 14 Dec BOJ item and BZA-12 and BZA-14. Three BOJ pieces in one cycle is repetitive.",
+      "'Real news is in the sentence after it' is an assertion with no test."
+    ],
+    "required_fixes": [
+      "Confirm the dates from the BOJ meeting schedule.",
+      "Apply the template to a real previous BOJ statement and publish after the 18 Dec decision.",
+      "Cap BOJ output at two pieces across 06, 12 and 14.",
+      "No outcome forecast; cite the poll as expectation only."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261215-03",
+    "challenges": [
+      "Same blocker as BZA-10: the December actuals have not been read, so the 'other tables' claim is untested.",
+      "The hook claims the other tables say more about the BOJ's next move. That is speculation unless the data support it.",
+      "Likely repeats the 14 Dec Tankan selection if it restates the headline.",
+      "BOJ chart reproduction terms are unchecked; the Daiwa +25 is a snippet figure."
+    ],
+    "required_fixes": [
+      "Gate on the BOJ December summary being opened; quote only values from BOJ tables.",
+      "Soften the hook, or support it with a cited link between prices/capex and BOJ guidance.",
+      "Check the prior-meeting minutes so it adds new material.",
+      "Redraw charts; verify the Daiwa forecast in the PDF."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261215-12",
+    "challenges": [
+      "Experiment is built around a statement not yet issued (decision 18 Dec) and the engineering effort is unbudgeted.",
+      "Speed risk: errors in a quick diff of an official statement can misstate central bank policy.",
+      "BOJ terms on quoting statements and the translation (official English vs JA original) are unchecked; the English text can lag the Japanese.",
+      "Visual highlighting of changed words implies significance without commentary, which can mislead."
+    ],
+    "required_fixes": [
+      "Dry-run on two past statements before 18 Dec, with a QA check of the output before posting.",
+      "Use only the BOJ official text, short quotes, with terms of use confirmed.",
+      "Budget engineering time or reuse an existing diff library.",
+      "Note that changed wording is not necessarily a policy change."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261215-08",
+    "challenges": [
+      "The only source is the June IBO analysis of the FY2027 Executive Budget. The 'mid-December' report on the November plan is assumed, not confirmed.",
+      "Line-by-line OMB vs IBO gaps are normal and not a clear 'early warning'; 'someone is wrong by billions' is an unsupported hook.",
+      "No dollar figures are in the proposal, so the thesis is untested.",
+      "Overlaps the 13 Dec budget-modification explainer and earlier budget topics."
+    ],
+    "required_fixes": [
+      "Confirm that the IBO report exists, then pull the OMB and IBO figures from both documents.",
+      "Rewrite the hook to match the actual gap, with an outcome check against past results.",
+      "Cite the sources for both forecasts; avoid implying either is wrong without an outcome.",
+      "Differentiate from the 13 Dec piece."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261215-14",
+    "challenges": [
+      "The rate-path premise (1.25% to 1.5%) rests on an aggregator poll plus reports that the hike was signalled; the decision is not yet made.",
+      "The explainer says a quarter-point matters differently to borrowers and savers, but gives no BOJ-sourced facts on floating-rate share. The hypothetical example risks being read as real.",
+      "Third BOJ piece alongside BZA-06 and BZA-12.",
+      "The target audience is business owners, but there is no Japanese-specific data such as the share of floating-rate loans."
+    ],
+    "required_fixes": [
+      "Label hypotheticals on screen and in text. Add one BOJ or MoF datapoint on loan structure for Japan.",
+      "Keep the story outcome-neutral; update after the 18 Dec decision.",
+      "Pick at most two BOJ explainers (06/14/12).",
+      "Define the policy rate from the BOJ page."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261215-07",
+    "challenges": [
+      "All figures ($90-95B capex, $20-25B prepayments, ~$70B net) come from a June Motley Fool article; Oracle's own wording is unverified and probably superseded by the Sept and Dec reports.",
+      "Equating customer prepayments with deferred revenue or contract liability is an accounting claim that needs a 10-Q/10-K citation. Oracle may classify them differently.",
+      "Overlaps the 14 Dec capex/cash/credit item and BZA-01.",
+      "'Changes who carries the risk' is an interpretive claim; no source."
+    ],
+    "required_fixes": [
+      "Use Oracle's latest 10-Q for the prepayment definition and balance sheet placement; drop the Motley Fool figures.",
+      "Have accounting wording QA-checked before publish.",
+      "Soften or source the risk-transfer claim.",
+      "Differentiate from the earlier capex piece or merge into BZA-01."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261215-10",
+    "challenges": [
+      "The ACFR 2026 has not been opened, and the proposal has no figures; 'is out' is untested. Its fiscal year-end (31 March) is not stated.",
+      "The hook that teachers and troopers own a slice of every big company is a rhetorical claim, and 'every big company' is false as stated.",
+      "'Common Retirement Fund' is run by the Comptroller; the ACFR is for NYSLRS. Terms need to be exact.",
+      "Overlaps the 13 Dec state financial condition topic and NYW-11."
+    ],
+    "required_fixes": [
+      "Open the ACFR; cite the page for every fund-size, return and funded-ratio figure.",
+      "Replace the hook with a verified claim such as the fund's holdings share.",
+      "State the fiscal year and separate it from the state-wide ACFR (NYW-11).",
+      "Avoid advice or performance predictions."
+    ],
+    "verdict": "pass"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "topic_id": "NYW-20261216-01",
+    "challenges": [
+      "Web search did not surface the FY2027 figures ($45.1B to $24.9B, $22.8B state change). Only the FY2026 report ($44.4B falling to $26.9B by July 2028) and FY2025 report indexed. The core numbers rest on one Comptroller page that I could not independently corroborate.",
+      "The path is a Comptroller projection, not a ceiling or a forecast of actual borrowing. The hook 'spending its headroom' and the 'credit card limit drawn down' concept are interpretive and could read as a fiscal-stress or default narrative.",
+      "The FY2026 report already told the same shrinking-capacity story one year earlier, so 'shrinks' is partly an annual pattern, not new news. A year-over-year comparison would be more defensible than a new-crisis framing.",
+      "The $22.8B state-change wording needs checking: whether it is added capacity or a change in the exemption rules, and what date it applies from."
+    ],
+    "required_fixes": [
+      "Open the full FY2027 report and quote the $45.1B, $24.9B, $22.8B and 14.9% / 15.0% figures with page references before production.",
+      "Label every figure on screen as the Comptroller's projection with an as-of date.",
+      "Change the hook to remove 'spending its headroom' and the credit-card metaphor, or state that this is not a default signal.",
+      "Add a one-line comparison with the FY2026 report (44.4B to 26.9B) to show this is an annual series."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-05",
+    "challenges": [
+      "Core figures verified: TSMC 6-K dated Dec 10, 2026 reports NT$561.91B, -4.3% m/m, +63.5% y/y; Jan-Nov NT$5,047.52B (+45.3%); October NT$586.89B is the 2026 peak. Claim is supportable.",
+      "Proposal sources are flagged verified_reachable false, so confirm in the 6-K before production. A Chinese-language outlet had garbled prior-year figures, so use only the filing.",
+      "Low differentiation: every outlet ran this on Dec 10. The value is the 2026 series chart, not the print itself. The cause of the dip is not given, so the 'heartbeat' metaphor must not imply a cause.",
+      "Overlap risk with BZA-10, which reuses the same TSMC print."
+    ],
+    "required_fixes": [
+      "Cite the TSMC 6-K as the sole source for every number, and state NT$ not USD.",
+      "State on screen that the report gives no reason for the m/m decline.",
+      "Build the 11-month series from TSMC's own monthly releases, not from aggregators.",
+      "Decide the split with BZA-10 so TSMC is not the lead in both."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261216-10",
+    "challenges": [
+      "The three-ledger framing (foundry revenue, cloud RPO, customer cash) is conceptual. Without sourcing it can read as a causal chain from wafer to contract to cash, which the data do not show.",
+      "Oracle figures (RPO $638B from $664B, FCF) are unverified; the proposal admits the release was not opened. RPO falling is also in tension with an 'AI demand keeps rising' narrative.",
+      "Highest budget of the shortlist (model usage $8) for an evergreen with overlapping inputs from BZA-05 and Oracle coverage on Dec 14 and 15. Repetition risk is real.",
+      "Wafer-to-data-center macro visuals invite stock footage; copyright and likeness risk if not generated in-house."
+    ],
+    "required_fixes": [
+      "Open the Oracle release and cite RPO and FCF with fiscal-period labels before any number is shown.",
+      "Label every link between nodes as conceptual and add a visible 'not causal' note.",
+      "Use only generated or code-built visuals; no third-party footage.",
+      "Cap spend at the template-animation estimate and state what is new versus the Dec 14 and 15 Oracle pieces."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261216-11",
+    "challenges": [
+      "Single secondary-ish source (Comptroller newsletter No. 119). The headline figures (rents +5.8%, ~40% since Oct 2019, Manhattan prices down) were not independently verified in my searches.",
+      "The title juxtaposes rents and sale prices as 'pulling apart' but the proposal itself notes the series may have different bases, geographies and dates. Mixing a citywide rent figure with a Manhattan-only sales figure is a misleading comparison.",
+      "Strong overlap with recent coverage: Dec 12 rental vacancy at 1.4%, Dec 14 rent freeze, Dec 14 Rent Guidelines Board explainer. This is the third housing-rent piece in five days.",
+      "Pied-a-terre revenue estimate ($563M, 7,489 properties) is context from a different source and risks drifting into a causal claim."
+    ],
+    "required_fixes": [
+      "Open newsletter No. 119 and record the geography, index and period of each series before charting.",
+      "Retitle so each figure carries its geography (citywide vs Manhattan) or compare like with like.",
+      "Show how this adds to Dec 12 and Dec 14 coverage, or hold it for a later slot.",
+      "Drop or isolate the pied-a-terre estimate with its own source."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261216-03",
+    "challenges": [
+      "Verified: dashboard shows 11.32% citywide for Q3 2026, Manhattan 13.12%, small-business net -205, updated Nov 24. Core numbers hold.",
+      "'Near 20% in five neighborhoods' and the named neighborhoods were not confirmed in my search; the title's precision depends on the press release. 'Queens rising most since 2023' also needs the dashboard series.",
+      "Overlap with Dec 12 rental vacancy ('1.4%') risks confusing residential vacancy with storefront vacancy; the title should say storefront.",
+      "Naming neighborhoods and a -205 small-business loss can imply individual businesses are failing; the proposal's own caution applies. Fixed-category 'vacant' definition belongs to the Comptroller, not independent counts."
+    ],
+    "required_fixes": [
+      "Confirm the five neighborhoods and their rates from the dashboard or release, and cite the as-of date.",
+      "Explain the Comptroller's vacancy definition on screen.",
+      "Keep 'storefront' in every title and thumbnail to separate it from the Dec 12 rental-vacancy piece.",
+      "Run NYW-15 only after this, not in parallel, and use no footage of real shops."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261216-07",
+    "challenges": [
+      "No amounts are asserted and none were extracted; the proposal says so. The core 'financing structure is the story' claim cannot be supported until the SoftBank notices are opened. The notice URLs are unverified.",
+      "The thesis implies the bridge loans and senior notes fund the OpenAI tranches. If the notices only say proceeds are used for 'early repayment' of earlier loans, a 'how SoftBank pays for OpenAI' funding map would be an inference.",
+      "The Haas board appointment is a loose tie to the thesis; linking Arm, SoftBank and OpenAI as a 'web' hints at conflicts of interest the sources do not allege.",
+      "SoftBank was covered in the Dec 12 meeting; check for repetition."
+    ],
+    "required_fixes": [
+      "Open each SoftBank notice and tabulate tranche amounts, dates and stated funding use before approval.",
+      "Replace 'how SoftBank pays' with wording that matches what the notices say, if they do not map funds to tranches.",
+      "Drop the Haas/Arm angle or present it as a separate fact without implying a conflict.",
+      "Check the Dec 12 minutes and state what is new."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-03",
+    "challenges": [
+      "Verified: customs data show October 2026 exports about 11.77 trillion yen, +20.5% y/y, a record, 14th straight gain. The core claim is supportable. The +16.5% September figure was not confirmed; one source reports +16.7%.",
+      "The proposal says the November release date is unconfirmed. The 'what the November print must beat' hook is speculative, and the release may land before or after publication, making it stale.",
+      "The weak-yen attribution is not in the sources checked (they cite chips and passed-through costs). Imports rose 21.6%, so the export surge is not a clean demand story; nominal price effects were noted.",
+      "Chip-equipment +49.7% appeared only on a secondary analysis site."
+    ],
+    "required_fixes": [
+      "Correct September to the customs figure (check 16.5% vs 16.7%) and confirm the 11,765,501M yen and 9,708,885M yen figures against the customs tables.",
+      "Confirm the November release date (customs calendar) and schedule around it.",
+      "Remove the weak-yen causal claim unless Reuters or customs states it; mention the price effect and imports.",
+      "Present the base effect as arithmetic, not a forecast."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-04",
+    "challenges": [
+      "All figures (-0.8% annualised from -0.1%, capex +1.8% q/q, external demand -0.7 pt) come from news summaries; I did not verify them and the proposal says the Cabinet Office table is unopened.",
+      "'Companies kept building' is a hypothesis built on one quarter of capex revisions. GDP capex is not the same as the MOF corporate-statistics series, which uses a different base, so pairing them can mislead.",
+      "BOJ hike expectation to 1.5% is a market expectation, not a fact; the hook ties capex to the BOJ decision, which is speculative.",
+      "Highest uncertainty on evidence with $4 model usage; no primary source opened."
+    ],
+    "required_fixes": [
+      "Open the Cabinet Office second-preliminary table and the MOF release; cite both before drafting.",
+      "Label the capex-resilience claim as a hypothesis in the title or subhead, and keep the BOJ link as 'expected, not decided'.",
+      "State the difference between GDP capex and MOF corporate capex when pairing them.",
+      "Hold production until the primary tables are opened."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-01",
+    "challenges": [
+      "Verified: the $18.95B to $19.60B guidance range is consistent across sources and traces to Accenture's Oct 1 Q4 release/8-K, with the results date Dec 17. The proposal's primary source was the date announcement and a CME secondary page, not the guidance release; cite the Oct 1 release.",
+      "'$650 million range' is correct arithmetic, but the 'what it is really betting on' thesis about enterprise AI spending turning into revenue is not tested by a revenue guidance range; it would be an overreach unless bookings data are used.",
+      "The piece publishes before results (Dec 17, 8:00 a.m. ET) and results land after the meeting. A pre-registered hypothesis could be overtaken within hours, wasting spend if not published first.",
+      "Consensus figure of $19.36B came from a secondary preview; use only company data."
+    ],
+    "required_fixes": [
+      "Cite Accenture's Oct 1 results release for the guidance, including the local-currency growth and FX assumption (2% to 6%, about 1% headwind per secondary sources; verify).",
+      "State explicitly that guidance alone does not measure AI demand; tie the test to GenAI bookings only if disclosed.",
+      "Publish before the Dec 17 release or switch to the post-results version; do not publish both.",
+      "Share assets with BZA-12 and BZA-13-style experiments rather than paying twice."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-02",
+    "challenges": [
+      "Not verified in this pass: Nike Q1 FY27 figures (revenue $11.2B, -4%, gross margin 42.8%, Converse -28%, Nike Direct -8%, Pace $2.5B savings, FY27 outlook of high-single-digit decline). The cited pages are flagged unreachable, and I did not search them.",
+      "The results land Dec 17 after the close, after the meeting. A pre-results 'will Pace show up' piece has a short shelf life and rests on stated 'turn' metrics that the author defines, which risks hindsight bias.",
+      "The Pace 'operating-model overhaul' is the company's framing; adopting it as the analytical lens may repeat corporate messaging.",
+      "Overlap with BZA-13 (Nike language diff) and with BZA-01 on the same day; two earnings-day pieces compete for the same attention."
+    ],
+    "required_fixes": [
+      "Open the Nike Q1 release and confirm every figure and the outlook wording before production.",
+      "Pre-register the three metrics and their thresholds in the draft and publish them before the release.",
+      "Use only company-published figures; no consensus numbers.",
+      "Decide whether this or BZA-13 is the Nike piece, not both."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261216-15",
+    "challenges": [
+      "The concept (deal spread as a market estimate of closing probability and time) is sound, but it is also a simplification: the spread also reflects financing costs, dividends and downside price if the deal fails.",
+      "The examples are weak. Samsung-Modexus has a single secondary snippet source and Maeda Road-Subaru Enterprise a single secondary source; the 'Modexus' deal itself could not be verified in this pass. Verizon-Fidium has no stated price per share (it is a private target), so it is not a spread example at all.",
+      "Live spreads need live prices on the day, which increases investment-advice risk if the examples look like recommendations.",
+      "Maeda Road's offer is a tender offer for a majority-owned subsidiary, where the spread mixes squeeze-out dynamics; a poor teaching case."
+    ],
+    "required_fixes": [
+      "Use a labelled hypothetical for the lesson, and use at most one verified live deal as an example, with the company filing as source.",
+      "Remove Verizon-Fidium (no traded target) from the examples.",
+      "Add a prominent note that the spread is educational and not a trading recommendation, and list what else drives it.",
+      "Verify the Modexus deal against a company or regulator filing before any use."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261216-02",
+    "challenges": [
+      "Evergreen explainer built on one press-release page; the proposal admits a second statutory source is needed. The $153.9B limit, $108.8B counted debt and the TFA exemption rules were not verified.",
+      "The thesis says the debt limit and TFA rules 'explain' the $22.8B movement. The causation depends on the state change, which I could not verify; mis-describing a statutory exemption is a factual-error risk.",
+      "Heavy overlap with NYW-01 (same report, same figures, same week) and low novelty; two pieces from one source in one slot.",
+      "Technical accuracy of GO versus TFA FTS bond language needs the City Charter, Constitution and state-law text, which has not been read."
+    ],
+    "required_fixes": [
+      "Cite the Charter/State Constitution and the full report for the limit and the TFA rules, not just the press release.",
+      "Run only after NYW-01 is approved, and avoid repeating its figures; focus on definitions.",
+      "Have a person with legal or municipal-finance background review the TFA exemption wording.",
+      "Explain the $22.8B change only in the report's own words."
+    ],
+    "verdict": "concern"
+  }
+]

@@ -25,3 +25,19 @@
 {"at": "2026-12-12T10:48:41+00:00", "by": "00", "ref": "T-20261212-001.01", "event": "status queued -> dispatched; assigned session_019DA9RcTWoBjwDo55caJjVm; re-dispatch after usage-limit failure; send_message delivered"}
 {"at": "2026-12-12T10:49:17+00:00", "by": "02", "ref": "T-20261212-001.01", "event": "status dispatched -> blocked; Primary-source hosts (tax.ny.gov, irs.gov, comptroller.nyc.gov) not reachable/permitted from this session; only secondary search-snippet figures available. Need founder/CEO decision."}
 {"at": "2026-12-12T13:58:42+00:00", "by": "00", "ref": "T-20261212-006", "event": "task created"}
+{"at": "2026-12-13T10:51:00+00:00", "by": "21", "ref": "T-20261213-001", "event": "task created"}
+{"at": "2026-12-13T10:51:01+00:00", "by": "21", "ref": "T-20261213-002", "event": "task created"}
+{"at": "2026-12-14T10:51:22+00:00", "by": "21", "ref": "T-20261214-001", "event": "task created"}
+{"at": "2026-12-14T10:51:22+00:00", "by": "21", "ref": "T-20261214-002", "event": "task created"}
+{"at": "2026-12-16T10:52:37+00:00", "by": "21", "ref": "T-20261216-001", "event": "task created"}
+{"at": "2026-12-16T10:52:37+00:00", "by": "21", "ref": "T-20261216-002", "event": "task created"}
+{"at": "2026-12-16T10:52:38+00:00", "by": "21", "ref": "T-20261216-003", "event": "task created"}
+{"at": "2026-12-16T10:52:38+00:00", "by": "21", "ref": "T-20261216-004", "event": "task created"}
+{"at": "2026-12-17T10:52:28+00:00", "by": "21", "ref": "T-20261217-001", "event": "task created"}
+{"at": "2026-12-17T10:52:28+00:00", "by": "21", "ref": "T-20261217-002", "event": "task created"}
+{"at": "2026-12-17T10:52:28+00:00", "by": "21", "ref": "T-20261217-003", "event": "task created"}
+{"at": "2026-12-17T10:52:28+00:00", "by": "21", "ref": "T-20261217-004", "event": "task created"}
+{"at": "2026-12-18T10:54:40+00:00", "by": "21", "ref": "T-20261218-001", "event": "task created"}
+{"at": "2026-12-18T10:54:41+00:00", "by": "21", "ref": "T-20261218-002", "event": "task created"}
+{"at": "2026-12-18T10:54:41+00:00", "by": "21", "ref": "T-20261218-003", "event": "task created"}
+{"at": "2026-12-19T10:53:21+00:00", "by": "21", "ref": "T-20261219-001", "event": "task created"}

@@ -1,0 +1,11 @@
+episode,title,status,current_stage,target_duration_min,thread_color,concept_approved,research_status,script_status,poc_status,generation_authorized,publish_authorized,target_release,notes
+EP001,The Weight of 33,pre-production,04_script,13,ochre,pending,draft v1 with sources (leads opened by search; primary re-check pending),draft v1,planned (awaiting 33-A-001),no,no,TBD,Experiment A run (derivation freedom); Experiment B pending authorization
+EP002,The Machine and God,development,01_concept,13,silver,no,not started,not started,n/a,no,no,TBD,
+EP003,The Architecture of Reality,development,01_concept,13,blue,no,not started,not started,n/a,no,no,TBD,
+EP004,The Last Human Thought,development,01_concept,13,white,no,not started,not started,n/a,no,no,TBD,
+EP005,The Intelligence Behind Silence,development,01_concept,13,grey,no,not started,not started,n/a,no,no,TBD,
+EP006,The Thirty-Third Degree,development,01_concept,13,gold,no,not started,not started,n/a,no,no,TBD,High sensitivity
+EP007,A Machine That Dreams,development,01_concept,13,violet,no,not started,not started,n/a,no,no,TBD,
+EP008,The Anatomy of Belief,development,01_concept,13,green,no,not started,not started,n/a,no,no,TBD,High sensitivity
+EP009,The Observer Within,development,01_concept,13,pale blue,no,not started,not started,n/a,no,no,TBD,
+EP010,The Red Thread,development,01_concept,13,red,no,not started,not started,n/a,no,no,TBD,Red reserved for this episode

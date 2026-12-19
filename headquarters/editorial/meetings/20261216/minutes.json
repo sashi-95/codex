@@ -1,0 +1,1310 @@
+{
+  "meeting_id": "EB-20261216",
+  "type": "daily",
+  "date": "20261216",
+  "executor": "21",
+  "attendees": [
+    "Chief of Staff — Meeting Chair",
+    "NY WATCH Editor-in-Chief",
+    "BIZ ATLAS Editor-in-Chief",
+    "Global Research Director",
+    "Creative Director",
+    "Growth and Audience Intelligence Director",
+    "Global Localization Director",
+    "Chief Financial Officer",
+    "Independent Editorial QA Director"
+  ],
+  "intelligence_summary": "# NYW Intelligence, 2026-12-16\n\nSearch was limited: several news hosts (politicsny.com, wearemainstreet.org, newyorkfed.org, thecompanychronicle.com) were not reachable from this session. Items below were opened on comptroller.nyc.gov or osc.ny.gov unless marked.\n\n- NYC Comptroller capital debt report, 2026-12-01: debt-incurring capacity projected to fall from $45.1B to $24.9B by FY2030; debt service 11.1% of tax revenue in FY2027 versus a 15.0% city threshold. https://comptroller.nyc.gov/newsroom/nyc-comptroller-levine-issues-annual-report-on-capital-debt-obligations-for-fiscal-year-2027/\n- NYCERS cyber attack statement, 2026-12-07: vendor systems affected; scope still being analyzed. https://comptroller.nyc.gov/newsroom/comptroller-levine-statement-on-nycers-cyber-attack/\n- Storefront Vacancy Dashboard, 2026-11-25: citywide 11.32% in Q3 2026; Manhattan 13.12%. https://comptroller.nyc.gov/newsroom/as-storefront-vacancies-persist-across-nyc-comptroller-levine-launches-new-tool-to-track-neighborhood-retail-health/\n- Late Contracts Dashboard expansion, 2026-11-12: more than 3,000 contracts paid first 1 to 6 months late. https://comptroller.nyc.gov/newsroom/comptrollers-office-expands-late-contract-dashboard-to-track-payment-delays/\n- New York by the Numbers No. 119, 2026-11-25: NYC unemployment 4.7%; Wall Street Q3 profit $18.2B; rents up 5.8%. https://comptroller.nyc.gov/newsroom/newsletter/new-york-by-the-numbers-monthly-economic-and-fiscal-outlook-no-119-nov-2026/\n- FY2027 a\n# BIZ ATLAS intelligence, 2026-12-16\n\nLimit: this session could not open any primary page (WebFetch hosts failed to resolve), so all URLs below come from search results and every verified_reachable is false. Figures are from search summaries; re-check before production.\n\n1. Oracle Q2 FY27 (Dec 14): RPO $638B vs $664B in Sept; revenue $22.1B (+38%); FCF -$24.4B; $42B new contracts. Already covered Dec 14 and 15, so only one explainer is proposed. Source: https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion (Dec 14, 2026; summary via https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/)\n2. Accenture Q1 FY27 reports Dec 17, 8:00 a.m. ET; guidance range reported at $18.95-19.60B. Source: https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results (Dec 1, 2026)\n3. Nike Q2 FY27 reports Dec 17 after close. Q1 (Oct 1): revenue $11.2B (-4%), gross margin 42.8%, Pace plan about $2.5B savings through FY2031. Source: https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results\n4. TSMC November revenue NT$561.91B (+63.5% y/y, -4.3% m/m); Jan-Nov NT$5,047.52B (+45.3%) (Dec 10). Source: https://pr.tsmc.com/english/news/3361\n5. Japan October exports +20.5% to JPY 11,765,501M; September +16.5%. Source: https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026105e.html\n6. Japan Q3 GDP revised to -0.8% annualised; capex +1.8% q/q ",
+  "proposal_count": {
+    "NYW": 16,
+    "BZA": 16
+  },
+  "ranked": [
+    {
+      "rank": 1,
+      "topic_id": "NYW-20261216-01",
+      "total_score": 73.2,
+      "title": "The Borrowing Ceiling: New York City's Debt Room Shrinks From $45.1B to $24.9B"
+    },
+    {
+      "rank": 2,
+      "topic_id": "BZA-20261216-05",
+      "total_score": 69.0,
+      "title": "TSMC's Monthly Heartbeat: November NT$561.9B, Up 63.5%, Down 4.3% on October"
+    },
+    {
+      "rank": 3,
+      "topic_id": "BZA-20261216-10",
+      "total_score": 68.5,
+      "title": "The AI Supply Chain on One Map: From Wafer to Contract to Cloud"
+    },
+    {
+      "rank": 4,
+      "topic_id": "NYW-20261216-11",
+      "total_score": 66.3,
+      "title": "Rents Up 5.8%, Manhattan Home Prices Down Over 1%: A Market Pulling Apart"
+    },
+    {
+      "rank": 5,
+      "topic_id": "NYW-20261216-03",
+      "total_score": 63.9,
+      "title": "Storefront Vacancy: 11.32% Citywide, Near 20% in Five Neighborhoods"
+    },
+    {
+      "rank": 6,
+      "topic_id": "BZA-20261216-07",
+      "total_score": 62.0,
+      "title": "How SoftBank Pays for OpenAI: Tranches, Bridge Loans and Bonds"
+    },
+    {
+      "rank": 7,
+      "topic_id": "BZA-20261216-03",
+      "total_score": 61.7,
+      "title": "Japan's Export Surge in One Chart: October +20.5%, and What the November Print Must Beat"
+    },
+    {
+      "rank": 8,
+      "topic_id": "BZA-20261216-04",
+      "total_score": 61.0,
+      "title": "Capex Held, Exports Dragged: Reading the Revised Q3 GDP as a Corporate Story"
+    },
+    {
+      "rank": 9,
+      "topic_id": "BZA-20261216-01",
+      "total_score": 59.0,
+      "title": "Accenture Thursday: What an $18.95-19.60B Guidance Range Is Really Betting On"
+    },
+    {
+      "rank": 10,
+      "topic_id": "BZA-20261216-02",
+      "total_score": 59.0,
+      "title": "Nike After the Reset: Can Pace Show Up in the Second Quarter?"
+    },
+    {
+      "rank": 11,
+      "topic_id": "BZA-20261216-15",
+      "total_score": 57.7,
+      "title": "The Deal Spread: What the Gap Between Offer and Market Price Tells You"
+    },
+    {
+      "rank": 12,
+      "topic_id": "NYW-20261216-02",
+      "total_score": 57.0,
+      "title": "How a City Borrows: GO Bonds, TFA and the Statutory Debt Limit"
+    },
+    {
+      "rank": 13,
+      "topic_id": "NYW-20261216-12",
+      "total_score": 56.3,
+      "title": "Inside a Four-Year-Low Unemployment Rate: Information Lost 7,300 NYC Jobs"
+    },
+    {
+      "rank": 14,
+      "topic_id": "NYW-20261216-07",
+      "total_score": 56.2,
+      "title": "The Empty Desks: 292,858 City Workers for 307,199 Authorized Jobs"
+    },
+    {
+      "rank": 15,
+      "topic_id": "NYW-20261216-05",
+      "total_score": 55.5,
+      "title": "Late to Be Paid: 3,000+ City Contracts Got Their First Check 1 to 6 Months Late"
+    },
+    {
+      "rank": 16,
+      "topic_id": "NYW-20261216-08",
+      "total_score": 54.5,
+      "title": "How Big Should a City's Rainy-Day Fund Be? NYC's $450M Reserve vs a 12% Proposal"
+    },
+    {
+      "rank": 17,
+      "topic_id": "NYW-20261216-10",
+      "total_score": 54.5,
+      "title": "NYSE Member Firms: $18.2B in Q3, Down 27% From Q2, Still 5% Above a Year Ago"
+    },
+    {
+      "rank": 18,
+      "topic_id": "NYW-20261216-13",
+      "total_score": 53.7,
+      "title": "Credit Ratings Explained: Why Moody's Is Negative and S&P Is Stable on the Same City"
+    },
+    {
+      "rank": 19,
+      "topic_id": "BZA-20261216-08",
+      "total_score": 52.7,
+      "title": "Negative Free Cash Flow: Strategy or Warning Sign?"
+    },
+    {
+      "rank": 20,
+      "topic_id": "NYW-20261216-15",
+      "total_score": 51.7,
+      "title": "Dark Windows: A Cinematic Storefront Atlas of Five Near-20% Vacancy Neighborhoods"
+    },
+    {
+      "rank": 21,
+      "topic_id": "BZA-20261216-09",
+      "total_score": 50.2,
+      "title": "The Taboo That Broke: How METI's 2023 Guidelines Changed Unsolicited Bids in Japan"
+    },
+    {
+      "rank": 22,
+      "topic_id": "NYW-20261216-09",
+      "total_score": 50.0,
+      "title": "Comptroller Levine's Annual Outlook: Is a Brief Recession the Base Case?"
+    },
+    {
+      "rank": 23,
+      "topic_id": "NYW-20261216-04",
+      "total_score": 49.5,
+      "title": "NYCERS Cyber Attack: A Vendor Breach, Not a Pension Fund Breach"
+    },
+    {
+      "rank": 24,
+      "topic_id": "BZA-20261216-16",
+      "total_score": 46.5,
+      "title": "The Number and Its Source: A Receipts-First Carousel Series"
+    },
+    {
+      "rank": 25,
+      "topic_id": "BZA-20261216-06",
+      "total_score": 45.5,
+      "title": "When the Parent Buys Back the Child: Maeda Road and Subaru Enterprise"
+    },
+    {
+      "rank": 26,
+      "topic_id": "BZA-20261216-12",
+      "total_score": 43.8,
+      "title": "Earnings in Two Hours: A Live-Annotated Reading of Accenture's Release"
+    },
+    {
+      "rank": 27,
+      "topic_id": "BZA-20261216-11",
+      "total_score": 43.7,
+      "title": "Why a Phone Company Buys Fiber: Verizon, Fidium and the Economics of Convergence"
+    },
+    {
+      "rank": 28,
+      "topic_id": "BZA-20261216-13",
+      "total_score": 43.6,
+      "title": "Release Diff: What Nike's Language Changed Between Q1 and Q2"
+    },
+    {
+      "rank": 29,
+      "topic_id": "BZA-20261216-14",
+      "total_score": 43.5,
+      "title": "Samsung Buys Modexus at $267.35 a Share: Reading a $14.5 Billion Cash Deal"
+    },
+    {
+      "rank": 30,
+      "topic_id": "NYW-20261216-14",
+      "total_score": 43.0,
+      "title": "What Each 1% Raise Costs the City: The DC 37 Contract Math"
+    },
+    {
+      "rank": 31,
+      "topic_id": "NYW-20261216-16",
+      "total_score": 42.7,
+      "title": "The Debt Clock: A Sonified Chart of City Borrowing Capacity"
+    },
+    {
+      "rank": 32,
+      "topic_id": "NYW-20261216-06",
+      "total_score": 36.9,
+      "title": "Why City Contracts Take So Long: Award to First Payment"
+    }
+  ],
+  "decisions": [
+    {
+      "topic_id": "NYW-20261216-01",
+      "decision": "selected",
+      "total_score": 73.2,
+      "scores": {
+        "storytelling": 12.0,
+        "asset_value": 8.0,
+        "monetization": 7.0,
+        "feasibility_cost": 4.2,
+        "cinematic": 12.0,
+        "audience_demand": 12.0,
+        "differentiation": 4.0,
+        "information_value": 14.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 73.2 (rank 1), no hard-control hits, category data_journalism",
+        "QA: Strong: opened Comptroller page, novel versus 13 Dec out-year gaps. Weakest assumption: that the $45.1B to $24.9B path is a forecast, not a ceiling; label every figure as a projection. Hook 'spending "
+      ],
+      "disagreements": [
+        "NYW-20261216-01: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=pass, research-director=pass, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": "T-20261216-001",
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-05",
+      "decision": "selected",
+      "total_score": 69.0,
+      "scores": {
+        "monetization": 8.0,
+        "feasibility_cost": 4.8,
+        "cinematic": 10.0,
+        "audience_demand": 15.0,
+        "differentiation": 3.2,
+        "storytelling": 7.0,
+        "asset_value": 9.0,
+        "information_value": 12.0
+      },
+      "low_confidence": [
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 69.0 (rank 2), no hard-control hits, category data_journalism",
+        "QA: Primary-source monthly series, reusable; the strongest data asset in the BZA pool. Weakest assumption: that the figures, such as NT$561.91B, +63.5% and -4.3%, are correctly transcribed; unopened here,"
+      ],
+      "disagreements": [],
+      "handoff_task_id": "T-20261216-002",
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-10",
+      "decision": "selected",
+      "total_score": 68.5,
+      "scores": {
+        "monetization": 8.0,
+        "feasibility_cost": 2.2,
+        "cinematic": 12.0,
+        "audience_demand": 15.0,
+        "differentiation": 3.8,
+        "storytelling": 9.0,
+        "asset_value": 9.0,
+        "information_value": 9.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 68.5 (rank 3), no hard-control hits, category evergreen",
+        "QA: Costliest at $8, and its premise that RPO, foundry sales and cash form a lagged chain is conceptual, not demonstrated. Weakest assumption: that the TSMC and Oracle numbers are connected at all (Oracle"
+      ],
+      "disagreements": [
+        "BZA-20261216-10: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": "T-20261216-003",
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-11",
+      "decision": "selected",
+      "total_score": 66.3,
+      "scores": {
+        "storytelling": 10.0,
+        "asset_value": 8.0,
+        "monetization": 7.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 10.0,
+        "audience_demand": 14.0,
+        "differentiation": 2.8,
+        "information_value": 10.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 66.3 (rank 4), no hard-control hits, category data_journalism",
+        "QA: Overlaps 12 Dec rental vacancy and 14 Dec rent-freeze selections. Weakest assumption: that rent and sale indices compare cleanly; proposer admits differing bases. 'Pulling apart' is interpretive and '"
+      ],
+      "disagreements": [
+        "NYW-20261216-11: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": "T-20261216-004",
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-03",
+      "decision": "escalated",
+      "total_score": 63.9,
+      "scores": {
+        "storytelling": 10.0,
+        "asset_value": 7.0,
+        "monetization": 6.0,
+        "feasibility_cost": 4.2,
+        "cinematic": 11.0,
+        "audience_demand": 11.0,
+        "differentiation": 3.2,
+        "information_value": 11.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: Single opened Comptroller source, honestly flagged; no causal claims. Weakest assumption: that 'near 20%' holds for all five named neighborhoods; quote exact dashboard rates. Naming neighborhoods risk"
+      ],
+      "disagreements": [
+        "NYW-20261216-03: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=pass, research-director=pass, qa-director(debate)=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-07",
+      "decision": "escalated",
+      "total_score": 62.0,
+      "scores": {
+        "monetization": 8.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 8.0,
+        "audience_demand": 14.0,
+        "differentiation": 3.8,
+        "storytelling": 8.0,
+        "asset_value": 7.0,
+        "information_value": 10.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: No amounts extracted and no notice opened; the premise that notices cite bridge-loan repayment and notes is unconfirmed. Weakest assumption: that each tranche can be tied to a funding source. Funding-"
+      ],
+      "disagreements": [
+        "BZA-20261216-07: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-03",
+      "decision": "shortlisted-not-selected",
+      "total_score": 61.7,
+      "scores": {
+        "monetization": 6.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 9.0,
+        "audience_demand": 13.0,
+        "differentiation": 3.2,
+        "storytelling": 7.0,
+        "asset_value": 8.0,
+        "information_value": 11.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 61.7; capacity 4 long-form/day or portfolio balance",
+        "QA: Customs tables are official and the base-effect chart is a real analytic angle. Weakest assumption: that the November release date is near; unconfirmed. Check the +20.5% and 11,765,501 million yen on "
+      ],
+      "disagreements": [
+        "BZA-20261216-03: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=pass, research-director=pass, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-04",
+      "decision": "shortlisted-not-selected",
+      "total_score": 61.0,
+      "scores": {
+        "monetization": 7.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 8.0,
+        "audience_demand": 14.0,
+        "differentiation": 3.8,
+        "storytelling": 8.0,
+        "asset_value": 7.0,
+        "information_value": 10.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 61.0; capacity 4 long-form/day or portfolio balance",
+        "QA: Figures (-0.8% annualised from -0.1%, capex +1.8%, -0.7 points external) come only from news summaries; the proposer concedes it. Weakest assumption: that capex revised up shows 'firms kept building';"
+      ],
+      "disagreements": [
+        "BZA-20261216-04: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-01",
+      "decision": "escalated",
+      "total_score": 59.0,
+      "scores": {
+        "monetization": 8.0,
+        "feasibility_cost": 3.8,
+        "cinematic": 6.0,
+        "audience_demand": 15.0,
+        "differentiation": 3.2,
+        "storytelling": 8.0,
+        "asset_value": 6.0,
+        "information_value": 9.0
+      },
+      "low_confidence": [
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: Date and $18.95-19.60B range rest on a secondary CME page and an unreachable newsroom link. Weakest assumption: that the range is Accenture's own guidance, not a quoted estimate. Pre-registered predic"
+      ],
+      "disagreements": [
+        "BZA-20261216-01: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=concern, nyw-eic=concern, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-02",
+      "decision": "escalated",
+      "total_score": 59.0,
+      "scores": {
+        "monetization": 8.0,
+        "feasibility_cost": 3.8,
+        "cinematic": 6.0,
+        "audience_demand": 14.0,
+        "differentiation": 3.2,
+        "storytelling": 8.0,
+        "asset_value": 6.0,
+        "information_value": 10.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag",
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag; sensitive topic",
+        "QA: Nike links unreached; revenue -4%, margin 42.8%, $2.5B Pace savings and EPS $1.15-1.35 are unverified. Weakest assumption: that the stated figures match Nike's Q1 release rather than a summary. Pre-re"
+      ],
+      "disagreements": [
+        "BZA-20261216-02: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-15",
+      "decision": "escalated",
+      "total_score": 57.7,
+      "scores": {
+        "monetization": 7.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 9.0,
+        "audience_demand": 12.0,
+        "differentiation": 3.2,
+        "storytelling": 7.0,
+        "asset_value": 8.0,
+        "information_value": 7.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag",
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag; sensitive topic",
+        "QA: Concept is sound and hypothetical-first, but live examples depend on the unverified Modexus and Maeda Road deals. Weakest assumption: that the spread equals market odds; it also includes financing and"
+      ],
+      "disagreements": [
+        "BZA-20261216-15: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-02",
+      "decision": "shortlisted-not-selected",
+      "total_score": 57.0,
+      "scores": {
+        "storytelling": 8.0,
+        "asset_value": 8.0,
+        "monetization": 5.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 9.0,
+        "audience_demand": 10.0,
+        "differentiation": 3.0,
+        "information_value": 10.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 57.0; capacity 4 long-form/day or portfolio balance",
+        "QA: Proposal admits it lacks a statutory source for definitions; TFA exemption language is technical. Weakest assumption: that a press release suffices for debt-limit mechanics. Merge into 01 or hold unti"
+      ],
+      "disagreements": [
+        "NYW-20261216-02: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-12",
+      "decision": "rejected",
+      "total_score": 56.3,
+      "scores": {
+        "storytelling": 9.0,
+        "asset_value": 6.0,
+        "monetization": 5.0,
+        "feasibility_cost": 4.8,
+        "cinematic": 7.0,
+        "audience_demand": 12.0,
+        "differentiation": 3.0,
+        "information_value": 9.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 56.3 below 65",
+        "QA: Hook 'jobs went to hospitals, not newsrooms' invites an AI or media-decline reading the source does not support, and the proposer says so. Weakest assumption: a monthly sector change of 7,300 is signa"
+      ],
+      "disagreements": [
+        "NYW-20261216-12: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-07",
+      "decision": "escalated",
+      "total_score": 56.2,
+      "scores": {
+        "storytelling": 9.0,
+        "asset_value": 7.0,
+        "monetization": 5.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 8.0,
+        "audience_demand": 9.0,
+        "differentiation": 3.2,
+        "information_value": 11.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: Basis mismatch is flagged: 292,858 headcount versus FY2027 authorized 307,199, while the 4.2% rate uses FY2026's 305,618. Weakest assumption: that vacancies are a deliberate 'quiet budget lever'; the "
+      ],
+      "disagreements": [
+        "NYW-20261216-07: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=concern, research-director=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-05",
+      "decision": "rejected",
+      "total_score": 55.5,
+      "scores": {
+        "storytelling": 9.0,
+        "asset_value": 7.0,
+        "monetization": 4.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 8.0,
+        "audience_demand": 8.0,
+        "differentiation": 3.5,
+        "information_value": 12.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 55.5 below 65",
+        "QA: Novel, civic, checkable via dashboard. Weakest assumption: that 'late' means city fault; the dashboard may count registration delays involving vendors. Hook 'pays partners a year late' is too assertiv"
+      ],
+      "disagreements": [
+        "NYW-20261216-05: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=pass, research-director=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-08",
+      "decision": "rejected",
+      "total_score": 54.5,
+      "scores": {
+        "storytelling": 8.0,
+        "asset_value": 8.0,
+        "monetization": 5.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 8.0,
+        "audience_demand": 9.0,
+        "differentiation": 3.0,
+        "information_value": 9.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 54.5 below 65",
+        "QA: The Charter Commission 12% proposal's status is unchecked; it may have been voted or dropped. Weakest assumption: that the August report states it as current. 'Days, not months' hook needs computed co"
+      ],
+      "disagreements": [
+        "NYW-20261216-08: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-10",
+      "decision": "rejected",
+      "total_score": 54.5,
+      "scores": {
+        "storytelling": 8.0,
+        "asset_value": 6.0,
+        "monetization": 6.0,
+        "feasibility_cost": 4.8,
+        "cinematic": 8.0,
+        "audience_demand": 10.0,
+        "differentiation": 2.2,
+        "information_value": 9.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 54.5 below 65",
+        "QA: Wall Street profit was the 12 Dec lead and a 12 Dec history piece; the volatility angle is thin. Weakest assumption: that a three-quarter pattern is a 'not steady' engine. Check arithmetic: 18.2 versu"
+      ],
+      "disagreements": [
+        "NYW-20261216-10: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-13",
+      "decision": "escalated",
+      "total_score": 53.7,
+      "scores": {
+        "storytelling": 8.0,
+        "asset_value": 8.0,
+        "monetization": 6.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 7.0,
+        "audience_demand": 9.0,
+        "differentiation": 3.2,
+        "information_value": 8.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: Rating and outlook list is mixed across two sources and agency scale definitions are unread. Weakest assumption: that the Aa2/AA/AA/AA+ outlook pairs are correctly mapped to the right agencies. Rating"
+      ],
+      "disagreements": [
+        "NYW-20261216-13: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-08",
+      "decision": "rejected",
+      "total_score": 52.7,
+      "scores": {
+        "monetization": 7.0,
+        "feasibility_cost": 3.0,
+        "cinematic": 8.0,
+        "audience_demand": 11.0,
+        "differentiation": 2.2,
+        "storytelling": 7.0,
+        "asset_value": 8.0,
+        "information_value": 6.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 52.7 below 65",
+        "QA: Oracle on 13, 14 and 15 Dec already. RPO $638B (from $664B) is corroborated by search results citing Oracle's 14 Dec release, but FCF -$24.4B is unverified; I could not open the release. Weakest assum"
+      ],
+      "disagreements": [
+        "BZA-20261216-08: verdicts split cfo=pass, creative-director=pass, growth-director=concern, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-15",
+      "decision": "escalated",
+      "total_score": 51.7,
+      "scores": {
+        "storytelling": 9.0,
+        "asset_value": 6.0,
+        "monetization": 3.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 12.0,
+        "audience_demand": 9.0,
+        "differentiation": 3.0,
+        "information_value": 6.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value",
+        "monetization",
+        "storytelling"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: Duplicates 03 and the 14 Dec 'Zone' cinematic map idea, as the proposer admits. Weakest assumption: that stylized neighborhoods will not read as stigmatizing real places; the shader costs $0.80 versus"
+      ],
+      "disagreements": [
+        "NYW-20261216-15: verdicts split bza-eic=concern, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-09",
+      "decision": "escalated",
+      "total_score": 50.2,
+      "scores": {
+        "monetization": 5.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 5.0,
+        "audience_demand": 9.0,
+        "differentiation": 4.0,
+        "storytelling": 7.0,
+        "asset_value": 8.0,
+        "information_value": 9.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: Novel angle; the 2023 guidelines are a real METI document, but the claimed June 2026 follow-up PDF is unread. Weakest assumption: that the guidelines 'reshaped' practice rather than codified it; the p"
+      ],
+      "disagreements": [
+        "BZA-20261216-09: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-09",
+      "decision": "rejected",
+      "total_score": 50.0,
+      "scores": {
+        "storytelling": 8.0,
+        "asset_value": 4.0,
+        "monetization": 7.0,
+        "feasibility_cost": 3.5,
+        "cinematic": 6.0,
+        "audience_demand": 14.0,
+        "differentiation": 2.5,
+        "information_value": 5.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "cinematic",
+        "differentiation",
+        "information_value",
+        "monetization",
+        "storytelling"
+      ],
+      "hard_control_hits": [
+        "member veto (localization-director)"
+      ],
+      "reasons": [
+        "hard controls: member veto (localization-director)",
+        "QA: Only secondary coverage that the proposer could not open; no primary report. Weakest assumption: that 'brief recession is the base case' and 102,000 jobs are accurately reported. Blocked as the propos"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-04",
+      "decision": "escalated",
+      "total_score": 49.5,
+      "scores": {
+        "storytelling": 9.0,
+        "asset_value": 6.0,
+        "monetization": 4.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 4.0,
+        "audience_demand": 11.0,
+        "differentiation": 3.0,
+        "information_value": 8.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: Statement omits vendor, scope and data types, so the 'vendor concentration risk' thesis is an inference, not a finding. Weakest assumption: that the Dec 7 statement is still current. Hook implies memb"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-16",
+      "decision": "rejected",
+      "total_score": 46.5,
+      "scores": {
+        "monetization": 3.0,
+        "feasibility_cost": 4.5,
+        "cinematic": 8.0,
+        "audience_demand": 8.0,
+        "differentiation": 4.0,
+        "storytelling": 6.0,
+        "asset_value": 7.0,
+        "information_value": 6.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value",
+        "monetization"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 46.5 below 65",
+        "QA: Brand-differentiating and cheap, and it reinforces the claim-ledger rule. Weakest assumption: that the three numbers (TSMC, exports, capex) are correct; the capex one is from news summaries, so substi"
+      ],
+      "disagreements": [
+        "BZA-20261216-16: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=pass, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-06",
+      "decision": "escalated",
+      "total_score": 45.5,
+      "scores": {
+        "monetization": 5.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 7.0,
+        "audience_demand": 8.0,
+        "differentiation": 3.0,
+        "storytelling": 6.0,
+        "asset_value": 5.0,
+        "information_value": 7.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: Single secondary source (DealRoom) for price, 52.8% stake and 67% threshold; the proposer wants TDnet. Weakest assumption: that the 67% squeeze-out logic is stated by the notice. Repeats the 14 Dec te"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-12",
+      "decision": "escalated",
+      "total_score": 43.8,
+      "scores": {
+        "monetization": 4.0,
+        "feasibility_cost": 3.0,
+        "cinematic": 7.0,
+        "audience_demand": 8.0,
+        "differentiation": 3.8,
+        "storytelling": 6.0,
+        "asset_value": 6.0,
+        "information_value": 6.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "cinematic",
+        "differentiation",
+        "information_value",
+        "monetization",
+        "storytelling"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: Live annotation under a two-hour clock repeats the speed-versus-accuracy risk flagged on 15 Dec. Weakest assumption: that a 60-second video can carry a second check of every figure. Quote only short r"
+      ],
+      "disagreements": [
+        "BZA-20261216-12: verdicts split cfo=concern, creative-director=concern, growth-director=pass, localization-director=concern, nyw-eic=concern, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-11",
+      "decision": "rejected",
+      "total_score": 43.7,
+      "scores": {
+        "monetization": 6.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 6.0,
+        "audience_demand": 8.0,
+        "differentiation": 2.5,
+        "storytelling": 6.0,
+        "asset_value": 5.0,
+        "information_value": 7.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 43.7 below 65",
+        "QA: Deal values ($6.5B Fidium, $1.5B spectrum) come from RTTNews and InsiderFinance; Verizon's release is unopened. Weakest assumption: that the convergence thesis (fiber lowers churn) is evidenced; it is"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-13",
+      "decision": "escalated",
+      "total_score": 43.6,
+      "scores": {
+        "monetization": 3.0,
+        "feasibility_cost": 3.8,
+        "cinematic": 8.0,
+        "audience_demand": 6.0,
+        "differentiation": 3.8,
+        "storytelling": 6.0,
+        "asset_value": 7.0,
+        "information_value": 6.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "cinematic",
+        "differentiation",
+        "information_value",
+        "monetization",
+        "storytelling"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag",
+        "QA: A wording diff risks inferring intent from verbs; the proposal says it will not. Weakest assumption: that two press releases differ in meaningful, not boilerplate, language. Requires the Q1 text; link"
+      ],
+      "disagreements": [
+        "BZA-20261216-13: verdicts split cfo=pass, creative-director=concern, growth-director=concern, localization-director=concern, nyw-eic=pass, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "BZA-20261216-14",
+      "decision": "escalated",
+      "total_score": 43.5,
+      "scores": {
+        "monetization": 6.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 4.0,
+        "audience_demand": 11.0,
+        "differentiation": 2.5,
+        "storytelling": 6.0,
+        "asset_value": 4.0,
+        "information_value": 6.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [
+        "legal/copyright flag",
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: legal/copyright flag; sensitive topic",
+        "QA: Single secondary snippet for an unfamiliar target, Modexus Solutions, at $14.5B and $267.35 per share; no company release found. Weakest assumption: that the deal and price exist as reported. A wrong "
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-14",
+      "decision": "escalated",
+      "total_score": 43.0,
+      "scores": {
+        "storytelling": 7.0,
+        "asset_value": 5.0,
+        "monetization": 4.0,
+        "feasibility_cost": 4.0,
+        "cinematic": 6.0,
+        "audience_demand": 7.0,
+        "differentiation": 2.5,
+        "information_value": 7.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "cinematic",
+        "differentiation",
+        "information_value",
+        "monetization"
+      ],
+      "hard_control_hits": [
+        "sensitive topic"
+      ],
+      "reasons": [
+        "hard controls: sensitive topic",
+        "QA: Bargaining status is unverified and the figures come from an August report; 'contract due to expire November 2026' may be stale. Weakest assumption: that the 1% cost estimate transfers to DC 37 specif"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-16",
+      "decision": "rejected",
+      "total_score": 42.7,
+      "scores": {
+        "storytelling": 7.0,
+        "asset_value": 5.0,
+        "monetization": 2.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 10.0,
+        "audience_demand": 6.0,
+        "differentiation": 3.5,
+        "information_value": 6.0
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value",
+        "monetization",
+        "storytelling"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 42.7 below 65",
+        "QA: Third pitch from one report; adds no new fact. Weakest assumption: that sonification communicates a debt limit better than a chart; it may overstate risk, as the proposal concedes. Sound or music asse"
+      ],
+      "disagreements": [
+        "NYW-20261216-16: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=concern, qa-director=concern, research-director=concern"
+      ],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    },
+    {
+      "topic_id": "NYW-20261216-06",
+      "decision": "rejected",
+      "total_score": 36.9,
+      "scores": {
+        "storytelling": 6.0,
+        "asset_value": 5.0,
+        "monetization": 3.0,
+        "feasibility_cost": 3.2,
+        "cinematic": 5.0,
+        "audience_demand": 6.0,
+        "differentiation": 2.2,
+        "information_value": 6.5
+      },
+      "low_confidence": [
+        "audience_demand",
+        "differentiation",
+        "information_value"
+      ],
+      "hard_control_hits": [],
+      "reasons": [
+        "score 36.9 below 65",
+        "QA: Proposer concedes no procurement source; thesis (each step adds delay) is unproven. Weakest assumption: that a process map can be built from one press release. Duplicates 05's lane. Hold until PPB/Com"
+      ],
+      "disagreements": [],
+      "handoff_task_id": null,
+      "decided_by": "board",
+      "decided_at": "2026-12-16T10:52:37+00:00"
+    }
+  ],
+  "disagreements": [
+    "NYW-20261216-01: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=pass, research-director=pass, qa-director(debate)=concern",
+    "BZA-20261216-10: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "NYW-20261216-11: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass, qa-director(debate)=concern",
+    "NYW-20261216-03: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=pass, research-director=pass, qa-director(debate)=pass",
+    "BZA-20261216-07: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "BZA-20261216-03: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=pass, research-director=pass, qa-director(debate)=concern",
+    "BZA-20261216-04: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "BZA-20261216-01: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=concern, nyw-eic=concern, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "BZA-20261216-02: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "BZA-20261216-15: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "NYW-20261216-02: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, qa-director=concern, research-director=concern, qa-director(debate)=concern",
+    "NYW-20261216-12: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass",
+    "NYW-20261216-07: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=concern, research-director=pass",
+    "NYW-20261216-05: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=pass, research-director=pass",
+    "NYW-20261216-08: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass",
+    "NYW-20261216-10: verdicts split bza-eic=pass, cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, qa-director=concern, research-director=pass",
+    "NYW-20261216-13: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, qa-director=concern, research-director=concern",
+    "BZA-20261216-08: verdicts split cfo=pass, creative-director=pass, growth-director=concern, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern",
+    "NYW-20261216-15: verdicts split bza-eic=concern, cfo=pass, creative-director=pass, growth-director=pass, localization-director=concern, qa-director=concern, research-director=concern",
+    "BZA-20261216-09: verdicts split cfo=pass, creative-director=concern, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=concern, research-director=concern",
+    "BZA-20261216-16: verdicts split cfo=pass, creative-director=pass, growth-director=pass, localization-director=pass, nyw-eic=pass, qa-director=pass, research-director=concern",
+    "BZA-20261216-12: verdicts split cfo=concern, creative-director=concern, growth-director=pass, localization-director=concern, nyw-eic=concern, qa-director=concern, research-director=concern",
+    "BZA-20261216-13: verdicts split cfo=pass, creative-director=concern, growth-director=concern, localization-director=concern, nyw-eic=pass, qa-director=concern, research-director=concern",
+    "NYW-20261216-16: verdicts split bza-eic=concern, cfo=pass, creative-director=concern, growth-director=pass, localization-director=concern, qa-director=concern, research-director=concern"
+  ],
+  "risks": [
+    "BZA-20261216-01: sensitive, speculative, weak-evidence",
+    "BZA-20261216-02: copyright, sensitive, weak-evidence",
+    "BZA-20261216-03: speculative, weak-evidence",
+    "BZA-20261216-04: repetitive, speculative, weak-evidence",
+    "BZA-20261216-05: weak-evidence",
+    "BZA-20261216-07: sensitive, speculative, weak-evidence",
+    "BZA-20261216-10: budget, repetitive, speculative, weak-evidence",
+    "BZA-20261216-15: legal, repetitive, sensitive, speculative, weak-evidence",
+    "NYW-20261216-01: speculative, weak-evidence",
+    "NYW-20261216-02: repetitive, weak-evidence",
+    "NYW-20261216-03: localization, repetitive, sensitive",
+    "NYW-20261216-11: repetitive, speculative, weak-evidence"
+  ],
+  "founder_attention": [
+    "NYW-20261216-03 'Storefront Vacancy: 11.32% Citywide, Near 20% in Five Neighborhoods': sensitive topic",
+    "BZA-20261216-07 'How SoftBank Pays for OpenAI: Tranches, Bridge Loans and Bonds': sensitive topic",
+    "BZA-20261216-01 'Accenture Thursday: What an $18.95-19.60B Guidance Range Is Really Betting On': sensitive topic",
+    "BZA-20261216-02 'Nike After the Reset: Can Pace Show Up in the Second Quarter?': legal/copyright flag; sensitive topic",
+    "BZA-20261216-15 'The Deal Spread: What the Gap Between Offer and Market Price Tells You': legal/copyright flag; sensitive topic",
+    "NYW-20261216-07 'The Empty Desks: 292,858 City Workers for 307,199 Authorized Jobs': sensitive topic",
+    "NYW-20261216-13 'Credit Ratings Explained: Why Moody's Is Negative and S&P Is Stable on the Same City': legal/copyright flag",
+    "NYW-20261216-15 'Dark Windows: A Cinematic Storefront Atlas of Five Near-20% Vacancy Neighborhoods': legal/copyright flag",
+    "BZA-20261216-09 'The Taboo That Broke: How METI's 2023 Guidelines Changed Unsolicited Bids in Japan': legal/copyright flag",
+    "NYW-20261216-04 'NYCERS Cyber Attack: A Vendor Breach, Not a Pension Fund Breach': sensitive topic",
+    "BZA-20261216-06 'When the Parent Buys Back the Child: Maeda Road and Subaru Enterprise': legal/copyright flag",
+    "BZA-20261216-12 'Earnings in Two Hours: A Live-Annotated Reading of Accenture's Release': legal/copyright flag",
+    "BZA-20261216-13 'Release Diff: What Nike's Language Changed Between Q1 and Q2': legal/copyright flag",
+    "BZA-20261216-14 'Samsung Buys Modexus at $267.35 a Share: Reading a $14.5 Billion Cash Deal': legal/copyright flag; sensitive topic",
+    "NYW-20261216-14 'What Each 1% Raise Costs the City: The DC 37 Contract Math': sensitive topic",
+    "Approve production of 4 selected topic(s); auto_dispatch is False"
+  ],
+  "data_gaps": [
+    "No platform analytics connected (YouTube/X/TikTok/Instagram): audience_demand is inferred from web signals, not measured",
+    "No search-volume API: search demand not quantified",
+    "NYW-20261216-01: low confidence on audience_demand, differentiation",
+    "BZA-20261216-05: low confidence on differentiation",
+    "BZA-20261216-10: low confidence on audience_demand, differentiation, information_value",
+    "NYW-20261216-11: low confidence on audience_demand, differentiation",
+    "NYW-20261216-03: low confidence on audience_demand, differentiation",
+    "BZA-20261216-07: low confidence on audience_demand, differentiation, information_value",
+    "BZA-20261216-03: low confidence on audience_demand, differentiation, information_value",
+    "BZA-20261216-04: low confidence on audience_demand, differentiation, information_value",
+    "BZA-20261216-01: low confidence on differentiation, information_value",
+    "BZA-20261216-02: low confidence on audience_demand, differentiation, information_value",
+    "BZA-20261216-15: low confidence on audience_demand, differentiation, information_value",
+    "NYW-20261216-02: low confidence on audience_demand, differentiation"
+  ],
+  "portfolio_mix": {
+    "data_journalism": 3,
+    "evergreen": 1
+  }
+}

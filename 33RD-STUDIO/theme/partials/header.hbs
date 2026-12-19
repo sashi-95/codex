@@ -1,0 +1,20 @@
+<header class="site-header{{#is "home"}} site-header--over{{/is}}">
+    <div class="site-header__inner">
+        <a class="site-mark" href="{{@site.url}}" aria-label="{{@site.title}}, home">33RD</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+            {{navigation}}
+            <ul class="site-nav__member">
+                {{#if @site.members_enabled}}
+                    {{#if @member}}
+                        <li><a href="#/portal/account" data-portal="account">Account</a></li>
+                    {{else}}
+                        <li><a href="#/portal/signin" data-portal="signin">Sign in</a></li>
+                    {{/if}}
+                {{/if}}
+            </ul>
+        </nav>
+    </div>
+</header>

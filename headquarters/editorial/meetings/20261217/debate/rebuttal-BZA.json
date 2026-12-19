@@ -1,0 +1,55 @@
+[
+  {
+    "topic_id": "BZA-20261217-02",
+    "response": "concede",
+    "revised_thesis": "Held. No production until Nike's Q2 FY27 press release exists and has been opened; no figure appears before then. This is the same event as the Dec 16 BZA-02, which was escalated for legal/copyright and sensitivity and not cleared, so it is not a new topic. If cleared, it is the single Nike piece of the cycle (BZA-11 margin ladder is not run alongside it). Margin changes are attributed to a cause only where the release does so; Pace and tariffs are described as Nike's own framing. Q1 FY27 gross margin (42.8%, +60 bps) and the year-ago 40.6% are unverified until read from Nike's releases.",
+    "accepted_fixes": [
+      "Do not produce or publish until the Q2 FY27 release is opened and every figure is entered in the claim ledger.",
+      "Acknowledge that this repeats Dec 16 BZA-02 and do not present it as new; the unresolved legal/sensitivity escalation must be cleared first.",
+      "Do not attribute margin changes to Pace or tariffs unless the release does; Q1 gains were attributed to logistics, not Pace.",
+      "Typography-only graphics, no logos, and only short quoted phrases from the release or call.",
+      "Choose one Nike piece: this or BZA-11, not both.",
+      "Add 'not investment advice' as a standing line in JA and EN."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261217-03",
+    "response": "concede",
+    "revised_thesis": "Held with a conditional go/no-go. No production until the full-month November 2026 customs release is published and opened; the release date is unconfirmed. Dec 16 BZA-03 already covered the October print, so this runs only if the new print adds a finding. The 20-day (Dec 8) and full-month series are not directly comparable (partial period versus full month), so no 'gap' is presented as a finding unless the comparability is explained first. Format is a data-asset tab or an X post, not a long-form piece. No figures are stated until read from the customs tables.",
+    "accepted_fixes": [
+      "Hold until the full-month release is published and opened, using a conditional go/no-go.",
+      "Explain the comparability between the 20-day and full-month figures before showing any gap; otherwise drop the 'little-told gap' premise.",
+      "Downgrade to a data-asset tab or X post.",
+      "Reference the Dec 16 export item explicitly and state what the new print adds.",
+      "All figures are read from the customs tables; none are carried from the proposal or secondary reports."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "BZA-20261217-04",
+    "response": "revise",
+    "revised_thesis": "A definitions-table asset: what 'bookings', 'backlog' and 'remaining performance obligation (RPO)' each mean, with one company per term and each definition quoted from that company's own filing (an SEC filer's revenue note for RPO, a construction or defence filer for backlog, and Accenture's own release for bookings). Bookings are not contractually committed revenue while RPO is; the piece says so by definition only and implies or states no conversion rates unless a filing gives them. It uses no unreleased Accenture Q1 FY27 figures and no consensus or analyst numbers. It states what is new compared with the earlier Oracle RPO pieces (Dec 13-15) and the Dec 16 supply-chain piece, and is dropped if nothing is new.",
+    "accepted_fixes": [
+      "Add primary sources before approval: an SEC filer's revenue note for RPO and a construction or defence filer's filing for backlog.",
+      "Do not state or imply conversion rates into cash unless the filings give them; remove the 'different chance of turning into cash' hook.",
+      "One company per term, each cited to its own filing, with no consensus or analyst figures.",
+      "Do not use Accenture Q1 FY27 figures, which are not yet released; use only released periods with labels (e.g. Q1 FY26 bookings $20.9B and Q4 FY26 $22.17B only after being read from the releases).",
+      "Trim to a definitions-table asset and cap spend at $2 or below.",
+      "Link to and differentiate from the Oracle RPO coverage of Dec 13-15 and the Dec 16 supply-chain piece; drop the topic if it repeats them."
+    ],
+    "disputed": "I accept every required fix. The only point I keep is that a definitions table is evergreen and useful as a reference asset even though RPO has been in recent coverage, provided it carries no new claims and the repeat check above passes."
+  },
+  {
+    "topic_id": "BZA-20261217-05",
+    "response": "revise",
+    "revised_thesis": "The Tokyo Stock Exchange's March 2023 request to Prime and Standard market companies to address cost of capital and share price is a request, not a rule. It is widely cited as a driver of buybacks and restructuring, but this piece makes no causal claim unless JPX disclosure counts or other cited data support one. The wording is quoted from the JPX original in Japanese and the official English version after both are opened. Scope is stated exactly (Prime and Standard; Growth market handled separately) and the piece is kept separate from the METI takeover guidelines covered on Dec 16. No companies are named unless from filings.",
+    "accepted_fixes": [
+      "Replace 'explains much of' with 'is widely cited as a driver' and cite any figure used, such as JPX disclosure counts.",
+      "Open the JPX page and quote the request text accurately in both Japanese and English before drafting; the JPX URL is unverified until then.",
+      "State the market scope exactly and distinguish the TSE request from the METI takeover guidelines.",
+      "Do not name companies unless from filings."
+    ],
+    "disputed": null
+  }
+]

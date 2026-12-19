@@ -1,0 +1,106 @@
+[
+  {
+    "topic_id": "NYW-20261217-01",
+    "response": "revise",
+    "revised_thesis": "The State Comptroller's December report on the New York City economic outlook sets out four alternative scenarios, from rapid growth to a prolonged downturn, with no probabilities assigned. The piece explains what each scenario is and what each is reported to cost in jobs and tax revenue, quoting the report directly. It makes no 'first time' or 'never published' claim, since the Comptroller's 21 May 2026 AI report already modeled five scenarios. It does not say downside outweighs upside unless the report says so. Any mapping of scenarios to budget lines is marked on screen as our analysis, not the Comptroller's finding.",
+    "accepted_fixes": [
+      "Concede the hook is false. Remove 'for the first time' and 'has never published its own nightmares'. Rewrite the hook around what the scenarios are and what each costs.",
+      "Production is blocked until the full December report is opened. Quote scenario definitions, jobs and revenue figures from the report itself. Figures from search coverage (+36,000 baseline jobs in 2027, about 102,000 jobs and $9.3B for the brief recession, about 190,000 jobs and $19.2B for the prolonged downturn) are not used unless confirmed in the report.",
+      "State accurately that no probabilities are assigned. Report Levine's brief-recession comment as his comment only, not as a forecast.",
+      "Drop 'downside risk exceeds upside' unless the report states it.",
+      "Mark the securities-tax, labour and reserves mapping as analysis or inference on screen and in the script.",
+      "Concede the 16 Dec precedent: NYW-20261216-09 was rejected because only secondary sources existed. If the full report cannot be opened, this topic is held, not run on coverage."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-02",
+    "response": "concede",
+    "revised_thesis": "Held. The '$5.0B vs $6.2B' comparison has no confirmed December source. It does not run as a standalone item. It is reduced to a footnote inside NYW-01 only if the December report is opened and both gap figures are located with their fiscal year and definition. If they cannot be confirmed, the topic is dropped. No cause for any change in the gap is stated unless the report states it.",
+    "accepted_fixes": [
+      "Concede the headline is unverified. The December report was never opened, and the figures came from search summaries. QA found the city-stated FY2028 gap at $6,273M in a January 2026 document and the Comptroller's June figure of $8.8B, so the December numbers may be a misreading or a different year or definition.",
+      "Do not advance until both gap figures are found in the report with fiscal year and definition.",
+      "Drop the claim that the direction changed because revenues beat forecasts. Cite a cause only if the report states it.",
+      "Do not compare gaps across offices, dates or risk adjustments as if they were like with like. The chart no longer mixes the opened August values with unverified December values.",
+      "Not run separately from NYW-01 in the same cycle. At most it is a footnote inside NYW-01."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-03",
+    "response": "concede",
+    "revised_thesis": "Reduced to a segment inside the NYW-04 housing piece, not a standalone item. The segment gives the statewide cost-burden figures with the year on each: 39.3% of households cost-burdened and 20.7% severely burdened (2025 household data), and at least 35% of renters burdened in every county (2024 renter data). The county-map treatment and the '28 counties with more than half of renters' hook are dropped unless the full report's county table confirms the count. No county is called 'worst' beyond what the report states.",
+    "accepted_fixes": [
+      "Concede two long pieces from the single 7 December release is wrong. NYW-04 leads the housing cluster and this becomes a segment.",
+      "Concede the '28 counties' claim is unverified. Pull the county table from the full report and confirm the count. If it is not confirmed, drop the line and the county map.",
+      "Label the year on every number. Do not put 2024 renter figures and 2025 household figures in one sentence.",
+      "If the county data is not usable, the burden statistics stay as a plain statewide segment inside NYW-04 with no map.",
+      "Do not rank or name counties as 'worst' beyond what the report states."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-04",
+    "response": "revise",
+    "revised_thesis": "New York State's housing supply grew more slowly than its households in 2015-2025. The Comptroller's 7 December release reports about 530,000 units added (6.5% growth against 10% nationally) while households rose by more than 630,000. That is a rough gap of about 100,000, 33rd among states, with units per household down 2.1%. The title states that supply growth lagged household growth and does not imply that building more is not enough. This is the lead piece of the housing cluster, and the burden statistics from NYW-03 appear as a segment.",
+    "accepted_fixes": [
+      "Concede the old title nearly inverted the release, whose finding is that slow housing growth deepens affordability. Retitle around supply growth lagging household growth. Drop 'Building more is not enough' and any policy conclusion.",
+      "State the period and the measure behind the 76.6% price-growth figure on screen, or cut the figure if the release does not give them.",
+      "Add a caveat that units minus households is a rough gap, not a measured shortage. It omits vacancy, second homes and household formation. No causal language.",
+      "Drop 'evergreen' as a justification. The piece is tied to the 7 December release and the housing-agenda debate, and is framed that way.",
+      "Make this the lead of the housing cluster, with NYW-03 reduced to a segment."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-07",
+    "response": "revise",
+    "revised_thesis": "An explainer on nominal versus inflation-adjusted holiday retail sales in New York City, using the Comptroller's 1 October release. It quotes the Comptroller's own deflator and base period for the 'about 1% below in real terms' line and does not recompute it. Each statistic carries its own period (sales period, jobs period, vacancy quarter). It gives no verdict on retail health and does not fuse the jobs and vacancy figures into a 'recovery' conclusion.",
+    "accepted_fixes": [
+      "Quote the Comptroller's deflator and base period for the real figure. Do not recompute it with a different CPI unless the method is shown on screen.",
+      "Date-stamp every figure, including retail jobs of -14.4% (49,588) and the vacancy rate of 6.3% against 5.1%, so they are not fused into one verdict.",
+      "Cut the vacancy segment to a link to the 16 Dec storefront piece (11.32%), with no repeated figures.",
+      "Keep the explainer on nominal versus real and add no retail-health verdict.",
+      "Concede the holiday framing is a hook only. The script says the data is from an October release."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-08",
+    "response": "revise",
+    "revised_thesis": "The New York State Common Retirement Fund assumes a long-term rate of return of 5.9%. That is an actuarial assumption, not a promise, and the piece says so in the title and script. The piece shows the fund's allocation percentages as of the stated date, with the 30 September 2026 value marked as an unaudited estimate. It mentions the NYCERS cyber incident only in one line to separate the city system from the state fund.",
+    "accepted_fixes": [
+      "Concede 'promise' is rhetorical and could suggest benefits depend directly on the figure. Use 'assumed rate of return' in the title and script.",
+      "Show allocation percentages as of the stated date and mark fund value and quarterly returns (0.66%, 6.82% over six months) as estimates. Use the quarterly returns only if they reconcile with the source tables.",
+      "Reduce the NYCERS link to a one-line distinction between the city and state systems. No conflation.",
+      "Drop the 'small country' comparison unless it is sourced."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-09",
+    "response": "revise",
+    "revised_thesis": "A short chart-led sidebar, not a second long-form Wall Street explainer, on how Wall Street profits reach New York's tax revenue. It uses the Comptroller's 6 October release and labels every figure with its fiscal year and as an estimate. The $26.3B (SFY 2025-26) and $7.8B (CFY2026) figures are Comptroller estimates and are not mixed with the 2025 bonus-pool figures ($49.2B pool, $246,900 average). The line 'dependence is deepening' appears only if the release supports it with a computed share-of-tax-revenue figure. The NYW-14 industry-wage-share chart is included as a segment. One line separates this from the 12 and 13 December pieces and the 16 December NYSE item.",
+    "accepted_fixes": [
+      "Concede the angle repeats earlier Wall Street coverage. Run it as a sidebar or chart-led short, not as a long-form piece.",
+      "Label each figure with its fiscal year and as an estimate, stating SFY 2025-26 against CFY2026 in the script. Do not combine fiscal-year estimates and 2025 bonus figures in one hook.",
+      "Replace 'the dependence is deepening' with a share-of-tax-revenue figure computed from the release, or drop the line. Rising profits alone do not show a rising budget share.",
+      "Add one line separating this from the 12 and 13 December items and the 16 December NYSE Q3 item.",
+      "Absorb NYW-14 as the chart segment."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261217-14",
+    "response": "concede",
+    "revised_thesis": "Folded into NYW-09 as its chart segment, not produced separately. The segment shows the securities industry's share of New York City private wages from the State Comptroller's 12 August report. It quotes the report's exact definition and baseline year for the 21% and the 19% figures. It says the data suggests, and does not assert, that exposure to market shocks has risen, because a wage share is not a revenue share. It is not paired with the $23.4B FY2028-30 gap.",
+    "accepted_fixes": [
+      "Merge into NYW-09. No separate production.",
+      "Quote the exact definition (securities industry, wages basis, year) and the baseline year for 21% and 19%. Cut the '19% before the pandemic' line if the baseline year cannot be confirmed.",
+      "Replace 'raising exposure of the city budget to market shocks' with 'data suggests', or remove the budget inference.",
+      "Check the 207,400 jobs figure against the 6 October release (2025) and label its year.",
+      "Do not pair the $23.4B cumulative gap with this share, and drop the 'December report scenarios' framing."
+    ],
+    "disputed": null
+  }
+]

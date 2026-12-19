@@ -1,0 +1,85 @@
+[
+  {
+    "topic_id": "BZA-20261219-01",
+    "response": "concede",
+    "revised_thesis": "Held until the Bank of Japan's December 18 statement is opened on boj.or.jp, JA original first. No rate level, vote split or outcome is stated from market pricing (about 97% for a hike) or from headlines, and the title carries no number until the BOJ text confirms it. The 2026 rate path is rebuilt from the BOJ's own statements, one per meeting, because secondary sources disagree on the baseline. Once verified, the piece compares only the quoted sentences of the two most recent official statements, with brief quotes and a source line. It does not reproduce secondary coverage. It states in one line what it adds over the Dec 15 statement-diff item and BZA-20261218-01, and is deferred or dropped if it adds nothing. No forecasts, no yen or stock direction, no Ueda likeness. Not investment advice, in JA and EN.",
+    "accepted_fixes": [
+      "Do not run any rate claim until the BOJ statement is open and the rate and vote split are confirmed from the JA original.",
+      "Retitle without a number until verified.",
+      "Rebuild the 2026 rate path from BOJ statements only, since sources conflict on the July, June and September steps.",
+      "Compare only the quoted sentences of the two official statements, with brief quotes and a source line; do not reproduce or lean on secondary coverage.",
+      "No forecasts, no yen or stock direction, no Ueda likeness.",
+      "State the new angle over the Dec 15 piece and BZA-20261218-01, or defer.",
+      "Add a not-investment-advice line in JA and EN."
+    ],
+    "disputed": "None on the fixes. I keep only that a primary-text wording comparison is a real edge over rate-only wire copy, and it runs only if the statement is opened in time and adds something beyond the Dec 15 item. Otherwise it is deferred."
+  },
+  {
+    "topic_id": "BZA-20261219-02",
+    "response": "revise",
+    "revised_thesis": "A plain explainer of the AstraZeneca-Rhythm deal terms, taken from the SEC 6-K: $128 cash per share (about $10.1B equity) plus one non-tradeable CVR of up to $14 (about $1.1B), for about $11.2B in total, or $142 per share. Those three figures are quoted together so the total is internally consistent, and the $11.2B vs $11.3B difference is treated as rounding and is not shown as a discrepancy. The CVR trigger and payment terms are quoted verbatim from the 6-K. The CVR is drawn as one contingent block paid once on the first qualifying regulatory milestone, not as a staged fill. BZA-06's reference-price walk is merged in as one section, using the 48% premium to the $86.44 close on 3 Nov 2026 only as stated in filings. The WSJ's reported figure of about $130 per share is labelled as a reported figure, not a price walk, unless the 6-K or WSJ text supports it. Financing and dilution statements come only from AstraZeneca filings and are labelled as company statements. No efficacy or stock-direction claims. No logos or drug imagery.",
+    "accepted_fixes": [
+      "Open the 6-K and quote the CVR trigger and payment terms verbatim; quote $10.1B, $1.1B and $11.2B together.",
+      "Redraw the CVR as a single contingent block, not a staged fill at milestones.",
+      "Treat the $11.2B/$11.3B gap as rounding and do not present it as a discrepancy.",
+      "Label the WSJ's reported figure of about $130 per share as reported, not as a price walk, unless supported by the 6-K or WSJ text.",
+      "Take dilution and financing statements only from AstraZeneca filings, labelled as company statements.",
+      "No efficacy or stock-direction claims; no logos or drug imagery.",
+      "Merge BZA-06's reference-price walk into this piece as one section and run only one item on the deal."
+    ],
+    "disputed": "None. The QA challenge is right on the CVR visual and the rounding point, and both are conceded as stated."
+  },
+  {
+    "topic_id": "BZA-20261219-05",
+    "response": "revise",
+    "revised_thesis": "A gap test between two official series, not a nowcast claim. Pull the Statistics Bureau series for Tokyo (ward area) core CPI and nationwide core CPI over 24 months, with release dates cited, and report the gap between them with the sample stated and the caveats named: Tokyo is a single-city sample with different weights (housing, utilities), so close tracking over the window may not generalise. The Tokyo November 2026 figures are used only as read from the Statistics Bureau release, since secondary sources conflict (2.9% core vs 2.8% all-items, and possibly a mislabeled 2025 print). The nationwide November print is used only after the official release is opened. No prediction. The piece does not run until the official data are in hand, and it states what the gap test adds over earlier Tokyo CPI coverage.",
+    "accepted_fixes": [
+      "Pull the Statistics Bureau series for Tokyo (ward area) and nationwide core CPI, 24 months, and cite release dates.",
+      "Report the gap with a stated sample and caveats; make no prediction.",
+      "Drop the unverified 2.9% figure; use Tokyo November figures only from the official release.",
+      "Use the nationwide November print only after the official release is opened.",
+      "Do not run until official data are in hand.",
+      "State the new angle over earlier Tokyo CPI coverage."
+    ],
+    "disputed": "I do not accept dropping the topic. If the 24-month official series are pulled, the gap test is a real, testable angle. If the data do not support it, the piece is cancelled rather than reframed."
+  },
+  {
+    "topic_id": "BZA-20261219-09",
+    "response": "revise",
+    "revised_thesis": "A definitions explainer for Japan's CPI measures (all items, core excluding fresh food, core-core excluding fresh food and energy), with the definitions taken from the Statistics Bureau and all three figures taken from one published month in the same release. The 2.9% and 2.5% figures from secondary pages are dropped. The BOJ's wording on which measures it looks at is quoted exactly from its statement or outlook report. The hook is reworded so it does not imply the BOJ watches a single real number, since the BOJ cites several measures and underlying inflation, and core-core is not its named target. A note states that Japan's core-core differs from US core. Sequenced after BZA-05 so both use the same verified release.",
+    "accepted_fixes": [
+      "Take the definitions from the Statistics Bureau and the BOJ's wording from its statement or outlook report, quoted exactly.",
+      "Use one published month with all three figures from the same release.",
+      "Reword the hook so it does not imply a single real number or call core-core the BOJ's target.",
+      "Add the note on US core vs Japan core-core.",
+      "Drop the 2.9% and 2.5% figures from unopened secondary pages."
+    ],
+    "disputed": "None on the fixes. I keep only that a clear, source-quoted definitions piece has lasting reference value despite existing explainers, as long as it stays descriptive."
+  },
+  {
+    "topic_id": "BZA-20261219-11",
+    "response": "concede",
+    "revised_thesis": "How one exporter's disclosed yen assumption and sensitivity show up in its guidance. The title carries no price anchor. If a rate is shown, it is a dated MOF or BOJ reference rate, because USD/JPY around 161-162 varies by outlet and day and goes stale quickly. One company is chosen only if it publishes an assumed exchange rate and a per-yen profit sensitivity, and those figures are cited from its results presentation with the page. Hedging tools (forwards, options, natural hedges) are labelled illustrative and are not attributed to the company as its actual hedges. The piece states what it adds over the earlier weak-yen items. It carries a not-advice line in JA and EN.",
+    "accepted_fixes": [
+      "Drop the price anchor from the title, or use a dated MOF or BOJ reference rate.",
+      "Pick one company with a published assumed rate and sensitivity, and cite the results presentation page.",
+      "Label hedging examples illustrative, and do not attribute them to the company.",
+      "State the new angle over the earlier weak-yen ledger.",
+      "Add a not-advice line in JA and EN."
+    ],
+    "disputed": "None. If no company with a published sensitivity can be found, the piece is deferred rather than made generic."
+  },
+  {
+    "topic_id": "BZA-20261219-13",
+    "response": "revise",
+    "revised_thesis": "A comparison of how the same rate rise reaches two listed companies, based on filings. The two companies are chosen before drafting by a stated neutral rule (same sector, similar size), not by a view on their credit. Every number is taken from the EDINET filing and cited by page. The maturity table is paired with the floating-rate share, swaps and hedging, and refinancing terms. If any of these cannot be found in the filings, the piece says they are omitted and why, and does not claim to show who feels the hike first. No credit or stock judgments and no implied distress. No logos or screenshots. A Japanese-to-English terminology QA pass runs before publishing.",
+    "accepted_fixes": [
+      "Choose two companies by a stated neutral rule (for example sector and size) before drafting.",
+      "Take every number from the filing and cite the page.",
+      "Include floating-rate share and hedging, or state that they are omitted and why.",
+      "No credit or stock judgments; no logos or screenshots.",
+      "Run Japanese-to-English terminology QA on the debt and bond schedule terms before publishing."
+    ],
+    "disputed": "None on the fixes. I keep only that a filing-based, two-company comparison is a more concrete format than a general rate explainer, provided the selection rule is neutral and stated."
+  }
+]

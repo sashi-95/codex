@@ -1,0 +1,12 @@
+{{!< default}}
+<header class="archive-head">
+    <h1 class="archive-head__title">Journal</h1>
+    <p class="archive-head__desc">Essays, experiments and notes. Intelligence, consciousness, symbolism, the unknown, and the work itself.</p>
+    {{> "topics"}}
+</header>
+<section class="archive" aria-label="Entries">
+    {{#foreach posts}}
+        {{#if @first}}{{#match pagination.page 1}}{{> "entry" size="lead"}}{{else}}{{> "entry" size="row"}}{{/match}}{{else}}{{> "entry" size="row"}}{{/if}}
+    {{/foreach}}
+</section>
+{{pagination}}

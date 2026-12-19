@@ -1,0 +1,47 @@
+[
+  {
+    "topic_id": "BZA-20261218-01",
+    "response": "concede",
+    "revised_thesis": "Held until the Bank of Japan's December 18 statement is published on boj.or.jp and opened. No outcome, rate level or market reaction is stated from forecasts or from the Dec 17 expectation of a hike. Once the statement is open, the piece is a wording comparison of that statement against the immediately preceding statement (not the January 2026 pages), quoting only short phrases with a source line, and the outcome is taken only from the BOJ text, JA original first. BZA-15 (document timeline) is folded in as a sidebar, not a separate piece. The Summary of Opinions date (Dec 28) is confirmed on the BOJ schedule page before it appears. This is the single BOJ item of the cycle. The 'which one changed today?' hook is dropped until the text shows a change. Not investment advice.",
+    "accepted_fixes": [
+      "Do not produce or publish until the December 18 statement is open on boj.or.jp; the outcome is not confirmed.",
+      "Diff against the immediately preceding statement, not January 2026.",
+      "State the outcome only from the BOJ statement; no forecasts or market-reaction claims.",
+      "Merge BZA-15 into this item as a sidebar; no separate BOJ piece and no further BOJ items this week.",
+      "Confirm the Summary of Opinions date (Dec 28) on the BOJ schedule page.",
+      "Drop the untestable hook and re-write it from the opened text.",
+      "Brief quotes only with a source line; add 'not investment advice' in JA and EN."
+    ],
+    "disputed": "None on the fixes. I keep only that the wording-comparison method is a real edge over rate-only wire copy, and it runs only if the statement is published and opened in time. A late decision-day piece is downgraded to a newsletter or web item rather than rushed."
+  },
+  {
+    "topic_id": "BZA-20261218-04",
+    "response": "revise",
+    "revised_thesis": "Replace the hook; 'record exports' is removed because it is unsupported. The piece reads the Ministry of Finance / Customs full-month November release first, and states no figure until it is read there. The headline numbers (exports +11.5%, imports +27.5%, a deficit of about 1.22 trillion yen, a seventh straight monthly deficit) come from secondary outlets only and are treated as unverified until matched. The proposed framing is that exports grew but imports grew faster, with the year-ago base given (the year-ago month was a surplus, so the import jump gets a base-effect check). Data are labelled provisional and not seasonally adjusted. The import driver and the categories are taken from the customs commodity tables, not from press attribution to energy costs. The 15.1% median forecast and October's 20.5% are dropped unless confirmed in a source. It adds the import side to the Dec 16 export item, and BZA-08 and BZA-12 stay separate follow-ups or are dropped.",
+    "accepted_fixes": [
+      "Replace the hook and remove 'record exports'.",
+      "Verify every number against the MOF/Customs November release and cite it, not StockAnalysis or Business Today.",
+      "Label data as provisional and not seasonally adjusted; give the year-ago base and check for a base effect.",
+      "Take the import driver from the customs commodity tables.",
+      "Use the full-month release, not the Dec 8 first-20-days release; drop the unconfirmed 15.1% and 20.5% figures.",
+      "State what this adds over the Dec 16 export piece (the import side) or drop it.",
+      "Keep BZA-08 and BZA-12 as clearly separate follow-ups, or drop them."
+    ],
+    "disputed": "None on the fixes. I keep only that the chart asset is a good recurring monthly format, provided the figures are matched to the customs tables before production."
+  },
+  {
+    "topic_id": "BZA-20261218-06",
+    "response": "revise",
+    "revised_thesis": "A neutral, text-based comparison of the revised Corporate Governance Code against the 2021 version, derived only from the opened FSA document and its quoted principles. The 'center of gravity moved from checking boxes to spending money well' hook and the 'built for growth investment' reading are dropped unless the revised text itself says so. The effective date, the July 2026 finalization and the public-comment count (147, currently a search snippet) are confirmed from the FSA and JPX pages before use, and are left out if they cannot be confirmed. The code text is linked, not reprinted. The piece does not recommend actions, carries 'not legal advice', and is clearly distinct from the Dec 17 cross-shareholding and price-to-book items, which it runs after and does not repeat. A web and newsletter diagram is the right format.",
+    "accepted_fixes": [
+      "Open the FSA document and quote the revised principles; derive the thesis only from the revised text and a 2021 comparison.",
+      "Confirm the effective date and the public-comment figure from the FSA and JPX pages, or omit them.",
+      "Retitle neutrally and drop the 'center of gravity' hook unless the text says it.",
+      "Add 'not legal advice' in JA and EN; no recommended actions.",
+      "Link to the code text rather than reprinting it.",
+      "State how it differs from the Dec 17 cross-shareholding and price-to-book items, and drop it if it repeats them.",
+      "Escalate for legal review given the legal-adjacent subject, as for the Dec 17 price-to-book item."
+    ],
+    "disputed": "None on the fixes. I keep only that a principle-level comparison against 2021 is real primary-source analysis with lasting reference value, provided it stays descriptive."
+  }
+]

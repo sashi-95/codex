@@ -1,0 +1,9 @@
+{{!-- Digital membership card. The member number is NOT shown: Ghost themes do not
+     expose a stable sequential number. See docs/membership/membership_card_concept.md --}}
+<figure class="member-card" aria-label="Your membership card">
+    <div class="member-card__face">
+        <p class="member-card__org">THE 33RD SOCIETY</p>
+        <p class="member-card__name">{{#if @member.name}}{{@member.name}}{{else}}Member{{/if}}</p>
+        <p class="member-card__foot"><span>MUSASHI IDE</span><span>NEW YORK</span></p>
+    </div>
+</figure>

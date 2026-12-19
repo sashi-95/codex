@@ -1,0 +1,35 @@
+{{!< default}}
+{{!-- Film page. Select "Film" as the post template. Tag the post #film; add #in-production until released.
+      The film player is the first video or embed card in the post body. --}}
+{{#post}}
+<article class="film {{post_class}}">
+    <header class="film__cover">
+        {{#if feature_image}}
+        <img class="film__cover-image" srcset="{{img_url feature_image size="l"}} 1600w, {{img_url feature_image size="xl"}} 2400w" sizes="100vw" src="{{img_url feature_image size="xl"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}">
+        {{else}}
+        <img class="film__cover-image" src="{{asset "images/placeholder-forest.svg"}}" alt="">
+        {{/if}}
+        <div class="film__cover-text">
+            <p class="eyebrow">33RD Films</p>
+            <h1 class="film__title">{{title}}</h1>
+        </div>
+    </header>
+    <dl class="film__facts">
+        <div><dt>Status</dt><dd>{{#has tag="#in-production"}}In production{{else}}Released <time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D MMMM YYYY"}}</time>{{/has}}</dd></div>
+        <div><dt>Directed by</dt><dd>Musashi Ide</dd></div>
+        <div><dt>Made in</dt><dd>New York</dd></div>
+    </dl>
+    {{#if custom_excerpt}}<p class="film__logline">{{custom_excerpt}}</p>{{/if}}
+    <div class="film__body gh-content">
+        {{content}}
+    </div>
+    {{#get "posts" include="tags" filter="tags:[{{post.tags}}]+id:-{{post.id}}+tag:-hash-film" limit="3" as |related|}}
+    {{#if related}}
+    <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title" class="section-head__title">Related essays</h2>
+        {{#foreach related}}{{> "entry" size="row"}}{{/foreach}}
+    </section>
+    {{/if}}
+    {{/get}}
+</article>
+{{/post}}

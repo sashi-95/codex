@@ -1,0 +1,12 @@
+{{!< default}}
+{{#tag}}
+<header class="archive-head">
+    <p class="eyebrow">Topic</p>
+    <h1 class="archive-head__title">{{name}}</h1>
+    {{#if description}}<p class="archive-head__desc">{{description}}</p>{{/if}}
+</header>
+{{/tag}}
+<section class="archive" aria-label="Entries">
+    {{#foreach posts}}{{> "entry" size="row"}}{{/foreach}}
+</section>
+{{pagination}}
