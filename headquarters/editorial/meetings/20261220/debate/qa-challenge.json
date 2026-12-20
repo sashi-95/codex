@@ -1,0 +1,193 @@
+[
+  {
+    "topic_id": "NYW-20261220-01",
+    "challenges": [
+      "Web search confirms the OSC release (Dec 11, 'Shock to the System'), delivery +71% electric and +77% gas for 2015-2025, and that supply rose less (about 43% electric, about 47% gas). So the delivery-driven thesis is supported, but only for a constant 600 kWh bill; the 25% average-bill rise is a different measure and the two must not be merged.",
+      "Periods differ: usage 2015-2024, delivery cost 2015-2025. A single 'using 5% less, paying 25% more' headline implies one comparable window.",
+      "Regional outlets (Fingerlakes1, News12, Spectrum) ran this Dec 11-15 and the Con Ed rate case ran Dec 14, so differentiation rests on the chart alone.",
+      "Report PDF still unread by the board; the bill-component split is unverified."
+    ],
+    "required_fixes": [
+      "Open the PDF and quote the exact 25% and 5% definitions, base years and whether bills are nominal.",
+      "Label every period on screen; state that delivery +71% is for a standard 600 kWh bill.",
+      "Attribute causes only as the report states them (aging infrastructure); no added causal claims.",
+      "Keep Con Ed out of scope, and fold NYW-02 into this piece only as a short segment."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261220-03",
+    "challenges": [
+      "Search confirms the Nov 30 OSC report: single premium $10,913 (highest), family $29,752 (second highest), growth 65% single and 54% family vs median earnings 39% and Northeast inflation 26% for 2016-2025. Core claim is supported.",
+      "Premium is the total (employer plus worker share) and is compared with median earnings of all workers; 'outrun wages' is not a like-for-like cost to the worker.",
+      "The thesis line that workers' own contributions grew about as fast is not in the release figures we have; unverified.",
+      "The paystub overlay risks implying a worker pays the full premium."
+    ],
+    "required_fixes": [
+      "Open the PDF and confirm the worker-contribution claim, or delete it from the thesis.",
+      "Show employer and worker shares separately and state that premium excludes deductibles and out-of-pocket cost.",
+      "Use a generic mock paystub with labelled illustrative numbers.",
+      "Add a not-advice line; no recommendations on plan choice."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261220-13",
+    "challenges": [
+      "Core figures (23.1% inflation 2019-2024, 23 of 62 counties down) come from a May 2026 release and were not independently re-tested here.",
+      "ACS five-year estimates carry wide margins in small counties; Tioga -6.2% and Greene +18.2% extremes may be partly noise, and a choropleth colouring counties red or green by sign implies certainty the data does not have.",
+      "Median household income hides composition change (migration, household size); 'where real incomes fell' reads as individuals getting poorer.",
+      "Borough contrasts (Brooklyn up, Manhattan down) are easy to over-interpret without cause evidence.",
+      "Affordability and real-income angle is crowded, and the Dec 17 retail real vs nominal item is thematically close."
+    ],
+    "required_fixes": [
+      "Display margins of error or shade statistically insignificant changes as neutral.",
+      "Label ACS 2019-2024 vintage and the deflator used; confirm that the 23.1% is the report's own figure.",
+      "No causal explanation for county or borough patterns beyond the report.",
+      "Keep it separate from 12/17 retail item and avoid a headline claiming people got poorer."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261220-01",
+    "challenges": [
+      "Search corroborates the core numbers: Q4 adjusted EPS $0.24 vs about $0.22, FY27 EPS guide about $2.50 vs $2.56 (some sources $2.57), Q1 guide about $0.07 vs about $0.10-0.11, dividend $0.15 to $0.20. But every source is secondary; the Carnival release was not opened.",
+      "Share reaction is not nailed down: one source reports +6.9% intraday, another +2% pre-market, and no confirmed close. The title 'Shares Up Anyway' is true directionally but the size is unverified.",
+      "The thesis 'shows what investors were actually pricing' is a causal claim. Coverage points to a Q4 beat, record deposits and the dividend raise as offsets, so the headline guidance-versus-stock framing is selective.",
+      "Overlaps BZA-02 (same company) and the Dec 19 Carnival piece that was rejected. Price series needs licensed data.",
+      "Copyright and sensitive flags are live; the board treats this as investment-adjacent."
+    ],
+    "required_fixes": [
+      "Open the Carnival press release and use its figures; show consensus as a range with named providers.",
+      "Use a dated close-to-close price move from a source we can cite; do not state why shares rose, only list company-stated items next to the move.",
+      "Merge BZA-02 as a segment rather than a separate piece.",
+      "No logos or ship footage; chart from company data or an unlicensed-free source; add a not-investment-advice line."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261220-06",
+    "challenges": [
+      "Fare and toll share 'over 50% to 34%' is a recovery-ratio claim without a defined baseline year or whether it counts operating cost only; this is not a like-for-like series.",
+      "The 38% 2027 figure rests on fare increases not yet approved; it is a projection, not a forecast of what will happen.",
+      "Ridership recovery by mode (system 74%, bus 60%) is an end-2026 expectation, not an observed figure.",
+      "Third MTA item in a week (12/13, 12/18) and a companion to NYW-05 under the same release; repetition risk.",
+      "OSC release is from Oct 22 and stale for a December current-news slot."
+    ],
+    "required_fixes": [
+      "Quote the report's definition and pre-pandemic year; if not stated, say so on screen.",
+      "Tag the 38% and the 2026 ridership as projections or expectations in a different style.",
+      "Keep this as the structural companion and do not restate the 12/18 plan vote.",
+      "No MTA logos or line colours."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261220-09",
+    "challenges": [
+      "Optional $15 paid B-roll breaches the USD 0 daily paid-spend limit; as scoped it cannot be selected without approval in headquarters/approval-queue.yaml.",
+      "Figures span different years (2000, 2002, 2024, 2025, 2026) and a boundary (below Chambers Street) the release may not define; population doubling and the finance job-share decline are juxtaposed without a causal link in the data.",
+      "Visual essay with no voiceover pairs a 9/11 anniversary report with a time-lapse: tone risk and, if real footage is used, licensing risk.",
+      "The release is from September; 'year-end reflection' is a weak news hook. Value is descriptive, with little analysis."
+    ],
+    "required_fixes": [
+      "Remove the $15 line entirely; use generated stylized skyline only, no third-party time-lapse or stock footage.",
+      "State the report's Lower Manhattan boundary and the year of each number on screen.",
+      "Do not imply the finance share decline caused the resident growth.",
+      "No 9/11 imagery; respectful on-screen wording."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261220-02",
+    "challenges": [
+      "Same unread report as NYW-01; 1.3M accounts and $1.8B are supported by News12 coverage, but 'one in eight' is a rate we or the press derive, and the News12 coverage already ran it.",
+      "Data is as of December 2025, a year old, while the title reads as current.",
+      "Terminations +86% and arrears concern potentially different populations; the porch-lights-going-dark visual dramatizes hardship, and the piece is flagged sensitive.",
+      "Splitting it from NYW-01 duplicates the release and inflates the output count."
+    ],
+    "required_fixes": [
+      "Fold into NYW-01 as a short segment, or hold until the PDF is opened and 'one in eight' wording and base are confirmed.",
+      "Label as of December 2025 on screen; mark per-customer division as our own arithmetic.",
+      "Restrained visuals, no individuals, no causal link to rates."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261220-08",
+    "challenges": [
+      "Repeats the Dec 14 TOB guide (live deals, legal flags); the only new angle is a worked document, which is not chosen. Sources are agency home pages, not statute text.",
+      "Thresholds, period (20-60 business days), mandatory-bid and two-thirds or one-third rules are stated nowhere in the proposal; any error is a legal misstatement.",
+      "Using a real company's TOB filing needs a quoting-rights check; a worked example of a live deal could look like deal commentary.",
+      "Highest model-usage estimate ($6) for an evergreen with weak differentiation."
+    ],
+    "required_fixes": [
+      "Cite the FIEA articles and e-Gov text for every number; have a qualified Japanese reviewer sign off.",
+      "Name a single completed TOB as the worked example, quote only short excerpts, and state what is new compared with Dec 14, or drop.",
+      "Not-legal-advice disclaimer in both languages."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261220-04",
+    "challenges": [
+      "Overlaps the Dec 19 Essential Plan cliff item and shares the Nov 30 OSC release with NYW-03.",
+      "The thesis says the piece explains how premiums and subsidy eligibility interact, but the release only lists figures (Bronze $4,836 to $7,320, 63% to 43% eligible); the mechanism is not in the sources.",
+      "The eligibility drop may come from Essential Plan shifts and enrollment changes, not Bronze pricing, so 'Why Your Plan Costs More' implies a causal chain unsupported by the data.",
+      "Insurance-adjacent content with a high chance of being read as advice; marketplace explainers by KFF and health outlets are abundant."
+    ],
+    "required_fixes": [
+      "Add CMS or NY State of Health primary text for the subsidy mechanics, or limit the piece to describing the numbers.",
+      "Retitle to avoid causal framing; separate lowest-cost Bronze premium from average premiums.",
+      "Not-advice disclaimer in JA and EN; explicitly distinguish from the 12/19 item or merge into NYW-03."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261220-11",
+    "challenges": [
+      "Repeats earlier free-cash-flow content (12/13 and 12/16 'Negative Free Cash Flow'); the dividend-funding hook is the only new angle.",
+      "No figures and no filers chosen; this is an outline. Sources are a glossary and a search page, not evidence.",
+      "FCF definitions vary by company; picking two filers could look like singling out a company's dividend as unsafe.",
+      "'Profit is an opinion, cash is a fact' is an overstatement; cash flow is also subject to accounting classification."
+    ],
+    "required_fixes": [
+      "Merge with the earlier FCF item or drop; if kept, choose two real filers (EDGAR and EDINET) before approval and show actual dividend coverage.",
+      "State each filer's FCF definition; neutral selection criteria.",
+      "No dividend safety verdicts or forward claims."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261220-05",
+    "challenges": [
+      "The 49% evasion rate and the $150M 'up to' lever come from an Oct 22 release; the PDF methodology was not opened, so the definition (observed vs fare-paid) and comparability with 45% are unverified.",
+      "Title 'Half the Bus Riders Don't Pay' rounds 49% up and states it as a present fact for Q2 only.",
+      "Creative concept (fixed camera on a fare box) needs real footage; MTA footage and rider faces are off-limits.",
+      "Frames riders' behaviour as a revenue lever; sensitive and legal flags, and the third MTA item this week.",
+      "The $150M lever and 2027 gap ($295M) must not be treated as interchangeable."
+    ],
+    "required_fixes": [
+      "Open the PDF and quote the methodology before drafting.",
+      "Retitle (for example 'Nearly Half'), state Q2 2026 vs Q2 2025, and mark $150M as an upper estimate.",
+      "Generated fare-box tap counter only; no rider faces or MTA footage; avoid criminalizing language.",
+      "Fold into NYW-06 as a segment if the methodology cannot be verified."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261220-07",
+    "challenges": [
+      "Search shows the premise is outdated: FedEx completed the Freight spin-off on June 1, 2026 (FDXF trades on NYSE, one FDXF share per two FDX shares, FedEx retained 19.9%). The 'announced plan' framing is wrong six months later.",
+      "Sources cited are a year-old FY26 Q2 release and a Nasdaq article; neither supports the current status.",
+      "Concept explainer is generic and well covered; the case-study value now depends on re-research.",
+      "FedEx livery, logos and aircraft imagery are off-limits; forward-looking valuation claims are speculative."
+    ],
+    "required_fixes": [
+      "Rewrite the premise around the completed spin-off using the FedEx and FedEx Freight 8-K or press release (June 1, 2026) and FDXF 10-K; add results only if documented.",
+      "Do not claim value was created or destroyed unless dated, cited price data supports it.",
+      "Use a generic cargo plane silhouette without branding; keep the Japan angle as a short sourced comparison."
+    ],
+    "verdict": "concern"
+  }
+]
