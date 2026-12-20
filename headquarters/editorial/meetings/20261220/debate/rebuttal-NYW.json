@@ -1,0 +1,113 @@
+[
+  {
+    "topic_id": "NYW-20261220-01",
+    "response": "revise",
+    "revised_thesis": "The piece rests on the State Comptroller's 11 December 2025 release (Shock to the System). It states that delivery charges for a standard 600 kWh residential bill rose 71% for electric and 77% for gas over 2015-2025, while supply charges rose less (about 43% electric, about 47% gas). The separate average-bill rise (about 25%) and the usage decline (about 5%) are shown as different measures with their own periods (usage 2015-2024, delivery 2015-2025) and are never merged into one headline. Causes are attributed only as the report states them (aging infrastructure). Con Ed rate-case material stays out of scope. NYW-02 runs only as a short segment inside this piece. The piece does not run until the report PDF is opened and the 25% and 5% definitions, base years and nominal-versus-real basis are quoted.",
+    "accepted_fixes": [
+      "Concede the PDF was not opened. Open it and quote the exact definitions of the 25% and 5% figures, their base years, and whether bills are nominal, before drafting.",
+      "Label every period on screen. State that delivery +71% electric and +77% gas applies to a standard 600 kWh bill.",
+      "Do not merge the 25% average-bill rise with the delivery-cost rise. No single 'using 5% less, paying 25% more' headline across different windows.",
+      "Attribute causes only as the report states them (aging infrastructure). Add no causal claims of our own.",
+      "Keep Con Ed out of scope. Differentiate on the chart and the delivery-versus-supply split, since regional outlets already covered the release.",
+      "Fold NYW-02 into this piece as a short segment (see NYW-02)."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-02",
+    "response": "concede",
+    "revised_thesis": "Not run as a separate piece. It becomes a short segment inside NYW-01 and only after the report PDF is opened and the 1.3M accounts, $1.8B arrears, +86% terminations and the 'one in eight' wording and base are confirmed. Everything is labelled as of December 2025. Any per-customer figure is marked as our own arithmetic. Terminations and arrears are not treated as the same population and no link to rates is drawn. Visuals are restrained, with no individuals shown.",
+    "accepted_fixes": [
+      "Concede that a separate piece duplicates the NYW-01 release, inflates the output count and repeats coverage already run by News12. Fold into NYW-01 as a short segment.",
+      "Confirm in the PDF whether 'one in eight' is the report's own wording or a press-derived rate. Drop it if it is not the report's.",
+      "Label the data as of December 2025 on screen.",
+      "Mark any per-customer division as our own arithmetic.",
+      "Do not combine terminations and arrears as one population unless the report does.",
+      "Restrained visuals. No individuals, no porch-lights-going-dark dramatization, no causal link to rates."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-03",
+    "response": "revise",
+    "revised_thesis": "The State Comptroller's 30 November 2025 report finds New York's average annual employer-sponsored premium is the highest in the nation for single coverage ($10,913) and second highest for family coverage ($29,752). From 2016 to 2025 premiums rose 65% (single) and 54% (family), against median earnings up 39% and Northeast inflation up 26%. These are total premiums (employer plus worker share), compared with the median earnings of all workers, so the piece does not claim the cost to a worker outran wages. Employer and worker shares are shown separately. Premiums exclude deductibles and out-of-pocket costs, which is stated on screen. The worker-contribution growth claim is deleted unless the PDF confirms it. The paystub overlay uses a generic mock stub with labelled illustrative numbers. The piece includes a not-advice line and no plan recommendations.",
+    "accepted_fixes": [
+      "Concede the worker-contribution claim is not in the release figures. Open the PDF and confirm it, or delete it from the thesis.",
+      "Show employer and worker shares separately. State that the premium is the total, excludes deductibles and out-of-pocket cost, and is compared with median earnings of all workers.",
+      "Avoid 'outrun wages' wording that implies a like-for-like cost to the worker. Say 'total premiums rose faster than median earnings'.",
+      "Use a generic mock paystub with labelled illustrative numbers so no one reads it as a worker paying the full premium.",
+      "Add a not-advice line in JA and EN. No recommendations on plan choice.",
+      "Keep the 2016-2025 period and the Northeast inflation base labelled on screen."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-04",
+    "response": "concede",
+    "revised_thesis": "Merged into NYW-03 as a short segment rather than run separately. The segment describes only figures in the release (lowest-cost Bronze premium rising from $4,836 to $7,320, and the share eligible for subsidy falling from 63% to 43%), keeping the lowest-cost Bronze premium separate from average premiums. It does not explain how premiums and subsidy eligibility interact and does not imply that Bronze pricing caused the eligibility drop, since Essential Plan shifts and enrollment changes may contribute. A subsidy mechanism explanation appears only if CMS or NY State of Health primary text is added. The segment is explicitly separated from the 19 December Essential Plan item and carries a not-advice disclaimer in JA and EN.",
+    "accepted_fixes": [
+      "Concede the overlap with the 19 December Essential Plan item and with NYW-03, which shares the same 30 November release. Merge into NYW-03 as a segment.",
+      "Concede the subsidy interaction mechanism is not in the release. Limit the segment to describing the numbers unless CMS or NY State of Health primary text is added.",
+      "Retitle away from 'Why Your Plan Costs More' to remove the causal framing.",
+      "Separate lowest-cost Bronze premium from average premiums on screen.",
+      "State that the eligibility drop may reflect Essential Plan shifts and enrollment changes and is not attributed to Bronze pricing.",
+      "Add a not-advice disclaimer in JA and EN and one line distinguishing this from the 19 December item."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-05",
+    "response": "revise",
+    "revised_thesis": "Retitled to a 'nearly half' framing. The piece reports the State Comptroller's October 2025 figure of 49% bus fare evasion for Q2 2026 against 45% for Q2 2025, states the report's own definition (observed versus fare-paid) once the PDF methodology is quoted, and marks the $150M as an upper estimate ('up to') of a possible revenue lever. The $150M and the 2027 gap ($295M) are kept as separate numbers. The piece uses a generated fare-box tap counter only, with no rider faces or MTA footage, and avoids criminalizing language. If the methodology cannot be verified, it folds into NYW-06 as a segment.",
+    "accepted_fixes": [
+      "Concede the PDF methodology was not opened. Open it and quote the definition, and confirm comparability with the 45% figure, before drafting.",
+      "Concede that 'Half the Bus Riders Don't Pay' rounds 49% up. Retitle (for example 'Nearly Half') and state Q2 2026 versus Q2 2025 on screen.",
+      "Mark $150M as an upper estimate and do not treat it as interchangeable with the 2027 gap of $295M.",
+      "Generated fare-box tap counter only. No rider faces, no MTA footage or logos.",
+      "Avoid criminalizing language and do not frame riders' behaviour as a revenue lever.",
+      "Fold into NYW-06 as a segment if the methodology cannot be verified. Do not restate the 12/13 and 12/18 MTA items."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-06",
+    "response": "revise",
+    "revised_thesis": "The structural companion to the MTA coverage, based on the State Comptroller's 22 October 2025 report. The piece quotes the report's definition and pre-pandemic baseline year for the fare and toll share (over 50% falling to 34%). If the report does not state them, the piece says so on screen. The 38% figure for 2027, which depends on fare increases not yet approved, and the end-2026 ridership expectations (system 74%, bus 60%) are shown in a different visual style and labelled as projections or expectations, not observed figures. The piece does not restate the 12/18 plan vote. It uses no MTA logos or line colours. The report's October date is stated on screen.",
+    "accepted_fixes": [
+      "Concede the recovery-ratio claim lacks a defined baseline. Quote the report's definition and pre-pandemic year, or state on screen that they are not given.",
+      "Tag the 38% figure and the 2026 ridership as projections or expectations, in a distinct style.",
+      "Keep as the structural companion. Do not restate the 12/18 plan vote and do not duplicate the 12/13 item.",
+      "No MTA logos or line colours.",
+      "Label the report date (22 October) on screen. Add one line on why the structure matters now, since the release is not recent."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-09",
+    "response": "revise",
+    "revised_thesis": "A visual explainer of Lower Manhattan's change since 2000, based on the State Comptroller's September report, with the report's Lower Manhattan boundary (below Chambers Street, if the release confirms it) and the year of each figure stated on screen. Resident growth and the decline in the finance job share are shown as two separate series and are not linked causally. The visuals use a generated stylized skyline only, with no third-party time-lapse, stock footage or 9/11 imagery. Wording is respectful. The optional paid B-roll is removed, so the piece stays within the USD 0 paid-spend limit.",
+    "accepted_fixes": [
+      "Concede the optional $15 paid B-roll breaches the USD 0 daily paid-spend limit. Remove the line entirely. No approval-queue request is made.",
+      "Use a generated stylized skyline only. No third-party time-lapse or stock footage.",
+      "State the report's Lower Manhattan boundary and the year of each number (2000, 2002, 2024, 2025, 2026) on screen.",
+      "Do not imply the finance job-share decline caused the resident growth.",
+      "No 9/11 imagery. Respectful on-screen wording.",
+      "Add one line on why this matters now, since the release is from September."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261220-13",
+    "response": "revise",
+    "revised_thesis": "A county map of change in real median household income from the State Comptroller's May 2026 release (inflation 23.1% over 2019-2024; 23 of 62 counties with falling real median household income). The piece traces each figure to the opened report and confirms that 23.1% is the report's own number, labels the ACS 2019-2024 five-year vintage and the deflator used, and shows margins of error, with statistically insignificant changes shaded neutral instead of red or green. The title says what the data shows (median household income by county) and does not claim people got poorer. It offers no causal explanation for county or borough patterns beyond the report. It is kept separate from the 12/17 retail real-versus-nominal item.",
+    "accepted_fixes": [
+      "Concede the core figures (23.1%, 23 of 62 counties) were not re-tested. Open the report and trace each figure to the page before drafting. Confirm 23.1% is the report's own figure.",
+      "Display margins of error. Shade statistically insignificant changes as neutral, so the extremes (Tioga -6.2%, Greene +18.2%) are not shown as certain.",
+      "Label the ACS 2019-2024 vintage and the deflator on screen.",
+      "State that median household income is affected by composition change (migration, household size) and reflects households, not individuals getting poorer.",
+      "No causal explanation for county or borough contrasts beyond the report.",
+      "Keep separate from the 12/17 retail item. Do not use a headline claiming people got poorer."
+    ],
+    "disputed": null
+  }
+]

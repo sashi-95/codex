@@ -1,0 +1,64 @@
+[
+  {
+    "topic_id": "BZA-20261220-01",
+    "response": "revise",
+    "revised_thesis": "A plain, sourced walk through Carnival's Q4 results and FY27 guidance, taken only from the Carnival press release once it is opened. Company-reported Q4 adjusted EPS, the FY27 EPS guide, the Q1 guide and the dividend change are quoted from the release, with consensus shown as a range with named providers and dates. The share move is shown only as a dated close-to-close change from a citable source; the intraday +6.9% and pre-market +2% figures from secondary sources are not used. The piece does not say why shares moved. It lists the company-stated items (Q4 result, deposits, dividend) next to the move without a causal link, and the title no longer implies that the stock rose despite guidance. BZA-02 is absorbed as one segment, so only one Carnival item runs. The chart is built from company data, with no logos or ship footage. Not investment advice, in JA and EN. If the release cannot be opened or no citable close is found, the piece is deferred.",
+    "accepted_fixes": [
+      "Open the Carnival press release and use its figures only; secondary-source numbers are not cited.",
+      "Show consensus as a range with named providers and dates.",
+      "Use a dated close-to-close price move from a citable source; drop the intraday and pre-market figures.",
+      "Do not state why shares rose; list company-stated items next to the move without causal wording.",
+      "Retitle so it does not imply stock-versus-guidance causation.",
+      "Merge BZA-02 into this piece as a segment and run one Carnival item.",
+      "State what this adds over the rejected Dec 19 Carnival piece.",
+      "No logos or ship footage; chart from company data or licence-free data.",
+      "Add a not-investment-advice line in JA and EN."
+    ],
+    "disputed": "None on the fixes. The causal thesis ('what investors were actually pricing') is withdrawn. I keep only that putting the company's own guidance figures beside a dated price move is a useful descriptive format, provided it makes no claim about cause."
+  },
+  {
+    "topic_id": "BZA-20261220-07",
+    "response": "concede",
+    "revised_thesis": "A case-study explainer of a completed spin-off: FedEx's separation of FedEx Freight, completed on June 1, 2026, with FDXF trading on the NYSE. The exchange ratio, the stake FedEx retained and the completion date are taken from the FedEx and FedEx Freight 8-K or press release of June 1, 2026 and from the FDXF 10-K, and the reference figures are checked against those filings before use. Post-spin results appear only if they are documented in a filing. The piece makes no claim that value was created or destroyed unless dated, cited price data supports it, and it makes no forward-looking valuation claim. Visuals use a generic, unbranded cargo plane silhouette, with no FedEx livery, logos or aircraft imagery. The Japan angle is kept to one short sourced comparison. The 'announced plan' framing and the year-old FY26 Q2 release and Nasdaq article are dropped as sources. If the filings cannot be opened, the piece is deferred.",
+    "accepted_fixes": [
+      "Rewrite the premise around the completed spin-off (June 1, 2026), not an announced plan.",
+      "Source the status and terms from the FedEx and FedEx Freight 8-K or press release and the FDXF 10-K; drop the FY26 Q2 release and the Nasdaq article.",
+      "Add results only if documented in a filing.",
+      "Make no value-created or value-destroyed claim unless dated, cited price data supports it; no forward valuation claims.",
+      "Use a generic cargo plane silhouette with no branding, livery or logos.",
+      "Keep the Japan angle to a short sourced comparison.",
+      "Re-check that the piece adds something beyond a generic spin-off explainer, or defer."
+    ],
+    "disputed": "None. The QA challenge is right that the premise was outdated, and the original framing is withdrawn."
+  },
+  {
+    "topic_id": "BZA-20261220-08",
+    "response": "revise",
+    "revised_thesis": "Held until a single completed Japanese tender offer is named as the worked example, and run only if it adds something over the Dec 14 TOB guide. The new angle is limited to one document, walked through with short excerpts only after a quoting-rights check. Every threshold, period and rule is cited to the FIEA article and the e-Gov statute text, not to agency home pages. That covers the tender-offer period, the mandatory-bid rule and the two-thirds and one-third rules, and nothing is stated from memory. A qualified Japanese reviewer signs off before publishing, and the piece is framed as an explainer, not commentary on a live deal. A not-legal-advice disclaimer is carried in JA and EN. If no completed example is chosen or the reviewer cannot sign off, the piece is dropped, not run generic.",
+    "accepted_fixes": [
+      "Name one completed TOB as the worked example before approval; no live deals.",
+      "Cite the FIEA articles and e-Gov text for every number and rule.",
+      "Have a qualified Japanese reviewer sign off on the legal statements.",
+      "Quote only short excerpts, after a quoting-rights check.",
+      "State in one line what is new compared with the Dec 14 TOB guide, or drop the piece.",
+      "Add a not-legal-advice disclaimer in JA and EN.",
+      "Re-check the model-usage estimate against what a document-only piece needs."
+    ],
+    "disputed": "None on the fixes. I keep only that a worked document is a real edge over a rules summary, but only if the example is chosen. Without one, the piece is dropped."
+  },
+  {
+    "topic_id": "BZA-20261220-11",
+    "response": "concede",
+    "revised_thesis": "Not run as a separate piece. The dividend-coverage angle is offered to the earlier free-cash-flow item (12/13 and 12/16) as a possible segment. It stays only if two real filers are chosen before approval (one on EDGAR, one on EDINET) by a stated neutral selection rule, with actual dividends paid set against reported operating cash flow less capex, each filer's own free-cash-flow definition stated, and the figures cited by page. It makes no dividend-safety verdict and no forward claim. 'Profit is an opinion, cash is a fact' is dropped, because cash flow is also subject to accounting classification. If the filers are not chosen, the topic is dropped.",
+    "accepted_fixes": [
+      "Merge with the earlier FCF items (12/13 and 12/16) or drop; do not run as a standalone outline.",
+      "Choose two real filers (EDGAR and EDINET) before approval, using a neutral stated rule.",
+      "Show actual dividend coverage from filings, cited by page.",
+      "State each filer's FCF definition.",
+      "No dividend-safety verdicts or forward claims.",
+      "Drop the 'profit is an opinion, cash is a fact' line.",
+      "Replace the glossary and search-page sources with filings."
+    ],
+    "disputed": "None. The QA challenge is right that this is an outline that repeats earlier content."
+  }
+]
