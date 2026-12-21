@@ -1,0 +1,80 @@
+[
+  {
+    "topic_id": "NYW-20261221-01",
+    "response": "concede",
+    "revised_thesis": "Dropped as a separate production. It uses the same 11 December 2025 State Comptroller utility release as NYW-20261220-01 (selected, T-20261220-001), so a second day on the same report is repetition. The arrears-stock angle (accounts behind, terminations) becomes at most a short segment inside NYW-20261220-01, and only after the report PDF is opened and the 'one in eight' wording, the 1.3M accounts and the 86% termination base are confirmed. Everything is labelled as a December 2025 snapshot.",
+    "accepted_fixes": [
+      "Concede this is a repeat of the same release. Do not allocate a second production slot. Drop as a standalone item.",
+      "Fold the arrears angle into NYW-20261220-01 as a short segment only if the PDF supports it.",
+      "Open the report PDF. Confirm whether 'one in eight' is the report's wording or our rounding, and confirm that arrears and terminations share the same population and base. Drop 'one in eight' if it is ours.",
+      "Label the December 2025 snapshot on screen. No causal claims beyond the report. Mark any per-customer arithmetic as ours.",
+      "Generic building only. No real addresses, no utility logos, nothing that implies specific households."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261221-02",
+    "response": "concede",
+    "revised_thesis": "Not produced as an independent piece. The hook 'the wires cost more than the power' is withdrawn because the release gives no supply versus delivery split of the bill, and delivery growth over time is not the same as delivery being the larger share. If anything runs, it is a short segment inside NYW-20261220-01 titled to what the data states: delivery charges rose 71% (electric) and 77% (gas) over 2015-2025 for a standard 600 kWh bill. A bill-component split appears only if a PSC or utility tariff document is sourced.",
+    "accepted_fixes": [
+      "Concede the headline asserts a ranking of bill components that the source does not support. Retire the title.",
+      "Retitle to what the data states (delivery charges rose 71% electric and 77% gas over the period) or source a bill-component split from a PSC or utility tariff document.",
+      "Use an explicitly non-proportional diagram. No bar sizes that imply shares, and no percentages that are not in the source.",
+      "Merge into NYW-20261220-01 as a segment. It is not treated as independent.",
+      "No utility logos."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261221-05",
+    "response": "concede",
+    "revised_thesis": "Dropped. It is the same Nov 30 State Comptroller health-premium release and the same 65% versus 39% four-line chart as the selected NYW-20261220-03, so it adds nothing unless that piece is cancelled. Any improvement (first-frame labels 'cumulative 2016-2025' and 'total premium versus median earnings', verified national comparisons) goes into NYW-20261220-03 rather than a second slot. Open-enrollment timing is too weak a justification for a repeat data-chart asset.",
+    "accepted_fixes": [
+      "Concede this is a straight duplicate. Do not allocate a second production slot to the same release. Merge into NYW-20261220-03 or drop.",
+      "In NYW-20261220-03, state 'cumulative 2016-2025' and 'total premium versus median earnings' in the first frame, since 65% is cumulative over nine years and not annual.",
+      "Verify the national comparison figures and series definitions from the PDF. Remove any that cannot be confirmed.",
+      "Add a not-health-or-insurance-advice line in JA and EN."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261221-06",
+    "response": "concede",
+    "revised_thesis": "Dropped as a separate piece. It reuses the Nov 30 health-premium release behind NYW-20261220-03 and overlaps the marketplace topic NYW-20261220-04 and the 19 December Essential Plan item. Only one health-premium production runs this week. The '51% more expensive' hook is withdrawn because it has no source in the thesis or sources. Marketplace figures, if used in the NYW-20261220-03 segment, are credited to KFF as reported by the Comptroller, and subsidy mechanics come only from CMS or NY State of Health text.",
+    "accepted_fixes": [
+      "Concede the repeat. One health-premium production only this week, so this is folded into NYW-20261220-03 or dropped.",
+      "Drop the '51% more expensive' hook. Reinstate it only if sourced to the release or KFF with the exact base and years.",
+      "Cite KFF as the origin of marketplace numbers. Subsidy mechanics only from CMS or NY State of Health primary text.",
+      "Differentiate from the 12/19 Essential Plan item and the 12/20 pieces, or merge.",
+      "Add a not-advice note in JA and EN. Keep the JA expat framing to descriptive facts, not plan guidance."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261221-09",
+    "response": "concede",
+    "revised_thesis": "Dropped. It repeats the 49% fare evasion and up-to-$150M figures from NYW-20261220-05, which came from the same Oct 22 State Comptroller release and was escalated and not produced. A second submission does not resolve the earlier concerns. HOLD: the material may be reconsidered only as a segment of a future MTA fare-box piece (NYW-20261220-06), after the methodology is quoted and the founder decides on sensitivity.",
+    "accepted_fixes": [
+      "Concede this is a pure repeat of an escalated, unproduced topic. Do not run as a separate item.",
+      "If it is ever folded in, quote the Comptroller's definition and method, and confirm that 45% to 49% is comparable across years.",
+      "Present $150M as 'up to' and as an estimate, never as lost revenue. Keep it separate from the 2027 gap.",
+      "Neutral language that does not accuse riders. No rider imagery, no MTA logos.",
+      "Founder decision on sensitivity before any use."
+    ],
+    "disputed": null
+  },
+  {
+    "topic_id": "NYW-20261221-15",
+    "response": "revise",
+    "revised_thesis": "Not a second slot. This is a re-proposal of yesterday's escalated NYW-20261220-09 (Lower Manhattan since 2000, Sept State Comptroller release) and is treated as the same item, superseding or merging with it so that only one Lower Manhattan production exists. HOLD until the founder decides on 9/11 anniversary framing and the report PDF is opened. If cleared, the piece states the Lower Manhattan boundary and the year of every data point on screen, shows resident growth and the finance job share as two separate series with no causal link, and quotes the income threshold exactly as in the source. Stylized generated skyline only, with no attack or memorial imagery.",
+    "accepted_fixes": [
+      "Concede this is the same item as NYW-20261220-09 and not a new topic. Merge with or supersede it, and also NYW-16 if it covers the same release, so only one Lower Manhattan production exists.",
+      "Hold for a founder decision on anniversary framing. 'No footage' alone is not a sufficient mitigation. No attack or memorial imagery.",
+      "State the Lower Manhattan boundary and the year of each data point (2000, 2002, 2024, 2025, 2026) on screen.",
+      "Open the report PDF for rents, units and the income floor. Quote the income threshold exactly as in the source. Until then, nothing is quoted beyond what the press release says.",
+      "Drop any causal link between the finance share decline and residential growth.",
+      "Keep the USD 0 paid-spend limit. No paid B-roll."
+    ],
+    "disputed": "The topic is not dropped outright, because the Lower Manhattan story is still worth one production once the founder decision and PDF check are done. That production is yesterday's item, not a new slot."
+  }
+]

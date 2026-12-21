@@ -1,0 +1,89 @@
+[
+  {
+    "topic_id": "BZA-20261221-01",
+    "response": "revise",
+    "revised_thesis": "A plain, sourced walk through Micron's fiscal Q1 2027 results taken only from the Micron release and prepared remarks on investors.micron.com: revenue $63.61B (+17% q/q, +366% y/y), GAAP gross margin 86.7% (non-GAAP 87.0%, with the measure shown labelled), the Q2 guide of $68.0B +/- $1.5B, and EPS and buyback as stated in the release. Each figure is logged in the claim ledger. Every price move carries a timestamp and session label (regular vs after-hours), and is re-checked at publish time against the confirmed close. The piece does not say why shares moved; 'priced in' is withdrawn, and the title no longer says shares 'fell anyway'. It sets company-stated figures beside a dated price move and says only what the data shows, with 'data suggests' wording where evidence is partial. A short cross-reference to the 12/14 and 12/15 Micron pieces makes clear that only the FQ1 print and the reaction are new. Not investment advice in JA and EN, with no Micron logos or fab footage. If the release figures cannot be re-quoted from the release or no confirmed close is available, the piece is deferred.",
+    "accepted_fixes": [
+      "Quote revenue, margin, guide, EPS and buyback only from the Micron release and prepared remarks; log each in the claim ledger; do not use snippets.",
+      "Label every price move with timestamp and session (regular vs after-hours); re-check at publish time and use the confirmed close.",
+      "Drop 'priced in' and the 'Shares That Fell Anyway' title; state no cause for the share move; use 'data suggests' wording.",
+      "Do not use the outlet attribution of the reaction to Bloomberg's view as our evidence.",
+      "Cross-reference the 12/14 and 12/15 Micron pieces and add only new material; correct the 'no earlier meeting' claim.",
+      "Use licensed or citable price data only; do not mix a regular-session gain with after-hours moves in one headline.",
+      "Add a not-investment-advice note in JA and EN; no Micron logos or fab footage."
+    ],
+    "disputed": "None on the fixes. The causal 'priced in' thesis is withdrawn. I keep only that setting the company's own figures beside a dated, session-labelled price move is a useful descriptive format, and that the FQ1 print is new relative to 12/14-12/15."
+  },
+  {
+    "topic_id": "BZA-20261221-02",
+    "response": "revise",
+    "revised_thesis": "An evergreen explainer on how memory-chip margin cycles have worked, anchored on Micron's reported margin and run only after or as a segment of BZA-01. The anchor is stated with its measure: GAAP gross margin 86.7% (non-GAAP 87.0%), cited to the Micron release and not to a crypto-site snippet. Historical margin and capex cycle data come from 10-K filings and investor-relations pages (Micron, SK hynix, Samsung), by year and by page, or the comparison is dropped. The piece is framed as 'how cycles have worked'. Any forward view is labelled speculation, and 'why it never lasts' is withdrawn as a prediction. If the historical series cannot be pulled from filings, the piece is merged into BZA-01 as a short segment or deferred.",
+    "accepted_fixes": [
+      "Cite GAAP 86.7% and non-GAAP 87.0% from the Micron release and state which measure is shown.",
+      "Source historical memory-margin and capex cycle data from 10-K filings and IR pages (Micron, SK hynix, Samsung) or drop the comparison.",
+      "Reframe from 'why it never lasts' to 'how cycles have worked'; mark any forward view as speculation.",
+      "Sequence after BZA-01 or merge as a segment so the same anchor is not run twice on one day.",
+      "Do not run until the historical series has actually been pulled."
+    ],
+    "disputed": "None on the fixes. I keep only that a historical-cycle explainer has evergreen value beyond the single print, and only if the filing-based series exists. If it does not, the piece folds into BZA-01."
+  },
+  {
+    "topic_id": "BZA-20261221-03",
+    "response": "revise",
+    "revised_thesis": "A milestone-timeline explainer of the NSK and NTN integration, led from the NSK/NTN Japanese timely disclosure (適時開示) of Nov 20, 2026. Date, ratio (NSK 1 : NTN 0.353), joint holding company name 'NTN Nihon Seiko', target establishment Oct 1, 2027 (delisting Sept 29, 2027), shareholder meetings around June 25, 2027, synergy of 50-60 billion yen operating profit and production integration targeted for April 2032 are all cited from that release. Antitrust and other approvals are marked as pending, and wording says 'agreed to integrate', not 'integrated'. The 'third and fourth largest' claim stays only if a named ranking with year and metric is found, otherwise it is removed from the title. The 'Sign the Deal' title is dropped. This is the lead item, with BZA-04 folded in. No logos or product photography.",
+    "accepted_fixes": [
+      "Use the NSK/NTN JA timely disclosure as the primary source and cite date, ratio, delisting date and synergy numbers from it.",
+      "Source the 'third/fourth largest' claim to a named ranking with year and metric, or remove it from the title.",
+      "Retitle away from 'Sign the Deal' to the milestone timeline; mark approvals as pending and do not imply completion.",
+      "Make BZA-03 the lead item and fold BZA-04 into it; keep JA primary sourcing.",
+      "Acknowledge the Nov 20 signing date on screen so the item is not presented as same-day news.",
+      "No logos or product photography."
+    ],
+    "disputed": "None. QA passed this item and the fixes are right. I note only that the month-old signing is acceptable because the timeline and pending approvals are the value, and I keep it as the lead on that basis."
+  },
+  {
+    "topic_id": "BZA-20261221-05",
+    "response": "revise",
+    "revised_thesis": "A sourced explainer of the First Majestic and Endeavour Silver all-share deal announced on Wednesday, Dec 16, 2026. The company-stated figures are shown separately and attributed to the companies: a 32% premium on closing prices and 39% on the 20-day VWAP, exchange ratio 0.752 First Majestic share plus C$0.0001 per Endeavour share, about US$2.6B, from the 6-K Exhibit 99.1 and the release. Because the ratio is fixed, the offer value floats with First Majestic's share price. If a market-reaction figure is used, it is our own recomputation from timestamped single-basis prices (same exchange, same currency) with the method disclosed and labelled as ours. The Northern Miner's 14.5% is shown only as a separate, attributed figure on a different basis (Toronto closes, C$), not as a comparison with the companies' 32%. 'Tuesday to Wednesday' and 'roughly half' are removed. No claim is made that the drop shows the deal was poorly received. No investment advice, silver-price call, logos or mine footage. If a single-basis recomputation cannot be done, the piece reports the company-stated premiums only.",
+    "accepted_fixes": [
+      "Show company-stated 32% (closing) and 39% (20-day VWAP) separately and attributed to the 6-K and release.",
+      "Recompute any premium from timestamped single-basis prices (same exchange and currency), disclose the method and label it as ours.",
+      "Fix day and date labels to Wednesday, Dec 16 against the 6-K and release timestamps; remove 'Tuesday to Wednesday'.",
+      "Remove 'roughly half' unless our recomputation shows it.",
+      "Present the Northern Miner 14.5% only as an attributed figure on a different basis; do not compare it with 32% as if it were like for like.",
+      "State that the fixed exchange ratio means offer value floats with First Majestic's price.",
+      "Do not attribute the post-announcement share move to the deal being poorly received.",
+      "Attribute all statements about the live takeover exactly; no investment advice or silver-price call; no logos or mine footage."
+    ],
+    "disputed": "None on the fixes. The 'Tuesday to Wednesday' hook and the 'roughly half' framing are withdrawn. I keep only that the gap between the stated premium and the market-implied value of a fixed-ratio share deal is a real teaching point, provided it is computed on one basis and labelled ours."
+  },
+  {
+    "topic_id": "BZA-20261221-06",
+    "response": "revise",
+    "revised_thesis": "A neutral explainer of Japan's defence-spending plan, held until the Japanese primary document (Cabinet or MOD defence buildup plan, 防衛力整備計画) is obtained and the total and its definition are quoted from it. The 66.3 trillion yen figure for FY2027-2031 against 43 trillion yen under the current plan is used only as reported, attributed to the primary document if it confirms it and otherwise labelled as wire-reported and unconfirmed by us. Foreign reprints (CGTN, Korea Times, Nation Thailand and similar) are not cited as primary. The different totals in circulation (66.3T core, about 90T broader security-related, about 70T from one outlet) are shown with their definitions on screen. The FY2031 run-rate figure is dropped unless confirmed. 'Nobody got what they asked for' and the funding-split narrative are removed unless an attributed source supports them. No contractor winners, supplier share-price guesses or investment framing. Neutral political tone, and BZA-07 is merged into this item. A founder decision on sensitivity is requested. If the primary document cannot be found, the item is deferred.",
+    "accepted_fixes": [
+      "Obtain the Cabinet or MOD Japanese primary document and quote the total and its definition from it; do not cite foreign reprints as primary.",
+      "State the definitions of 66.3T and about 90T on screen, and note the other totals in circulation.",
+      "Drop the FY2031 run-rate (13.5T vs 20T) unless confirmed.",
+      "Remove 'nobody got what they asked for' and the unsourced 'reported' corporate-tax funding narrative unless an attributed source supports them.",
+      "No contractor winner guesses, supplier share-price claims or investment framing.",
+      "Keep a neutral political tone and request a founder decision on sensitivity.",
+      "Merge BZA-07 into this item so the same story does not run twice.",
+      "If the primary document is not found, defer rather than publish on wire figures alone."
+    ],
+    "disputed": "None on the fixes. QA is right that the headline number rests on wire reprints and that the definitions differ. I keep only that the plan is a significant story for JA readers, but it runs only once the primary document is checked."
+  },
+  {
+    "topic_id": "BZA-20261221-08",
+    "response": "revise",
+    "revised_thesis": "A sourced explainer of the Ministry of Finance's FY2027 debt-service request, clearly labelled 'request, August 2026, not final'. The figure of 36.6386 trillion yen (+5.36 trillion yen), principal 20.00T and interest 16.59T, and the assumed rate of 3.8% against 3.0% for FY2026, are cited to the MOF request page and its breakdown, not to Anadolu. The 3.8% assumed-rate source and any 2.7% market-rate context appear only if sourced. The piece waits for the Cabinet draft budget, or adds it, so that request versus draft is the real comparison. The title 'before the Cabinet signs the budget' stays only if the draft timing is verified. It does not reuse BZA-13's rate-sensitivity example. If the draft is not out by the production date, the piece is held.",
+    "accepted_fixes": [
+      "Cite the MOF FY2027 request page and its breakdown (principal 20.00T, interest 16.59T) as primary; drop Anadolu.",
+      "Label it on screen as 'request, Aug 2026, not final'.",
+      "Wait for or add the Cabinet draft budget before publication, and verify the draft timing before keeping the 'before the Cabinet signs' title.",
+      "State the 3.8% assumed-rate source and the 2.7% market-rate context only if sourced.",
+      "Do not duplicate BZA-13's rate-sensitivity example."
+    ],
+    "disputed": "None. QA passed the figure and the fixes are right. I note only that a request-versus-draft piece is stronger than a request-only piece, and I will hold publication for the draft rather than run a four-month-old number as news."
+  }
+]
