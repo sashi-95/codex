@@ -1,0 +1,550 @@
+[
+  {
+    "topic_id": "NYW-20261221-01",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "current_news",
+    "working_title": "1.3 Million Accounts Behind: The Winter Utility Arrears Problem",
+    "thesis": "The State Comptroller's December 11 investigation finds 1.3 million residential customers more than 60 days behind on energy bills, owing an estimated $1.8 billion, and account terminations up 86% in 2025. Affordability, not usage, is the story.",
+    "target_audience": "NY residents, policy and utility-sector professionals, JA readers following US energy costs",
+    "why_now": "Report released December 11, 2026 at the start of the heating season; arrears figures are as of December 2025.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, New Yorkers' Utility Bills Are Growing Despite Using Less Energy (Dec 11, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-new-yorkers-utility-bills-are-growing-despite-using-less-energy",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Convert the report's arrears total into per-customer scale using only the report's own figures (1.3 million customers, $1.8 billion, about one in eight customers), and separate the three claims: arrears stock (Dec 2025), termination growth (2025 vs prior year), and usage-versus-bill divergence (2015-2024). Flag that the data is a December 2025 snapshot.",
+    "hook": "Use 5% less electricity, pay 25% more.",
+    "cinematic_concept": "Dark apartment-window grid at dusk where one in eight windows is dimmed; on-screen page excerpt of the report with figures highlighted. Original AI-free motion graphics built from open-source tooling.",
+    "ja_potential": "medium",
+    "en_potential": "high",
+    "platforms": ["x-text", "youtube-shorts", "linkedin", "newsletter", "web"],
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": "Text and local chart rendering only."
+    },
+    "monetization": "Newsletter sponsorship inventory; utility and energy-policy B2B audience on LinkedIn.",
+    "risks": [
+      "Arrears figure is an estimate as of December 2025, not current",
+      "Avoid implying causation beyond what the report states"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-02",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "Why the Wires Cost More Than the Power: Anatomy of a New York Utility Bill",
+    "thesis": "Per the Comptroller, delivery costs grew 71% for electricity and 77% for natural gas from 2015 to 2025 and are the largest, fastest-growing part of bills. An evergreen explainer on supply versus delivery versus taxes and surcharges.",
+    "target_audience": "General NY readers, students, policy staff, EN and JA explainer audiences",
+    "why_now": "Heating season plus the December 11 report puts rate-setting (PSC) recommendations in the news; the explainer stays useful after the news cycle.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, New Yorkers' Utility Bills Are Growing Despite Using Less Energy (Dec 11, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-new-yorkers-utility-bills-are-growing-despite-using-less-energy",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Build a bill-anatomy diagram: supply, delivery, taxes, surcharges, and map the report's three recommendations (PSC transparency, comprehensive energy budget, faster infrastructure) to each layer. Residential electricity prices rose 50% from 2020 to 2025 (6th highest increase nationally). No dollar bill example is invented; use a labeled schematic.",
+    "hook": "The cheapest part of your bill is the electricity itself.",
+    "cinematic_concept": "Macro shot style schematic of a meter peeling into layers; each layer labeled with the report's percentage. Entirely motion graphics.",
+    "ja_potential": "high",
+    "en_potential": "high",
+    "platforms": ["youtube-long", "x-text", "linkedin", "web", "zendesk-community"],
+    "est_cost_usd": {
+      "model_usage": 3.0,
+      "paid_generation": 0,
+      "notes": "Local rendering."
+    },
+    "monetization": "Evergreen search traffic; newsletter lead magnet.",
+    "risks": [
+      "Do not state a bill breakdown percentage unless found in the full report",
+      "Data-center growth is named only as a contributing factor by the report"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-03",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "current_news",
+    "working_title": "23 of 100 Shelters: The State Audit of Homeless-Shelter Safety",
+    "thesis": "A State Comptroller audit of OTDA oversight, released December 2, visited 100 of 577 shelters and found 23 with missing or disabled smoke or carbon monoxide detectors. OTDA generally disagreed with the findings.",
+    "target_audience": "NY policy audience, housing and social-services professionals, civic readers",
+    "why_now": "Winter season; audit released December 2, 2026 and not yet covered in recent meetings.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Stronger Oversight Needed to Address Safety Problems in Shelters (Dec 2, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-stronger-oversight-needed-address-safety-problems-shelters",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Lay out what the audit tested (unannounced visits Aug 2025 - Mar 2026; 577 active shelters, 323 in NYC as of June 2025), what it found, and where OTDA disagreed. Distinguish audited sample (100) from the 577 total; do not extrapolate rates to all shelters.",
+    "hook": "Auditors showed up unannounced at 100 shelters. Here is what they found.",
+    "cinematic_concept": "Restrained checklist-style film: a clipboard sweep through a generic corridor illustrated with typography and abstract floor plans; no real shelter footage or identifiable residents.",
+    "ja_potential": "low",
+    "en_potential": "high",
+    "platforms": ["x-text", "linkedin", "newsletter", "web"],
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": "Text and charts."
+    },
+    "monetization": "Newsletter; credibility asset for public-sector B2B contacts.",
+    "risks": [
+      "Sensitive subject: vulnerable populations; no identifiable imagery of shelters or residents",
+      "Sample is 100 of 577; avoid generalizing",
+      "OTDA disagreement must be stated"
+    ],
+    "sensitive": true
+  },
+  {
+    "topic_id": "NYW-20261221-04",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "data_journalism",
+    "working_title": "The Defect Tally: Six Categories From a 100-Shelter Inspection Sample",
+    "thesis": "Tabulate the audit's own counts: 23 missing or disabled detectors, 24 with uncovered outlets or exposed wiring, 42 with leaks or deterioration (26 in NYC), 22 with mold (15 in NYC), 25 with insects (23 in NYC), 15 with rodents (12 in NYC).",
+    "target_audience": "Data-journalism readers, public-administration followers, newsletter subscribers",
+    "why_now": "Follows the December 2 audit; gives a second, data-first angle with NYC versus rest-of-state splits.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Stronger Oversight Needed to Address Safety Problems in Shelters (Dec 2, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/12/dinapoli-stronger-oversight-needed-address-safety-problems-shelters",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Small-multiples chart of each defect category, counts out of 100 sampled, with NYC share where the audit gives it. Add a clear note that categories overlap and that the sample is not random unless the full audit says so (to be checked against the audit PDF).",
+    "hook": "Of 100 shelters checked, 42 had leaks or broken pipes.",
+    "cinematic_concept": "Single-frame information graphic, then a slow reveal of 100 dots changing color category by category.",
+    "ja_potential": "low",
+    "en_potential": "medium",
+    "platforms": ["instagram", "x-text", "web"],
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "Chart only."
+    },
+    "monetization": "Carousel asset for reach; reusable chart template.",
+    "risks": [
+      "Sensitive subject",
+      "Overlap between categories; sample method unverified",
+      "Do not publish alongside the narrative proposal on the same day"
+    ],
+    "sensitive": true
+  },
+  {
+    "topic_id": "NYW-20261221-05",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "data_journalism",
+    "working_title": "Premiums 65%, Pay 39%: The Widening Gap in New York Health Coverage",
+    "thesis": "From 2016 to 2025 New York single-coverage premiums rose 65% and family premiums 54%, versus median earnings up 39% and Northeast inflation up 26%, per the Comptroller's November 30 report.",
+    "target_audience": "Employers, HR and benefits professionals, NY workers, LinkedIn business audience",
+    "why_now": "Open-enrollment season; report released November 30, 2026.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, New Yorkers' Health Insurance Premium Increases Outpace Wages and Inflation (Nov 30, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-new-yorkers-health-insurance-premium-increases-outpace-wages-and-inflation",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Index-line chart (2016 = 100) of the four cited growth rates, plus 2025 employer premium levels ($10,913 single, $29,752 family vs national $9,025 and $26,281). State clearly that the 65% and 54% are cumulative growth over nine years, not annual.",
+    "hook": "Premiums up 65%. Median earnings up 39%.",
+    "cinematic_concept": "Four rising lines on a dark grid, one line pulling away; minimal typographic treatment.",
+    "ja_potential": "medium",
+    "en_potential": "high",
+    "platforms": ["linkedin", "x-text", "newsletter", "youtube-shorts"],
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "Chart generation."
+    },
+    "monetization": "LinkedIn authority; HR-tech sponsor fit.",
+    "risks": [
+      "Cumulative versus annual wording",
+      "Avoid health-advice framing"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-06",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "Who Pays Your Premium: Employer, Worker and the Marketplace in New York",
+    "thesis": "Explain the two New York coverage worlds using the report: employer plans (workers paid $2,231 single and $7,075 family in 2025) and the marketplace (Bronze average $7,320 in 2026; enrollment down 5% to 210,704; share eligible for assistance down from 63% to 43%).",
+    "target_audience": "General readers, benefits newcomers, EN and JA expats in New York",
+    "why_now": "Marketplace and Essential Plan changes (enrollment down nearly 259,000 Jan 2025 - Oct 2026) are affecting coverage this winter.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, New Yorkers' Health Insurance Premium Increases Outpace Wages and Inflation (Nov 30, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-new-yorkers-health-insurance-premium-increases-outpace-wages-and-inflation",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Two-lane diagram: employer lane versus marketplace lane, labeling each figure and its year. Avoid duplicating the Essential Plan cliff topic from December 19; only cite enrollment decline as context.",
+    "hook": "Two systems, one state, and the cheaper plan got 51% more expensive.",
+    "cinematic_concept": "Split-screen diagram animation: two lanes, premium bars growing; calm narration script, no stock footage.",
+    "ja_potential": "high",
+    "en_potential": "high",
+    "platforms": ["youtube-long", "newsletter", "web", "zendesk-community"],
+    "est_cost_usd": {
+      "model_usage": 3.0,
+      "paid_generation": 0,
+      "notes": "Local rendering."
+    },
+    "monetization": "Evergreen explainer; JA expat audience cross-sell.",
+    "risks": [
+      "Not insurance advice",
+      "Marketplace premium figures come via KFF data cited by OSC; cite as such"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-07",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "The Cost of Doing Business in New York City: A Comptroller Scorecard",
+    "thesis": "The August 6 Comptroller report finds average private-sector pay of $129,030 in 2025, Manhattan office rents the nation's highest but growing modestly, and the nation's highest nominal combined corporate tax rate, while electricity and health insurance rose faster than national trends.",
+    "target_audience": "Founders, site-selection and corporate-finance readers, LinkedIn audience, BIZ ATLAS cross-over",
+    "why_now": "Year-end relocation and budget planning; useful baseline when discussing wealth and business migration claims.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli Report Shows How NYC's Business Costs Compare to Other Major Metropolitan Areas (Aug 6, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/08/dinapoli-report-shows-how-nycs-business-costs-compare-other-major-metropolitan-areas",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Two-column scorecard: costs growing slower than comparison metros versus costs growing faster. The press page does not name comparison metros; production must pull the full report to list them before publishing any rankings.",
+    "hook": "New York has the highest office rents and slower rent growth. Both are true.",
+    "cinematic_concept": "Ledger-style scorecard with two columns sliding in; restrained palette.",
+    "ja_potential": "high",
+    "en_potential": "high",
+    "platforms": ["linkedin", "youtube-long", "newsletter", "web"],
+    "est_cost_usd": {
+      "model_usage": 3.0,
+      "paid_generation": 0,
+      "notes": "Requires reading the full report; text and charts only."
+    },
+    "monetization": "B2B authority; sponsor-friendly topic.",
+    "risks": [
+      "Comparison set unverified from the press page",
+      "Report is from August; frame as baseline, not news"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-08",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "Energy Is the Cost That Moved: Commercial Electricity and Gas in the NYC Business Case",
+    "thesis": "In the Comptroller's business-cost report, commercial electricity rates exceed national averages and rose faster, and some business natural gas customers saw costs more than double since 2017. Pair with the December utility findings on delivery charges.",
+    "target_audience": "Small-business owners, restaurateurs, commercial real estate readers",
+    "why_now": "Winter energy bills combined with the December 11 utility report on delivery-cost growth.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli Report Shows How NYC's Business Costs Compare to Other Major Metropolitan Areas (Aug 6, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/08/dinapoli-report-shows-how-nycs-business-costs-compare-other-major-metropolitan-areas",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Narrow the broad scorecard to energy only. Cite the report's wording on commercial electricity and gas without adding unsourced dollar figures; add the residential delivery growth (71% electricity, 77% gas, 2015-2025) from the December release as a cross-reference, clearly labeled residential.",
+    "hook": "Some businesses saw natural gas costs more than double since 2017.",
+    "cinematic_concept": "Kitchen-pass visual metaphor in typography only: a meter dial sweeping past marked years.",
+    "ja_potential": "medium",
+    "en_potential": "medium",
+    "platforms": ["linkedin", "x-text", "web"],
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": "Text and one chart."
+    },
+    "monetization": "SMB newsletter segment.",
+    "risks": [
+      "Do not blend residential and commercial figures",
+      "Use of December release makes this adjacent to proposal 02; schedule on different days"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-09",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "current_news",
+    "working_title": "49% of Bus Riders Did Not Pay: The MTA's Fare-Evasion Number",
+    "thesis": "The Comptroller's October 22 MTA review says 49% of bus riders did not pay in Q2 2026, up from 45% a year earlier, and estimates a 10-point drop could have produced up to $150 million in extra bus fare revenue.",
+    "target_audience": "Transit-policy readers, NYC commuters, public-finance audience",
+    "why_now": "MTA's financial plan and fare-hike assumptions were in the news December 18; this isolates the revenue leakage question with a primary source.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, MTA Financial Outlook Stable in Short Run but Gaps Loom as Costs Rise (Oct 22, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-mta-financial-outlook-stable-short-run-gaps-loom-costs-rise",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Place the 49% in context with the report's budget gaps ($295M in 2027 rising to $897M in 2030) and the estimated $150M; note these are Comptroller estimates, not MTA audited revenue. Do not repeat the December 18 MTA vote coverage.",
+    "hook": "Almost half of bus riders did not pay.",
+    "cinematic_concept": "Bus-interior abstraction: a row of seats where each half-lit seat is a rider who paid; typographic overlay of the report line.",
+    "ja_potential": "medium",
+    "en_potential": "high",
+    "platforms": ["x-video", "youtube-shorts", "tiktok", "newsletter"],
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "Short-form graphics."
+    },
+    "monetization": "Reach driver for new audiences.",
+    "risks": [
+      "Politically charged; present estimate methodology neutrally",
+      "Estimate versus measured revenue"
+    ],
+    "sensitive": true
+  },
+  {
+    "topic_id": "NYW-20261221-10",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "data_journalism",
+    "working_title": "The Recovery Ladder: Subway 78%, Bus 60%, LIRR 97% of 2019",
+    "thesis": "The Comptroller projects 2026 year-end ridership at 74% of 2019 systemwide, subway 78%, buses 60%, LIRR 97% and Metro-North 87%. The recovery is a ladder, not a single number.",
+    "target_audience": "Transit and real-estate readers, data-viz audience",
+    "why_now": "Year-end ridership tallies; pairs with the December MTA budget debate without repeating it.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, MTA Financial Outlook Stable in Short Run but Gaps Loom as Costs Rise (Oct 22, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-mta-financial-outlook-stable-short-run-gaps-loom-costs-rise",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Horizontal ladder chart of five modes against a 100% line. Label as Comptroller projections, not actuals; check MTA public ridership data before publishing to compare projections with year-to-date actuals.",
+    "hook": "Commuter rail is back to 97%. Buses are stuck at 60%.",
+    "cinematic_concept": "Rungs of a ladder lit one by one over a map-line schematic; no logos.",
+    "ja_potential": "medium",
+    "en_potential": "medium",
+    "platforms": ["instagram", "x-text", "web"],
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "Chart only."
+    },
+    "monetization": "Shareable chart asset.",
+    "risks": [
+      "Projections, not actuals",
+      "Two proposals from one release; stagger publication"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-11",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "A Queens Neighborhood That Out-Grew the City: Richmond Hill and Ozone Park",
+    "thesis": "The Comptroller's October 23 neighborhood report finds private wages in Richmond Hill and Ozone Park up 57.1% (from $1.7B to $2.6B), firms up 16.2% versus 14.2% citywide, and child poverty down from 21.7% to 12.6%.",
+    "target_audience": "Queens readers, real-estate and local-economy followers, JA readers curious about non-Manhattan New York",
+    "why_now": "Offers a non-Manhattan angle in a news cycle dominated by Wall Street and the budget; JFK redevelopment and Resorts World expansion are named as projected investments.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Economic Report Shows Signs of Strength in Richmond Hill and Ozone Park (Oct 23, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-economic-report-shows-signs-strength-richmond-hill-and-ozone-park-area-southeast-queens",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Compare neighborhood to citywide using the report: median household income $88,967 vs $81,228 citywide (2024); 58% owner-occupied vs 44.4% across Queens. Note the 2014-2024 window and that health care drove job growth. No dollar amounts exist for JFK or Resorts World in the source.",
+    "hook": "Child poverty fell from 21.7% to 12.6% in a decade.",
+    "cinematic_concept": "Street-level typographic walk: elevated-line silhouette and neighborhood name cards over data panels; original illustration only.",
+    "ja_potential": "medium",
+    "en_potential": "medium",
+    "platforms": ["youtube-long", "instagram", "web"],
+    "est_cost_usd": {
+      "model_usage": 3.0,
+      "paid_generation": 0,
+      "notes": "Local rendering."
+    },
+    "monetization": "Local audience growth; evergreen neighborhood series anchor.",
+    "risks": [
+      "Avoid gentrification claims not in source",
+      "Wage figures are nominal unless the full report says otherwise"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-12",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "experimental",
+    "working_title": "Neighborhood Card: A Repeatable One-Page Format for Comptroller Local Reports",
+    "thesis": "Test a standard, source-first one-page card (jobs, wages, firms, income, poverty, housing tenure) that can be generated for every neighborhood report, starting with Richmond Hill and Ozone Park.",
+    "target_audience": "Local-news readers, civic-data followers, Instagram audience",
+    "why_now": "The Richmond Hill report provides a complete sample dataset; a reusable template builds a serial asset.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Economic Report Shows Signs of Strength in Richmond Hill and Ozone Park (Oct 23, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-economic-report-shows-signs-strength-richmond-hill-and-ozone-park-area-southeast-queens",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Define six fixed fields and a fixed design grid; test whether the card form outperforms prose in saves and shares. Success metric defined before publishing: saves per impression versus the prior carousel average.",
+    "hook": "One neighborhood. One page. Every number sourced.",
+    "cinematic_concept": "Poster-like card with a restrained palette and large numerals; animated build for short video.",
+    "ja_potential": "medium",
+    "en_potential": "medium",
+    "platforms": ["instagram", "x-text"],
+    "est_cost_usd": {
+      "model_usage": 1.5,
+      "paid_generation": 0,
+      "notes": "Template build in local tools."
+    },
+    "monetization": "Serial format; sponsorable series.",
+    "risks": [
+      "Format fatigue",
+      "Two proposals from one release; publish at least a week apart"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-13",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "current_news",
+    "working_title": "Five Small Audits, One Pattern: Missing Paperwork in Local Government",
+    "thesis": "The December 14 batch includes 86 claims totaling $300,956 without adequate support at Chemung County Capital Resources Corporation, 33 unsupported or erroneous payments totaling $6,708 at North Merrick Fire District, and a $3.4 million disbursement sample at the Town of Montgomery with exceptions totaling $1.3 million.",
+    "target_audience": "Local-government watchers, municipal finance and audit professionals",
+    "why_now": "Press release dated December 14, 2026; the December 4 batch was covered, this is a distinct release.",
+    "primary_sources": [
+      {
+        "name": "OSC: State Comptroller DiNapoli Releases Municipal Audits (Dec 14, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/12/state-comptroller-dinapoli-releases-municipal-audits",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Group the five findings by control weakness (documentation, payroll rates, conflict of interest, bank reconciliations) rather than by entity. The press page lists report links dated November 25, 2026; verify each audit PDF before publishing, as release versus press dates differ.",
+    "hook": "Eighty-six claims. $300,956. No adequate paperwork.",
+    "cinematic_concept": "Stack of document silhouettes with highlighted fields; source page on screen.",
+    "ja_potential": "low",
+    "en_potential": "medium",
+    "platforms": ["x-text", "linkedin", "newsletter"],
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": "Text only."
+    },
+    "monetization": "Niche B2B credibility for public-finance readers.",
+    "risks": [
+      "Audit findings are not findings of wrongdoing unless stated",
+      "Name small entities accurately; include entity responses from full audits",
+      "Repetition risk with earlier audit follow-up topics"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-14",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "Business Taxes at $17.6 Billion: The Pass-Through Entity Tax Explained",
+    "thesis": "Through September 2026, state business tax receipts including the Pass-Through Entity Tax were $17.6 billion, $4.6 billion above last year and $4.1 billion above projections. Explain what the pass-through tax is and why it moves state receipts.",
+    "target_audience": "Tax professionals, business owners, public-finance readers",
+    "why_now": "State mid-year receipts are the key input to January budget talks; the PTET line is a major source of variance.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, State Tax Receipts Significantly Higher Than Projections Through Mid-Year (Oct 16, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-state-tax-receipts-significantly-higher-projections-through-mid-year",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "The press page confirms only that business taxes include the PTET and the dollar comparisons. Production must source the PTET mechanics from the NYS Department of Taxation and Finance before any explanation; do not assert causation for the variance without that source.",
+    "hook": "Business tax receipts ran $4.1 billion over projection.",
+    "cinematic_concept": "Pipe-and-valve schematic of tax flows in motion graphics; no real taxpayer imagery.",
+    "ja_potential": "medium",
+    "en_potential": "medium",
+    "platforms": ["linkedin", "newsletter", "web"],
+    "est_cost_usd": {
+      "model_usage": 3.0,
+      "paid_generation": 0,
+      "notes": "Needs additional primary-source research."
+    },
+    "monetization": "Tax-professional audience; premium newsletter candidate.",
+    "risks": [
+      "Mechanics unverified from the chosen source; must add DTF source",
+      "Not tax advice",
+      "Overlap with earlier state-gap topics; keep to PTET angle"
+    ],
+    "sensitive": false
+  },
+  {
+    "topic_id": "NYW-20261221-15",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "evergreen",
+    "working_title": "Lower Manhattan 25 Years After 9/11: From 32,446 Residents to 70,761",
+    "thesis": "Lower Manhattan's population rose from 32,446 in 2000 to 70,761 in 2024, housing units from 21,337 (2002) to 46,194 (start of 2026), and finance fell from 48.5% of jobs in 2000 to 33.6% in 2025.",
+    "target_audience": "Real-estate, urbanism and finance readers; JA readers interested in the Financial District",
+    "why_now": "Year-end retrospective window; the Comptroller report (Sept 9, 2026) gives sourced before-and-after numbers.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Lower Manhattan, 25 Years After 9/11 (Sept 9, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/09/dinapoli-lower-manhattan-25-years-after-911",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Narrative of a district shifting from office monoculture to a mixed neighborhood: residents doubling, finance share falling, business services rising to 30.5%, median gross rent above $3,500 versus $2,709 in Manhattan. Avoid duplicating the earlier Manhattan vacancy topic; no vacancy numbers used.",
+    "hook": "The Financial District now has more than twice the residents it had in 2000.",
+    "cinematic_concept": "Time-lapse style data map: block-by-block fill of residential units over a dark base; motion graphics only.",
+    "ja_potential": "high",
+    "en_potential": "high",
+    "platforms": ["youtube-long", "instagram", "x-video", "web"],
+    "est_cost_usd": {
+      "model_usage": 4.0,
+      "paid_generation": 0,
+      "notes": "Local rendering."
+    },
+    "monetization": "Flagship evergreen; sponsor-friendly real-estate vertical.",
+    "risks": [
+      "Memorial imagery must be handled with care; use no 9/11 footage",
+      "Median household income is stated as at least $200,000; quote exactly"
+    ],
+    "sensitive": true
+  },
+  {
+    "topic_id": "NYW-20261221-16",
+    "brand": "NYW",
+    "proposed_by": "nyw-eic",
+    "category": "experimental",
+    "working_title": "Two Lower Manhattans: A Silent Split-Screen of 2000 and 2024",
+    "thesis": "A silent, typography-led short that places the report's before-and-after numbers side by side (32,446 versus 70,761 residents; 48.5% versus 33.6% finance share) and ends on the source page.",
+    "target_audience": "Visual-minded audience on YouTube and Instagram; new-audience reach via shorts",
+    "why_now": "Reusable cinematic format to test with a data set already verified; complements the long-form explainer.",
+    "primary_sources": [
+      {
+        "name": "OSC: DiNapoli, Lower Manhattan, 25 Years After 9/11 (Sept 9, 2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/09/dinapoli-lower-manhattan-25-years-after-911",
+        "verified_reachable": true
+      }
+    ],
+    "original_analysis": "Format test: 45-second silent short, no voiceover, five numerals, one source frame. Measure completion rate against standard narrated shorts. Two proposals from this release; run only after the long-form.",
+    "hook": "Same square mile. Twice the neighbors.",
+    "cinematic_concept": "Split frame with a vertical wipe from 2000 data to 2024 data; sound design from original royalty-free or self-generated tones.",
+    "ja_potential": "high",
+    "en_potential": "high",
+    "platforms": ["youtube-shorts", "instagram", "tiktok"],
+    "est_cost_usd": {
+      "model_usage": 2.0,
+      "paid_generation": 0,
+      "notes": "Local motion graphics; no paid audio or video tools."
+    },
+    "monetization": "Awareness driver; funnels to the long-form explainer.",
+    "risks": [
+      "Sensitive anniversary context; avoid imagery of the attacks",
+      "Format novelty may not outperform narrated shorts"
+    ],
+    "sensitive": true
+  }
+]
