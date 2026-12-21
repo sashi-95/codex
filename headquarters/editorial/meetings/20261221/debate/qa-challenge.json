@@ -1,0 +1,199 @@
+[
+  {
+    "topic_id": "BZA-20261221-01",
+    "challenges": [
+      "Web check: Micron's release and prepared remarks are on investors.micron.com. Revenue $63.61B (+17% q/q, +366% y/y), GAAP GM 86.7% (non-GAAP 87.0%), Q2 guide $68.0B +/- $1.5B all match the proposal. The 'primary PDF unreachable' objection is now resolvable, but the figures must be re-quoted from the release, not from snippets.",
+      "Weakest assumption: that the after-hours dip means 'priced in' or that guidance disappointed. That is a causal read of an extended-hours move that can reverse. One outlet attributes the reaction to Bloomberg's view that the outlook failed to impress, which is not our evidence.",
+      "Micron was covered on 12/14 and 12/15; the proposal's 'no earlier meeting' claim is only partly true. The new element is only the FQ1 print and the reaction.",
+      "The headline says 'Shares That Fell Anyway', but the session close and next-day close are not yet known. A published title can become false overnight.",
+      "Price series needs licensed data; the headline mixes a regular-session gain (+7.2%) with after-hours moves."
+    ],
+    "required_fixes": [
+      "Quote revenue, margin, guide, EPS and buyback only from the Micron release/prepared remarks; log them in the claim ledger.",
+      "Label every price move with timestamp and session (regular vs after-hours); re-check at publish time and use the confirmed close.",
+      "Remove or soften 'priced in'; state only what the data shows, with 'data suggests' wording. No stated cause for the share move.",
+      "Cross-reference the 12/14-12/15 Micron pieces and add only new material.",
+      "Not investment advice note; no Micron logos or fab footage."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261221-15",
+    "challenges": [
+      "Yesterday's NYW-20261220-09 (Lower Manhattan census) used the same Sept release and figures and was escalated (legal/copyright, paid spend above limit) and not produced. This is a re-proposal, not a new topic; the board must treat it as the same item, not a second slot.",
+      "Weakest assumption: that data points from 2000, 2002, 2024, 2025 and 2026 and an unstated boundary read as one clean story. Residents doubling and the finance share falling are parallel, not causally linked.",
+      "9/11 anniversary sensitivity is unresolved and still needs a founder decision; the proposal relies on a 'no footage' mitigation only.",
+      "Income floor wording and rents come from a report PDF that was never opened; quoting them rests on the press release."
+    ],
+    "required_fixes": [
+      "State the Lower Manhattan boundary and the year of each data point on screen.",
+      "Quote the income threshold exactly as in the source; open the report PDF for rents and units before use.",
+      "Drop any causal link between finance share and residential growth.",
+      "Founder decision on anniversary framing; no attack or memorial imagery.",
+      "Merge with or supersede yesterday's NYW-09 and NYW-16 so only one Lower Manhattan production exists."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261221-01",
+    "challenges": [
+      "Same Dec 11 OSC utility release as NYW-20261220-01 (selected, T-20261220-001) and -02 ('One in Eight', escalated). A second day on the same report is fatigue; only the arrears-stock angle is new.",
+      "Weakest assumption: that 'one in eight' (1.3M accounts over 60 days behind) and the 86% termination rise refer to the same population and base; the release PDF was never opened and 'one in eight' may be our rounding.",
+      "December 2025 snapshot presented in a December 2026 current-news slot; stale data risk.",
+      "Sensitive hardship subject; dimmed-window imagery must not imply specific households."
+    ],
+    "required_fixes": [
+      "Do not produce as a separate item; fold the arrears angle into the already-selected NYW-20261220-01 production.",
+      "Verify 'one in eight' and the 86% base against the report PDF; mark per-customer arithmetic as ours.",
+      "Label the December 2025 snapshot on screen; no causal claims beyond the report.",
+      "Generic building only, no real addresses or utility logos."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261221-05",
+    "challenges": [
+      "The Nov 30 OSC health-premium release (65% vs 39%) was selected yesterday as NYW-20261220-03 with the same four-line chart. This is a straight duplicate; it adds nothing unless yesterday's piece is cancelled.",
+      "Weakest assumption: that premium growth (total employer plus worker cost) against median earnings is like for like; the 65% is cumulative over nine years, not annual.",
+      "National comparison figures in the proposal are not confirmed; the PDF is unopened.",
+      "Open-enrollment timing is the only new justification and is weak for a data-chart asset."
+    ],
+    "required_fixes": [
+      "Drop or merge into NYW-20261220-03; do not allocate a second production slot to the same release.",
+      "If kept, state 'cumulative 2016-2025' and 'total premium vs median earnings' in the first frame.",
+      "Verify national comparisons and series definitions from the PDF.",
+      "Not health or insurance advice."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261221-02",
+    "challenges": [
+      "Re-uses the Dec 11 delivery-cost release that is the core of yesterday's selected NYW-20261220-01 (delivery +71% electric, +77% gas).",
+      "Weakest assumption: the hook 'the wires cost more than the power' is not in the press page; the proposal itself admits no supply/delivery split percentages exist in the release. As titled it asserts a ranking of bill components that the source does not support.",
+      "A bill-anatomy schematic can imply proportions even when labeled 'schematic'; viewers will read bar sizes as data.",
+      "Delivery growth over time is not the same as delivery being the larger share of the bill."
+    ],
+    "required_fixes": [
+      "Retitle to what the data states (delivery charges rose 71%/77% over the period) or source a bill-component split from a PSC or utility tariff document.",
+      "Use an explicitly non-proportional diagram, no percentages not in the source.",
+      "Merge into the NYW-20261220-01 production or stagger by days; do not treat as independent.",
+      "No utility logos."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261221-02",
+    "challenges": [
+      "Web check: the 87% figure is supported (non-GAAP 87.0%, GAAP 86.7%, Q2 guide approx 87%), so the weakest-assumption risk shifts. The proposal must specify which measure it uses and cite the release, not the crypto-site snippet.",
+      "'Why it never lasts' is a prediction. The cycle history (past memory margins) is unsourced in the proposal and requires filings.",
+      "Heavy overlap with BZA-01 and the 12/14-12/15 Micron coverage; running both on the same day duplicates the anchor.",
+      "Evergreen explainer's value depends on a historical margin series that has not been pulled."
+    ],
+    "required_fixes": [
+      "Cite GAAP 86.7% / non-GAAP 87.0% from the Micron release and state which is shown.",
+      "Source historical memory-margin and capex cycle data from 10-K filings (Micron, SK hynix, Samsung IR) or drop the comparison.",
+      "Frame as 'how cycles have worked', labeling the forward view as speculation.",
+      "Sequence after BZA-01 or merge as a segment."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261221-05",
+    "challenges": [
+      "Web check: the 6-K Exhibit 99.1 and company release state a 32% premium on closing prices and 39% on 20-day VWAP, exchange ratio 0.752 plus C$0.0001, about US$2.6B. The Northern Miner reports First Majestic shares down 13% on the announcement day, cutting the premium to 14.5% on Toronto closing prices. These use different price bases (NYSE vs TSX, US$ vs C$) and are not directly comparable.",
+      "Weakest assumption in the hook: the day labels. Announcement was Dec 16 (Wednesday) per the investingnews timestamp; 'Tuesday to Wednesday' and 'roughly half' (32% to 14.5%) are not supported as stated. The premium also depends on which currency/market is used.",
+      "The share-price drop is a market move after announcement. Do not attribute it to the deal being poorly received without evidence.",
+      "Legal flag: statements about a live takeover of listed companies need exact attribution; our own recomputed premium must be disclosed as ours."
+    ],
+    "required_fixes": [
+      "Recompute the premium from timestamped, single-basis prices (same exchange, same currency) and disclose the method; show the company-stated 32%/39% separately.",
+      "Fix day/date labels against the 6-K and release timestamps; remove 'roughly half' unless the recomputation shows it.",
+      "State that the fixed ratio means offer value floats with First Majestic's price.",
+      "No investment advice or silver-price call; no logos or mine footage."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261221-03",
+    "challenges": [
+      "Web check: NSK's own Nov 20, 2026 release and trade press support the core facts: definitive integration agreement, joint holding company 'NTN Nihon Seiko', establishment target Oct 1, 2027 (delisting Sept 29, 2027), ratio NSK 1 : NTN 0.353, shareholder meetings around June 25, 2027, synergy 50-60 billion yen operating profit, full integration of production targeted April 2032. This resolves much of the 'unverified' concern.",
+      "Unresolved: the title's 'world's third and fourth largest bearing makers' is not sourced to a primary or industry-ranking page; headline rank claims need a dated, measured source (sales basis, year).",
+      "Signed Nov 20, so this is a month-old news item; the 'Sign the Deal' framing is stale for a December current-news slot.",
+      "Antitrust outcome and approvals remain pending; 'integration' wording must not imply completion.",
+      "Overlaps with BZA-04 and BZA-14, which depend on the same filing."
+    ],
+    "required_fixes": [
+      "Use the NSK/NTN JA release (適時開示) as the primary source and cite the date, ratio, delisting date and synergy numbers from it.",
+      "Source the 'third/fourth largest' claim to a named ranking with year and metric, or remove it from the title.",
+      "Retitle away from 'Sign the Deal' to the milestone timeline; mark approvals as pending.",
+      "Plan -03 as the lead item and fold BZA-04 into it; keep JA primary sourcing; no logos or product photography."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "BZA-20261221-06",
+    "challenges": [
+      "Web check: 66.3 trillion yen over FY2027-2031 is widely reported (CGTN, Korea Times, Nation Thailand, Defense Post, Anadolu), versus 43 trillion yen under the current plan (+about 50-54%). But all hits are foreign wire/aggregator reprints; no Cabinet or MOD document was found.",
+      "Four totals circulate: 66.3T core, about 90T broader security-related, about 70T (one outlet), and 13.5T vs 20T for FY2031 alone. Different definitions. The headline number is safe only if its definition is stated.",
+      "Hook 'nobody got what they asked for' and the funding split ('reported' corporate tax rises) are unsourced narratives; supplier share-price claims are speculative.",
+      "Geopolitically sensitive; JA readers will check against MOD and Cabinet text immediately, so errors cost credibility.",
+      "Overlaps BZA-07 (same story as a chart)."
+    ],
+    "required_fixes": [
+      "Obtain the Cabinet/MOD Japanese primary document (防衛力整備計画) and quote the total and its definition from it; do not cite Korean, Malaysian or Thai reprints as primary.",
+      "State definitions of 66.3T vs about 90T on screen; drop the FY2031 run-rate unless confirmed.",
+      "Remove 'nobody got what they asked for' unless an attributed source supports it; no contractor winner guesses or investment framing.",
+      "Neutral political tone; founder decision on sensitivity. Merge BZA-07 into this item."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "NYW-20261221-06",
+    "challenges": [
+      "Re-uses the Nov 30 OSC health-premium release selected yesterday and the marketplace topic NYW-20261220-04 (shortlisted), and sits near the Dec 19 Essential Plan item.",
+      "Weakest assumption: the QA hook 'the cheaper plan got 51% more expensive' has no source in the thesis or sources; if used it is unsupported.",
+      "Marketplace figures are KFF data reported via OSC; they must be cited as second-hand and subsidy mechanics are not sourced in the release.",
+      "Explainer risks being read as insurance advice; JA expat framing raises that risk."
+    ],
+    "required_fixes": [
+      "Drop the 51% hook or source it to the release/KFF with the exact base and years.",
+      "Cite KFF as the origin of marketplace numbers; subsidy mechanics only from CMS/NY State of Health.",
+      "Differentiate from 12/19 Essential Plan and 12/20 pieces or merge; one health-premium production only this week.",
+      "Add a not-advice note in JA and EN."
+    ],
+    "verdict": "concern"
+  },
+  {
+    "topic_id": "BZA-20261221-08",
+    "challenges": [
+      "Web check: the MOF FY2027 request page and Japanese press give the debt-service request as 36兆6386億円 (+5.36 trillion yen), assumed rate 3.8% vs 3.0% for FY2026, and a total request of about 143 trillion yen. 36.64 is a valid rounding, so the figure holds, but it is from late August 2026 and was reported by Japanese outlets, not just Anadolu.",
+      "Weakest assumption: a ministry request is not the budget. The proposal title says 'before the Cabinet signs the budget' yet the draft decision timing (late December) is not verified, and the news may be overtaken within days.",
+      "A request-vs-draft comparison is the real story and needs the draft; the current piece is a four-month-old figure framed as news.",
+      "Cites 'Anadolu' only; the localization note asks to replace with MOF pages, which now exist."
+    ],
+    "required_fixes": [
+      "Cite the MOF request page and its breakdown (principal 20.00T, interest 16.59T) as the primary source; drop Anadolu.",
+      "Label 'request, Aug 2026, not final' and wait for or add the Cabinet draft before publication.",
+      "State the 3.8% assumed-rate source and the 2.7% market-rate context only if sourced.",
+      "Do not duplicate BZA-13's rate-sensitivity example."
+    ],
+    "verdict": "pass"
+  },
+  {
+    "topic_id": "NYW-20261221-09",
+    "challenges": [
+      "Same 49% fare evasion and $150M figures as NYW-20261220-05 ('Half the Bus Riders Don't Pay'), which was escalated with concerns from nearly every evaluator and not produced. Same Oct 22 OSC release; a pure repeat.",
+      "Weakest assumption: that 49% is comparable across years (45% to 49%) and that 'up to $150M' is a forecast lever and not lost revenue; the method (observed vs fare-paid counts) is unquoted.",
+      "Politically charged and legal-flagged; the framing 'did not pay' can read as accusing riders.",
+      "Low monetization and low JA relevance; production value is mostly reach, which does not justify a repeat."
+    ],
+    "required_fixes": [
+      "Do not run as a separate item; at most fold into a future MTA fare-box piece (NYW-20261220-06).",
+      "If kept, quote the Comptroller's definition and method and label every number as an estimate.",
+      "Present $150M as 'up to', not lost revenue; neutral language, no rider imagery or MTA logos.",
+      "Founder decision on sensitivity."
+    ],
+    "verdict": "concern"
+  }
+]
